@@ -1,0 +1,687 @@
+{
+  "phase": "4A",
+  "status": "completed",
+  "started_at_utc": "2026-12-30T18:45:52.041490+00:00",
+  "config": {
+    "threshold": 0.5,
+    "screen_seed": 42,
+    "gru_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "cpu_threads": 2,
+    "finite_treatments": [
+      "zero",
+      "limited_ffill",
+      "expanding_mean"
+    ],
+    "xgboost_extra_treatment": "native",
+    "logistic": {
+      "C": [
+        0.01,
+        0.1,
+        1.0
+      ]
+    },
+    "xgboost": {
+      "fixed": {
+        "min_child_weight": 8,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1
+      },
+      "candidates": [
+        {
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        {
+          "max_depth": 2,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        {
+          "max_depth": 2,
+          "learning_rate": 0.02,
+          "n_estimators": 120
+        },
+        {
+          "max_depth": 3,
+          "learning_rate": 0.03,
+          "n_estimators": 80
+        }
+      ]
+    },
+    "gru": {
+      "sequence_lengths": [
+        7,
+        14,
+        30
+      ],
+      "hidden_sizes": [
+        16,
+        32
+      ],
+      "epoch_budgets": [
+        8,
+        16
+      ],
+      "num_layers": 1,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "weight_decay": 0.001,
+      "dropout": 0.2
+    }
+  },
+  "config_sha256": "6b0a5a5621a3dcc38e2719a3e5078c4631984bcfe39d991618806a6f8c18450a",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.0.2",
+    "pyarrow": "20.0.0",
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "torch": "2.7.1"
+  },
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "device": {
+    "actual": "cpu",
+    "torch_threads": 2,
+    "xgboost_threads": 1,
+    "reason": "Short sequences and small batches are run on CPU for reproducibility. No accelerator benchmark."
+  },
+  "preservation_before": {
+    "files_checked": 197,
+    "passed": true,
+    "baseline_sha256": "2507dca89502999662a18aa3449fe4ff6bddfc1ecf93ae11a1ebd36dfce5e3aa"
+  },
+  "target_protection": {
+    "excluded_target_dates_starting": "2024-01-01",
+    "label_rows_materialized": 729,
+    "last_materialized_target_date": "2023-12-31",
+    "method": "Validate sorted date metadata, then consume only the first bounded Parquet batch projected to the binary target column. Containing storage pages can be decoded internally. The modeling arrays contain only the permitted prefix.",
+    "return_column_projected": false,
+    "held_out_validation_rows": 0
+  },
+  "search_design": {
+    "architecture_candidates": {
+      "logistic": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 1.0
+        }
+      ],
+      "xgboost": [
+        {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 2,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 2,
+          "learning_rate": 0.02,
+          "n_estimators": 120
+        },
+        {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 3,
+          "learning_rate": 0.03,
+          "n_estimators": 80
+        }
+      ],
+      "gru": [
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 16,
+          "epochs": 8
+        },
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 16,
+          "epochs": 8
+        },
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 30,
+          "hidden_size": 16,
+          "epochs": 8
+        },
+        {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 30,
+          "hidden_size": 32,
+          "epochs": 8
+        }
+      ]
+    },
+    "stages": [
+      "Screen on zero sentiment fill (or none for baselines) on all four folds",
+      "For GRU, compare the second epoch budget on the winning architecture at the screening seed",
+      "Keep the selected architecture/epochs fixed and compare treatments for sentiment groups",
+      "Evaluate selected GRUs and shared configurations with three seeds and mean probabilities",
+      "Repeat independently selected strict configurations for retrospective coverage and sentiment groups"
+    ],
+    "screen_cap_per_group": {
+      "logistic": {
+        "market_or_coverage": 3,
+        "sentiment": 5
+      },
+      "xgboost": {
+        "market_or_coverage": 4,
+        "sentiment": 7
+      },
+      "gru": {
+        "market_or_coverage": 7,
+        "sentiment": 9
+      }
+    },
+    "outer_fold_usage": "Used for OOF selection/estimation only. Neither validation labels nor validation predictors reach optimizer updates, early stopping, or scaler fit.",
+    "common_gru_training_endpoints": "Use 30-day eligibility for every window length to keep endpoint samples constant"
+  },
+  "actual_runs": {
+    "unique_runs": 114,
+    "fits_by_model": {
+      "majority": 4,
+      "persistence": 4,
+      "logistic": 100,
+      "xgboost": 132,
+      "gru": 320
+    },
+    "total_fold_seed_fits_including_baseline_executions": 560,
+    "oof_prediction_rows": 55845,
+    "train_seconds_sum": 31.449469333000025,
+    "inference_seconds_sum": 0.22641592299997804,
+    "parameter_counts_by_width_and_architecture": [
+      [
+        "gru",
+        "market_only",
+        1361
+      ],
+      [
+        "gru",
+        "market_only",
+        4257
+      ],
+      [
+        "gru",
+        "market_plus_coverage",
+        1889
+      ],
+      [
+        "gru",
+        "market_plus_coverage",
+        5313
+      ],
+      [
+        "gru",
+        "market_plus_cryptobert",
+        2273
+      ],
+      [
+        "gru",
+        "market_plus_cryptobert",
+        6081
+      ],
+      [
+        "gru",
+        "market_plus_finbert",
+        2273
+      ],
+      [
+        "gru",
+        "market_plus_finbert",
+        6081
+      ],
+      [
+        "gru",
+        "market_plus_vader",
+        2273
+      ],
+      [
+        "gru",
+        "market_plus_vader",
+        6081
+      ],
+      [
+        "logistic",
+        "market_only",
+        11
+      ],
+      [
+        "logistic",
+        "market_plus_coverage",
+        22
+      ],
+      [
+        "logistic",
+        "market_plus_cryptobert",
+        30
+      ],
+      [
+        "logistic",
+        "market_plus_finbert",
+        30
+      ],
+      [
+        "logistic",
+        "market_plus_vader",
+        30
+      ],
+      [
+        "xgboost",
+        "market_only",
+        120
+      ],
+      [
+        "xgboost",
+        "market_only",
+        212
+      ],
+      [
+        "xgboost",
+        "market_only",
+        213
+      ],
+      [
+        "xgboost",
+        "market_only",
+        218
+      ],
+      [
+        "xgboost",
+        "market_only",
+        228
+      ],
+      [
+        "xgboost",
+        "market_only",
+        424
+      ],
+      [
+        "xgboost",
+        "market_only",
+        431
+      ],
+      [
+        "xgboost",
+        "market_only",
+        437
+      ],
+      [
+        "xgboost",
+        "market_only",
+        440
+      ],
+      [
+        "xgboost",
+        "market_only",
+        454
+      ],
+      [
+        "xgboost",
+        "market_only",
+        483
+      ],
+      [
+        "xgboost",
+        "market_only",
+        512
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        120
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        210
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        216
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        220
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        225
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        422
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        425
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        439
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        447
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        452
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        489
+      ],
+      [
+        "xgboost",
+        "market_plus_coverage",
+        508
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        120
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        216
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        218
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        223
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        230
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        428
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        433
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        443
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        451
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        456
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        461
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        500
+      ],
+      [
+        "xgboost",
+        "market_plus_cryptobert",
+        504
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        120
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        213
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        219
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        222
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        231
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        427
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        428
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        429
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        447
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        461
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        462
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        491
+      ],
+      [
+        "xgboost",
+        "market_plus_finbert",
+        504
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        120
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        220
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        222
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        226
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        234
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        432
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        434
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        443
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        452
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        466
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        487
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        525
+      ],
+      [
+        "xgboost",
+        "market_plus_vader",
+        528
+      ]
+    ]
+  },
+  "primary_comparison": {
+    "policy": "strict",
+    "family": "logistic",
+    "group": "market_plus_finbert",
+    "reference": "market_plus_coverage",
+    "cohort": "common",
+    "additional_locked_cohort": "matched_strict",
+    "controlled_comparison": "shared market-only hyperparameters"
+  },
+  "preservation_after": {
+    "files_checked": 197,
+    "passed": true,
+    "baseline_sha256": "2507dca89502999662a18aa3449fe4ff6bddfc1ecf93ae11a1ebd36dfce5e3aa"
+  },
+  "output_sha256": {
+    "results/phase4a/ablation_results.csv": "855a0481cb3c04a69581dcd3c300c5abeed3b04dce219565a20fc37dba717182",
+    "results/phase4a/fit_records.csv": "3ea468933249a86281bfe55eba3d0701effb0c718d48deac68fdfd3e9d8f13bd",
+    "results/phase4a/gru_seed_metrics.csv": "90c739bb4499cae35a30ec3e7a865c457b4021e557a2e152c0b334f3fe6e16ef",
+    "results/phase4a/gru_training_curves.csv": "893b38e31da557132881bbcbc57a6520c3263dc8442ec2d7e439befcddd766e4",
+    "results/phase4a/imputation_validation_comparison.csv": "7480c053972f4aa041d9cfcc540c03f1f0d08f9b2c892c95a9d538c023bc9b8f",
+    "results/phase4a/oof_predictions.parquet": "e1a12f1f6c7a257e107df2fdc4164d6ce06179ce1c0f14b12efba6d9cb01ea84",
+    "results/phase4a/plots/gru_training_curves.png": "3fdc956b77a2aa2dc9c268061938610b807710b1beac4fb4c76022689be4439f",
+    "results/phase4a/plots/paired_sentiment_deltas.png": "499044163393d03e15fa203a34e51a2264555f9aa4ea2d3b9ad2f46baf33025e",
+    "results/phase4a/plots/validation_balanced_accuracy.png": "945f41205f6d881bce1b23d4ea533197196fd3115f1ecea1cac9b3ed75f636e3",
+    "results/phase4a/selected_configs.json": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4",
+    "results/phase4a/validation_fold_metrics.csv": "d82bf2b23fb154c037c10849a16ad255435e7114796b2cd1bb12235abbf7acf6",
+    "results/phase4a/validation_model_comparison.csv": "c50929b3063f88921b00c573c8369476a0f164cd7828306a6bf1bc1859826ba1"
+  },
+  "elapsed_seconds": 48.345946375000004,
+  "finished_at_utc": "2026-12-30T18:46:40.386256+00:00"
+}

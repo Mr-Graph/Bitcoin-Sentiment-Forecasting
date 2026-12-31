@@ -1,0 +1,25 @@
+research:
+  start_date: "2022-01-01"
+  end_date: "2024-12-31"
+inputs:
+  market: data/processed/btc_usd_ohlcv.parquet
+  daily_sentiment_dir: data/processed/phase2
+sentiment:
+  rolling_days: [3, 7]
+  rolling_min_observations: 1
+missing_data:
+  strategies: [zero, limited_ffill, expanding_mean, native]
+  forward_fill_days: 3
+  fallback_value: 0.0
+split_years:
+  train: 2022
+  validation: 2023
+  test: 2024
+validation_folds:
+  - ["2023-01-01", "2023-03-31"]
+  - ["2023-04-01", "2023-06-30"]
+  - ["2023-07-01", "2023-09-30"]
+  - ["2023-10-01", "2023-12-31"]
+sequence_lengths: [7, 14, 30]
+primary_policy: strict
+primary_method: finbert

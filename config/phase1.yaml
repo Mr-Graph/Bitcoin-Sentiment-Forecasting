@@ -1,0 +1,24 @@
+research:
+  start_date: "2022-01-01"
+  end_date: "2024-12-31" # inclusive; the pipeline computes 2025-01-01 exclusive
+dataset:
+  id: StephanAkkerman/financial-tweets-crypto
+  config: default
+  revision: c4b17a94a667af3da1c9ed5144f998e3a4f29966
+  split: train
+market:
+  ticker: BTC-USD
+  attempts: 3
+preprocessing:
+  language_seed: 42
+  language_min_letters: 20
+  non_english_confidence: 0.90
+  # Short/uncertain text is kept and flagged, never represented as verified English.
+  language_policy: remove_confident_non_english
+  # Missing first_posted_at cannot establish historical collection availability.
+  require_first_posted_at: true
+reference_audit:
+  bitcoin_records: 29699
+  original_nonempty_records: 26666
+  covered_creation_days: 769
+  calendar_days: 1096

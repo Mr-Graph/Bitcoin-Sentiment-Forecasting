@@ -1,0 +1,157 @@
+{
+  "predictors": {
+    "return_1d": {
+      "group": "market",
+      "formula": "close[t] / close[t-1] - 1 (fractional percentage return)",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "log_return_1d": {
+      "group": "market",
+      "formula": "log(close[t]) - log(close[t-1])",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "return_lag_1d": {
+      "group": "market",
+      "formula": "return_1d[t-1]",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "return_lag_2d": {
+      "group": "market",
+      "formula": "return_1d[t-2]",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "momentum_7d": {
+      "group": "market",
+      "formula": "close[t] / close[t-7] - 1",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "rsi_14d": {
+      "group": "market",
+      "formula": "100 * gain / (gain + loss), with simple means over the last 14 close changes including t. Flat window: 50. Gains only: 100. Losses only: 0.",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "return_volatility_20d": {
+      "group": "market",
+      "formula": "Sample std (ddof=1) of 20 trailing return_1d values through t, without annualization",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "volume_change_1d": {
+      "group": "market",
+      "formula": "volume[t] / volume[t-1] - 1. Undefined if prior volume is zero.",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "price_vs_sma_7d": {
+      "group": "market",
+      "formula": "close[t] / trailing mean(close, 7 calendar bars through t) - 1",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "price_vs_sma_20d": {
+      "group": "market",
+      "formula": "close[t] / trailing mean(close, 20 calendar bars through t) - 1",
+      "availability": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+    },
+    "log_tweet_count": {
+      "group": "coverage_control",
+      "formula": "log(1 + source tweet count)",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "source_text_missing": {
+      "group": "coverage_control",
+      "formula": "1 when source tweet count is zero",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_missing": {
+      "group": "coverage_control",
+      "formula": "1 when successful sentiment score count is zero",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "dispersion_missing": {
+      "group": "coverage_control",
+      "formula": "1 when original sentiment std is missing",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "inference_failure_present": {
+      "group": "coverage_control",
+      "formula": "1 when any inference failed that day",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "collection_uncertain_tweet_count": {
+      "group": "coverage_control",
+      "formula": "Count of tweets whose collection timestamp is unknown",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "days_since_last_observed_sentiment": {
+      "group": "coverage_control",
+      "formula": "Elapsed calendar days from latest observed mean at or before t. 0 on observed days, -1 before first observation.",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "no_sentiment_history": {
+      "group": "coverage_control",
+      "formula": "1 before the first observed daily mean",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_change_1d_missing": {
+      "group": "coverage_control",
+      "formula": "1 when mean is absent on t or t-1",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_mean_3d_missing": {
+      "group": "coverage_control",
+      "formula": "1 when fewer than 1 observed sentiment days exist in the trailing 3 calendar days",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_mean_7d_missing": {
+      "group": "coverage_control",
+      "formula": "1 when fewer than 1 observed sentiment days exist in the trailing 7 calendar days",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "mean_sentiment": {
+      "group": "semantic_sentiment",
+      "formula": "Phase 2 daily mean across successfully scored tweets",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "std_sentiment": {
+      "group": "semantic_sentiment",
+      "formula": "Phase 2 daily sample std (ddof=1). Missing with fewer than 2 scores.",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "positive_proportion": {
+      "group": "semantic_sentiment",
+      "formula": "Phase 2 positive class count / successful tweet scores",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "negative_proportion": {
+      "group": "semantic_sentiment",
+      "formula": "Phase 2 negative class count / successful tweet scores",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "neutral_proportion": {
+      "group": "semantic_sentiment",
+      "formula": "Phase 2 neutral class count / successful tweet scores",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_change_1d": {
+      "group": "semantic_sentiment",
+      "formula": "mean_sentiment[t] - mean_sentiment[t-1]. Requires observations on both consecutive UTC days.",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_mean_3d": {
+      "group": "semantic_sentiment",
+      "formula": "Mean of observed daily means on [t-2, t]. Requires 1 observed days, ignores NaNs.",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    },
+    "sentiment_mean_7d": {
+      "group": "semantic_sentiment",
+      "formula": "Mean of observed daily means on [t-6, t]. Requires 1 observed days, ignores NaNs.",
+      "availability": "Phase 2 policy-alignment dates through t. Day t ends at the decision cutoff [t+1] 00:00 UTC."
+    }
+  },
+  "outcomes_in_separate_table": {
+    "target": "1 when close[t+1] > close[t], otherwise 0, including ties. Null without a next close.",
+    "next_day_realized_return": "close[t+1] / close[t] - 1. Close-to-close outcome measured in fractions.",
+    "target_date": "UTC bar date of the next observed close. Null without a next bar.",
+    "target_available_at_utc": "End of the target date, [t+2] 00:00 UTC.",
+    "decision_cutoff_utc": "Decision cutoff is [t+1] 00:00 UTC. The market bar for day t closes at that boundary."
+  },
+  "missing_controls": "Original observation masks are unchanged in every treatment. The masks for mean and class proportions coincide."
+}

@@ -1,0 +1,5 @@
+bootstrap:
+  resamples: 5000
+  block_days: [7, 14]
+  seed: 20241231
+  confidence: 0.95

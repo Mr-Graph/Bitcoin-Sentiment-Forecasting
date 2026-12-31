@@ -1,0 +1,47 @@
+{
+  "phase": 6,
+  "status": "completed",
+  "verified_at_utc": "2026-12-31T05:20:36.928788+00:00",
+  "prior_baseline": {
+    "files_checked": 347,
+    "passed": true,
+    "baseline_sha256": "d35ac4ff4bc344185e96d850154bc0013796f28afe2a22f1fb9d7b7f14f36937"
+  },
+  "additional_preserved_files": 28,
+  "preservation_total": 375,
+  "phase5_output_hashes_verified": 14,
+  "frozen_selection_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4",
+  "prediction_seal_sha256": "8bed33ce74279b1e092bc97c872bd71ef97e7e42b76e3e4f8c674011b6c9f234",
+  "archived_phase_history_sha256": "c3f7c332eeb30edd5e2afd08f8555f9780278ec46baf1a3d1b30971ea73e1698",
+  "tests": {
+    "tests": 140,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 15.048,
+    "warnings": 16,
+    "report": "results/phase6/pytest_results.xml",
+    "report_sha256": "5778fd7e368df4cc84558b67e09698840a208660279dfaa21d2695d360ffd21b"
+  },
+  "documentation": {
+    "paths_sha256": {
+      "README.md": "b3692e9f819e013d93c1e7846c750dd32510e8c5b6dc80ed20be1b91a0d81ca6",
+      "docs/research_report.md": "00b65f9911877dd38cd0987f13841804445d603e2d160fa72de4498f6faf807c",
+      "docs/interview_reference.md": "acd7ec1534b1f943a1282488f87e6cf598abb98488f3651853afc23e3d0d6f9b",
+      "docs/repository_verification.md": "87aa4b885caf27667583b39b1c2c9056e501f1037a29d80d2be1637940e03d2f"
+    },
+    "local_links_verified": 47,
+    "public_report_figures_verified": 6,
+    "validation_and_holdout_table_rows_verified": 6,
+    "backtest_table_rows_verified": 7
+  },
+  "sharing": {
+    "tracked_files": 0,
+    "candidate_files_excluding_this_audit": 184,
+    "targeted_ignore_checks": 18,
+    "rows_over_one_megabyte": 0,
+    "common_secret_token_pattern_matches": 0,
+    "phase1_review_zip_in_publication_scope": false,
+    "project_level_license_present": false
+  }
+}

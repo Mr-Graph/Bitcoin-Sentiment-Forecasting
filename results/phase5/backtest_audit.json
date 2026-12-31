@@ -1,0 +1,526 @@
+{
+  "phase": 5,
+  "status": "completed",
+  "started_at_utc": "2026-12-31T04:58:16.606444+00:00",
+  "configuration": {
+    "initial_equity_usd": 10000,
+    "annualization_days": 365,
+    "risk_free_rate": 0,
+    "cash_yield": 0,
+    "costs_bps": [
+      0,
+      5,
+      10,
+      25,
+      50
+    ],
+    "primary_cost_bps": 10,
+    "primary_scenario": "delayed_open",
+    "primary_experiment": "independent/logistic/market_plus_finbert",
+    "signal_rule": "frozen_binary_long_cash"
+  },
+  "config_sha256": "c1f1f131495870542f5fd359cc6e20cd858675974db14c345ad56be7c0b1b854",
+  "preservation_before": {
+    "files_checked": 347,
+    "passed": true,
+    "baseline_sha256": "d35ac4ff4bc344185e96d850154bc0013796f28afe2a22f1fb9d7b7f14f36937"
+  },
+  "inputs": {
+    "market_path": "data/processed/btc_usd_ohlcv.parquet",
+    "market_sha256": "5cf4f334f3994e3a368e0a87ae8d1a87760b2aea6000f4d8ac252e6da64da586",
+    "predictions_path": "results/phase4b/test_predictions.parquet",
+    "predictions_sha256": "3c851ac027ab2a0a825d9c21ac6b429e103ecb36dc5723b2421d8e1c5bcf40d1",
+    "phase4b_manifest_sha256": "b16e5f2ae664de3b116388ab6e2e7f90de1bb54db235eb656e41020bc1b7906f",
+    "prediction_seal_sha256": "8bed33ce74279b1e092bc97c872bd71ef97e7e42b76e3e4f8c674011b6c9f234",
+    "forecast_classification_analysis_sha256": "b9348f478f691fca2e37bcc1ab5ec583e5f4101a57da1ea95f3325473f927950",
+    "classification_primary": {
+      "policy": "strict",
+      "family": "logistic",
+      "group": "market_plus_finbert",
+      "reference": "market_plus_coverage",
+      "cohort": "common",
+      "additional_locked_cohort": "matched_strict",
+      "controlled_comparison": "shared market-only hyperparameters"
+    },
+    "positions_source": "Saved binary prediction only. No labels, performance ranking or prices used to choose signals."
+  },
+  "calendars": {
+    "idealized_close": {
+      "candidate_signals": 366,
+      "intervals": 366,
+      "excluded": [],
+      "first_execution_utc": "2024-01-01T00:00:00+00:00",
+      "last_mark_utc": "2025-01-01T00:00:00+00:00",
+      "first_target": "2024-01-01",
+      "last_target": "2024-12-31"
+    },
+    "delayed_open": {
+      "candidate_signals": 366,
+      "intervals": 364,
+      "excluded": [
+        {
+          "target_date": "2024-12-30",
+          "execution_date": "2024-12-31",
+          "mark_date": "2025-01-01",
+          "reasons": [
+            "missing_end_price"
+          ]
+        },
+        {
+          "target_date": "2024-12-31",
+          "execution_date": "2025-01-01",
+          "mark_date": "2025-01-02",
+          "reasons": [
+            "missing_execution_price",
+            "missing_end_price"
+          ]
+        }
+      ],
+      "first_execution_utc": "2024-01-02T00:00:00+00:00",
+      "last_mark_utc": "2024-12-31T00:00:00+00:00",
+      "first_target": "2024-01-01",
+      "last_target": "2024-12-29"
+    },
+    "immediate_open": {
+      "candidate_signals": 366,
+      "intervals": 364,
+      "excluded": [
+        {
+          "target_date": "2024-01-01",
+          "execution_date": "2024-01-01",
+          "mark_date": "2024-01-02",
+          "reasons": [
+            "outside_common_open_execution_calendar"
+          ]
+        },
+        {
+          "target_date": "2024-12-31",
+          "execution_date": "2024-12-31",
+          "mark_date": "2025-01-01",
+          "reasons": [
+            "missing_end_price"
+          ]
+        }
+      ],
+      "first_execution_utc": "2024-01-02T00:00:00+00:00",
+      "last_mark_utc": "2024-12-31T00:00:00+00:00",
+      "first_target": "2024-01-02",
+      "last_target": "2024-12-30"
+    }
+  },
+  "strategies": {
+    "independent/logistic/market_only": {
+      "role": "comparison",
+      "label": "Market-only logistic",
+      "configuration_id": "c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5",
+      "phase4a_run_id": "run_003",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_coverage": {
+      "role": "comparison",
+      "label": "Coverage-only logistic",
+      "configuration_id": "ad2871fb3c843187dd3c1999229911cf4cdd227df9d3a4d1a6ece480cca7d21f",
+      "phase4a_run_id": "run_007",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_vader": {
+      "role": "exploratory",
+      "label": "independent/logistic/market_plus_vader",
+      "configuration_id": "04a724f8b9f041b4f806fbdbc581111527708f6786f753cf728992a22ec02806",
+      "phase4a_run_id": "run_012",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_finbert": {
+      "role": "primary",
+      "label": "FinBERT logistic",
+      "configuration_id": "679378bc9d617b818b10c284e54c8aac9fdf7f3227819856ccc8ecd0fd46b1dd",
+      "phase4a_run_id": "run_017",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "independent/logistic/market_plus_cryptobert",
+      "configuration_id": "2c9801b854d8df855924bc8176c00b7533d1d2a40d30c56504d04ff5837eb236",
+      "phase4a_run_id": "run_022",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_only": {
+      "role": "exploratory",
+      "label": "independent/xgboost/market_only",
+      "configuration_id": "9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8",
+      "phase4a_run_id": "run_028",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "independent/xgboost/market_plus_coverage",
+      "configuration_id": "ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7",
+      "phase4a_run_id": "run_032",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_vader": {
+      "role": "exploratory",
+      "label": "independent/xgboost/market_plus_vader",
+      "configuration_id": "972b7e9da767e976f8985848030f097f0887b81800b2bbb2367556f05249abe7",
+      "phase4a_run_id": "run_042",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_finbert": {
+      "role": "comparison",
+      "label": "FinBERT XGBoost",
+      "configuration_id": "7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126",
+      "phase4a_run_id": "run_043",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "independent/xgboost/market_plus_cryptobert",
+      "configuration_id": "952ff1ec3220d3436abedb52534e8215c95e12d304de72aa6ab66f444eaed93d",
+      "phase4a_run_id": "run_055",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "independent/gru/market_only": {
+      "role": "exploratory",
+      "label": "independent/gru/market_only",
+      "configuration_id": "cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7",
+      "phase4a_run_id": "run_102",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "independent/gru/market_plus_coverage",
+      "configuration_id": "a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a",
+      "phase4a_run_id": "run_103",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_vader": {
+      "role": "exploratory",
+      "label": "independent/gru/market_plus_vader",
+      "configuration_id": "caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816",
+      "phase4a_run_id": "run_106",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_finbert": {
+      "role": "comparison",
+      "label": "FinBERT GRU",
+      "configuration_id": "f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c",
+      "phase4a_run_id": "run_109",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "independent/gru/market_plus_cryptobert",
+      "configuration_id": "240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4",
+      "phase4a_run_id": "run_112",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_only": {
+      "role": "exploratory",
+      "label": "controlled/logistic/market_only",
+      "configuration_id": "c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5",
+      "phase4a_run_id": "run_003",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "controlled/logistic/market_plus_coverage",
+      "configuration_id": "2b502aa3ac30c6707990c0081a166ae9c92f4bbfe8ea5c055c8f668bb6d72e2f",
+      "phase4a_run_id": "run_006",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_vader": {
+      "role": "exploratory",
+      "label": "controlled/logistic/market_plus_vader",
+      "configuration_id": "c0cfea1241999cc701c533706c48ebb01d827380acd4f546fbf38d515663e467",
+      "phase4a_run_id": "run_009",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "controlled/logistic/market_plus_finbert",
+      "configuration_id": "a1bef46b5c5cd2c994ca6e1188b3c6d23a310db149a9802a0c173e011c189468",
+      "phase4a_run_id": "run_014",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "controlled/logistic/market_plus_cryptobert",
+      "configuration_id": "d601a0cb1fa95608884c78c4b605a42e2f5929db75f92118a34f8800cc88c13e",
+      "phase4a_run_id": "run_019",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_only": {
+      "role": "exploratory",
+      "label": "controlled/xgboost/market_only",
+      "configuration_id": "9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8",
+      "phase4a_run_id": "run_028",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "controlled/xgboost/market_plus_coverage",
+      "configuration_id": "ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7",
+      "phase4a_run_id": "run_032",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_vader": {
+      "role": "exploratory",
+      "label": "controlled/xgboost/market_plus_vader",
+      "configuration_id": "dbcaed04c44d6fdba50eb9b68fd91b8e9866aafa61e12a1af8caa76cf30b2903",
+      "phase4a_run_id": "run_036",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "controlled/xgboost/market_plus_finbert",
+      "configuration_id": "7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126",
+      "phase4a_run_id": "run_043",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "controlled/xgboost/market_plus_cryptobert",
+      "configuration_id": "daf0d6164f2bf20af6ec8ef874c58d42c3a888c0d971c05da8aacbc9fbc7408d",
+      "phase4a_run_id": "run_050",
+      "sealed_seed": "42",
+      "policy": "strict"
+    },
+    "controlled/gru/market_only": {
+      "role": "exploratory",
+      "label": "controlled/gru/market_only",
+      "configuration_id": "cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7",
+      "phase4a_run_id": "run_102",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "controlled/gru/market_plus_coverage",
+      "configuration_id": "6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c",
+      "phase4a_run_id": "run_104",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_vader": {
+      "role": "exploratory",
+      "label": "controlled/gru/market_plus_vader",
+      "configuration_id": "50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800",
+      "phase4a_run_id": "run_107",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "controlled/gru/market_plus_finbert",
+      "configuration_id": "e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8",
+      "phase4a_run_id": "run_110",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "controlled/gru/market_plus_cryptobert",
+      "configuration_id": "6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d",
+      "phase4a_run_id": "run_113",
+      "sealed_seed": "ensemble",
+      "policy": "strict"
+    },
+    "retrospective/logistic/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "retrospective/logistic/market_plus_coverage",
+      "configuration_id": "ffd7fa951929f9f3a4b03488eef069900a678e85d2b4430c9197bc2a8e995daf",
+      "phase4a_run_id": "run_024",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_vader": {
+      "role": "exploratory",
+      "label": "retrospective/logistic/market_plus_vader",
+      "configuration_id": "1c2ce49e3a86b9e2988dca67405a417991c416b78021f5211d3b20248618830d",
+      "phase4a_run_id": "run_025",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "retrospective/logistic/market_plus_finbert",
+      "configuration_id": "47b4ab7dcde3b0d8b028dd4409721070f9639006c1100abafa6d7ac68f61d4d5",
+      "phase4a_run_id": "run_026",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "retrospective/logistic/market_plus_cryptobert",
+      "configuration_id": "6b74ff5906f4c08cc892b0315cca09bd6d642962acf77fc5d33e63a6045362a1",
+      "phase4a_run_id": "run_027",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "retrospective/xgboost/market_plus_coverage",
+      "configuration_id": "4418533cc93cffd37bf5081c82bf341cfd8b2d96f8937672ccf5d08d4fb3b147",
+      "phase4a_run_id": "run_057",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_vader": {
+      "role": "exploratory",
+      "label": "retrospective/xgboost/market_plus_vader",
+      "configuration_id": "bb0c4ee4fe41c7022ebbf16e922ebe5188a87c1bf79f7585f86577f8176fdcc8",
+      "phase4a_run_id": "run_058",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "retrospective/xgboost/market_plus_finbert",
+      "configuration_id": "45ef5f1ee6837e232e35cd03cceeca21a6ad35a8ad618c6e94431c3769748192",
+      "phase4a_run_id": "run_059",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "retrospective/xgboost/market_plus_cryptobert",
+      "configuration_id": "7fa52eb52fbd27532b9e644be36007674695eee6773266b59ceb39c27ce774df",
+      "phase4a_run_id": "run_060",
+      "sealed_seed": "42",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_coverage": {
+      "role": "exploratory",
+      "label": "retrospective/gru/market_plus_coverage",
+      "configuration_id": "20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316",
+      "phase4a_run_id": "run_105",
+      "sealed_seed": "ensemble",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_vader": {
+      "role": "exploratory",
+      "label": "retrospective/gru/market_plus_vader",
+      "configuration_id": "f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684",
+      "phase4a_run_id": "run_108",
+      "sealed_seed": "ensemble",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_finbert": {
+      "role": "exploratory",
+      "label": "retrospective/gru/market_plus_finbert",
+      "configuration_id": "69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce",
+      "phase4a_run_id": "run_111",
+      "sealed_seed": "ensemble",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_cryptobert": {
+      "role": "exploratory",
+      "label": "retrospective/gru/market_plus_cryptobert",
+      "configuration_id": "e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728",
+      "phase4a_run_id": "run_114",
+      "sealed_seed": "ensemble",
+      "policy": "retrospective"
+    },
+    "baseline/majority/market_only": {
+      "role": "exploratory",
+      "label": "baseline/majority/market_only",
+      "configuration_id": "50afd7970a16b88bdd04f60412e0fdd6248289ee15a0de0f27aa29b3b4a6dbcd",
+      "phase4a_run_id": "run_001",
+      "sealed_seed": "hard",
+      "policy": "strict"
+    },
+    "baseline/persistence/market_only": {
+      "role": "exploratory",
+      "label": "baseline/persistence/market_only",
+      "configuration_id": "731905bfc7f40733ec631e9ef9ebafa5a9f2c1dcc601b523850e8b6ed062d7b6",
+      "phase4a_run_id": "run_002",
+      "sealed_seed": "hard",
+      "policy": "strict"
+    },
+    "buy_and_hold": {
+      "role": "benchmark",
+      "label": "BTC buy-and-hold",
+      "configuration_id": null,
+      "phase4a_run_id": null,
+      "sealed_seed": null,
+      "policy": null,
+      "position": 1
+    },
+    "always_cash": {
+      "role": "benchmark",
+      "label": "Always cash",
+      "configuration_id": null,
+      "phase4a_run_id": null,
+      "sealed_seed": null,
+      "policy": null,
+      "position": 0
+    }
+  },
+  "simulations": 690,
+  "rows": {
+    "daily_portfolio": 251620,
+    "completed_trades": 26835
+  },
+  "accounting_checks": {
+    "compound_equity": true,
+    "fee_and_trade_reconciliation": true,
+    "holdings_and_cash_reconcile": true,
+    "terminal_flat": true,
+    "identical_open_to_open_benchmark_horizons": true
+  },
+  "limitations": [
+    "The idealized close-to-close result assumes access to an already observed close and is only a theoretical diagnostic.",
+    "Immediate open assumes zero decision-to-fill latency at the UTC boundary.",
+    "Delayed open holds a shifted interval, one day after the forecast target opens.",
+    "Daily vendor bars are execution proxies. Costs are illustrative and do not measure fees, spreads, slippage, market impact or capacity.",
+    "This retrospective trading analysis reuses the 2024 classification holdout and is not independent evidence of live profitability.",
+    "No forecasts were refit, and the frozen directional class was used directly without return-based selection."
+  ],
+  "preservation_after": {
+    "files_checked": 347,
+    "passed": true,
+    "baseline_sha256": "d35ac4ff4bc344185e96d850154bc0013796f28afe2a22f1fb9d7b7f14f36937"
+  },
+  "output_sha256": {
+    "results/phase5/backtest_summary.csv": "8567e1ed37fff076c3666ff0f786edd6307b6df8740a4bb01984abbfba4406da",
+    "results/phase5/daily_portfolio_results.parquet": "9e94a81de8c4703fa0913cb22b6058bb36fd3c672aea9bf5ebfc54c88fb63684",
+    "results/phase5/execution_sensitivity.csv": "41733ce78d2a51bd8450e68a9e1d6f856a66d2f7d65e6a7363b4ce58dc0305b9",
+    "results/phase5/financial_metric_dictionary.json": "05d64c089e0499619523013f9caa5e38dfe6eb8ff2b696296ccfdaad4ddd7d6b",
+    "results/phase5/plots/daily_returns_delayed_open.png": "d63ce904a170af348ac395a3e7ec01bf1cd79d3e1036543965783aa81e7b1dce",
+    "results/phase5/plots/drawdowns_delayed_open.png": "930ab81f06d4349c36b2611ea17754a42328f1632b83666d447167758341b37d",
+    "results/phase5/plots/equity_delayed_open.png": "90d1347cee14575304889fa3166f503123da4d129c14b449317c698d36b0367f",
+    "results/phase5/plots/execution_timing_sensitivity.png": "dc55693dba98b495a6c0ae69d0765dd775ff9a3dd1f40f816587ff9007bfcdfc",
+    "results/phase5/plots/monthly_returns_delayed_open.png": "0faac2482dcbf5c6f063b21ac5e78d2755decca8203b3bf1b65d35189151c5d6",
+    "results/phase5/plots/positions_and_trade_markers.png": "bc924eeada97cc17b889adad61180f0210f56a45f8b9975369dd556614e312cb",
+    "results/phase5/plots/risk_return_delayed_open.png": "fe10c59d50d038b22d168a1491b4a9c80af20fd779e1060b42d44a2d18817349",
+    "results/phase5/plots/transaction_cost_sensitivity.png": "79e810c78344305ac464bab940cb0ed72907255689683ecc8ad22be0460c4fc3",
+    "results/phase5/trade_ledger.csv": "6743574ccaec03c5739de48c73fbd76f7712a2b144f63640399e31cacd8dc6e5",
+    "results/phase5/transaction_cost_sensitivity.csv": "f8491e9ebe5f464a7a1111a20efe2b8016f9ef0f70fa2acf842fd2013451bafa"
+  },
+  "finished_at_utc": "2026-12-31T04:58:27.790201+00:00",
+  "elapsed_seconds": 11.1840735
+}

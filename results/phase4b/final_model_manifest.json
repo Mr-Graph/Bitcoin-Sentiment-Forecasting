@@ -1,0 +1,3732 @@
+{
+  "frozen_manifest_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4",
+  "threshold": 0.5,
+  "primary_comparison": {
+    "policy": "strict",
+    "family": "logistic",
+    "group": "market_plus_finbert",
+    "reference": "market_plus_coverage",
+    "cohort": "common",
+    "additional_locked_cohort": "matched_strict",
+    "controlled_comparison": "shared market-only hyperparameters"
+  },
+  "experiments": {
+    "independent/logistic/market_only": {
+      "configuration_id": "c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5",
+      "phase4a_run_id": "run_003",
+      "experiment": "independent",
+      "model": "logistic",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_coverage": {
+      "configuration_id": "ad2871fb3c843187dd3c1999229911cf4cdd227df9d3a4d1a6ece480cca7d21f",
+      "phase4a_run_id": "run_007",
+      "experiment": "independent",
+      "model": "logistic",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_vader": {
+      "configuration_id": "04a724f8b9f041b4f806fbdbc581111527708f6786f753cf728992a22ec02806",
+      "phase4a_run_id": "run_012",
+      "experiment": "independent",
+      "model": "logistic",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_finbert": {
+      "configuration_id": "679378bc9d617b818b10c284e54c8aac9fdf7f3227819856ccc8ecd0fd46b1dd",
+      "phase4a_run_id": "run_017",
+      "experiment": "independent",
+      "model": "logistic",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "independent/logistic/market_plus_cryptobert": {
+      "configuration_id": "2c9801b854d8df855924bc8176c00b7533d1d2a40d30c56504d04ff5837eb236",
+      "phase4a_run_id": "run_022",
+      "experiment": "independent",
+      "model": "logistic",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_only": {
+      "configuration_id": "9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8",
+      "phase4a_run_id": "run_028",
+      "experiment": "independent",
+      "model": "xgboost",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_coverage": {
+      "configuration_id": "ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7",
+      "phase4a_run_id": "run_032",
+      "experiment": "independent",
+      "model": "xgboost",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_vader": {
+      "configuration_id": "972b7e9da767e976f8985848030f097f0887b81800b2bbb2367556f05249abe7",
+      "phase4a_run_id": "run_042",
+      "experiment": "independent",
+      "model": "xgboost",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_finbert": {
+      "configuration_id": "7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126",
+      "phase4a_run_id": "run_043",
+      "experiment": "independent",
+      "model": "xgboost",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "independent/xgboost/market_plus_cryptobert": {
+      "configuration_id": "952ff1ec3220d3436abedb52534e8215c95e12d304de72aa6ab66f444eaed93d",
+      "phase4a_run_id": "run_055",
+      "experiment": "independent",
+      "model": "xgboost",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "independent/gru/market_only": {
+      "configuration_id": "cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7",
+      "phase4a_run_id": "run_102",
+      "experiment": "independent",
+      "model": "gru",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_coverage": {
+      "configuration_id": "a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a",
+      "phase4a_run_id": "run_103",
+      "experiment": "independent",
+      "model": "gru",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_vader": {
+      "configuration_id": "caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816",
+      "phase4a_run_id": "run_106",
+      "experiment": "independent",
+      "model": "gru",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_finbert": {
+      "configuration_id": "f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c",
+      "phase4a_run_id": "run_109",
+      "experiment": "independent",
+      "model": "gru",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "independent/gru/market_plus_cryptobert": {
+      "configuration_id": "240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4",
+      "phase4a_run_id": "run_112",
+      "experiment": "independent",
+      "model": "gru",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_only": {
+      "configuration_id": "c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5",
+      "phase4a_run_id": "run_003",
+      "experiment": "controlled",
+      "model": "logistic",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_coverage": {
+      "configuration_id": "2b502aa3ac30c6707990c0081a166ae9c92f4bbfe8ea5c055c8f668bb6d72e2f",
+      "phase4a_run_id": "run_006",
+      "experiment": "controlled",
+      "model": "logistic",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_vader": {
+      "configuration_id": "c0cfea1241999cc701c533706c48ebb01d827380acd4f546fbf38d515663e467",
+      "phase4a_run_id": "run_009",
+      "experiment": "controlled",
+      "model": "logistic",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_finbert": {
+      "configuration_id": "a1bef46b5c5cd2c994ca6e1188b3c6d23a310db149a9802a0c173e011c189468",
+      "phase4a_run_id": "run_014",
+      "experiment": "controlled",
+      "model": "logistic",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "controlled/logistic/market_plus_cryptobert": {
+      "configuration_id": "d601a0cb1fa95608884c78c4b605a42e2f5929db75f92118a34f8800cc88c13e",
+      "phase4a_run_id": "run_019",
+      "experiment": "controlled",
+      "model": "logistic",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_only": {
+      "configuration_id": "9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8",
+      "phase4a_run_id": "run_028",
+      "experiment": "controlled",
+      "model": "xgboost",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_coverage": {
+      "configuration_id": "ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7",
+      "phase4a_run_id": "run_032",
+      "experiment": "controlled",
+      "model": "xgboost",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_vader": {
+      "configuration_id": "dbcaed04c44d6fdba50eb9b68fd91b8e9866aafa61e12a1af8caa76cf30b2903",
+      "phase4a_run_id": "run_036",
+      "experiment": "controlled",
+      "model": "xgboost",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_finbert": {
+      "configuration_id": "7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126",
+      "phase4a_run_id": "run_043",
+      "experiment": "controlled",
+      "model": "xgboost",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "controlled/xgboost/market_plus_cryptobert": {
+      "configuration_id": "daf0d6164f2bf20af6ec8ef874c58d42c3a888c0d971c05da8aacbc9fbc7408d",
+      "phase4a_run_id": "run_050",
+      "experiment": "controlled",
+      "model": "xgboost",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "controlled/gru/market_only": {
+      "configuration_id": "cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7",
+      "phase4a_run_id": "run_102",
+      "experiment": "controlled",
+      "model": "gru",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_coverage": {
+      "configuration_id": "6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c",
+      "phase4a_run_id": "run_104",
+      "experiment": "controlled",
+      "model": "gru",
+      "group": "market_plus_coverage",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_vader": {
+      "configuration_id": "50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800",
+      "phase4a_run_id": "run_107",
+      "experiment": "controlled",
+      "model": "gru",
+      "group": "market_plus_vader",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_finbert": {
+      "configuration_id": "e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8",
+      "phase4a_run_id": "run_110",
+      "experiment": "controlled",
+      "model": "gru",
+      "group": "market_plus_finbert",
+      "policy": "strict"
+    },
+    "controlled/gru/market_plus_cryptobert": {
+      "configuration_id": "6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d",
+      "phase4a_run_id": "run_113",
+      "experiment": "controlled",
+      "model": "gru",
+      "group": "market_plus_cryptobert",
+      "policy": "strict"
+    },
+    "retrospective/logistic/market_plus_coverage": {
+      "configuration_id": "ffd7fa951929f9f3a4b03488eef069900a678e85d2b4430c9197bc2a8e995daf",
+      "phase4a_run_id": "run_024",
+      "experiment": "retrospective",
+      "model": "logistic",
+      "group": "market_plus_coverage",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_vader": {
+      "configuration_id": "1c2ce49e3a86b9e2988dca67405a417991c416b78021f5211d3b20248618830d",
+      "phase4a_run_id": "run_025",
+      "experiment": "retrospective",
+      "model": "logistic",
+      "group": "market_plus_vader",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_finbert": {
+      "configuration_id": "47b4ab7dcde3b0d8b028dd4409721070f9639006c1100abafa6d7ac68f61d4d5",
+      "phase4a_run_id": "run_026",
+      "experiment": "retrospective",
+      "model": "logistic",
+      "group": "market_plus_finbert",
+      "policy": "retrospective"
+    },
+    "retrospective/logistic/market_plus_cryptobert": {
+      "configuration_id": "6b74ff5906f4c08cc892b0315cca09bd6d642962acf77fc5d33e63a6045362a1",
+      "phase4a_run_id": "run_027",
+      "experiment": "retrospective",
+      "model": "logistic",
+      "group": "market_plus_cryptobert",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_coverage": {
+      "configuration_id": "4418533cc93cffd37bf5081c82bf341cfd8b2d96f8937672ccf5d08d4fb3b147",
+      "phase4a_run_id": "run_057",
+      "experiment": "retrospective",
+      "model": "xgboost",
+      "group": "market_plus_coverage",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_vader": {
+      "configuration_id": "bb0c4ee4fe41c7022ebbf16e922ebe5188a87c1bf79f7585f86577f8176fdcc8",
+      "phase4a_run_id": "run_058",
+      "experiment": "retrospective",
+      "model": "xgboost",
+      "group": "market_plus_vader",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_finbert": {
+      "configuration_id": "45ef5f1ee6837e232e35cd03cceeca21a6ad35a8ad618c6e94431c3769748192",
+      "phase4a_run_id": "run_059",
+      "experiment": "retrospective",
+      "model": "xgboost",
+      "group": "market_plus_finbert",
+      "policy": "retrospective"
+    },
+    "retrospective/xgboost/market_plus_cryptobert": {
+      "configuration_id": "7fa52eb52fbd27532b9e644be36007674695eee6773266b59ceb39c27ce774df",
+      "phase4a_run_id": "run_060",
+      "experiment": "retrospective",
+      "model": "xgboost",
+      "group": "market_plus_cryptobert",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_coverage": {
+      "configuration_id": "20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316",
+      "phase4a_run_id": "run_105",
+      "experiment": "retrospective",
+      "model": "gru",
+      "group": "market_plus_coverage",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_vader": {
+      "configuration_id": "f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684",
+      "phase4a_run_id": "run_108",
+      "experiment": "retrospective",
+      "model": "gru",
+      "group": "market_plus_vader",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_finbert": {
+      "configuration_id": "69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce",
+      "phase4a_run_id": "run_111",
+      "experiment": "retrospective",
+      "model": "gru",
+      "group": "market_plus_finbert",
+      "policy": "retrospective"
+    },
+    "retrospective/gru/market_plus_cryptobert": {
+      "configuration_id": "e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728",
+      "phase4a_run_id": "run_114",
+      "experiment": "retrospective",
+      "model": "gru",
+      "group": "market_plus_cryptobert",
+      "policy": "retrospective"
+    },
+    "baseline/majority/market_only": {
+      "configuration_id": "50afd7970a16b88bdd04f60412e0fdd6248289ee15a0de0f27aa29b3b4a6dbcd",
+      "phase4a_run_id": "run_001",
+      "experiment": "baseline",
+      "model": "majority",
+      "group": "market_only",
+      "policy": "strict"
+    },
+    "baseline/persistence/market_only": {
+      "configuration_id": "731905bfc7f40733ec631e9ef9ebafa5a9f2c1dcc601b523850e8b6ed062d7b6",
+      "phase4a_run_id": "run_002",
+      "experiment": "baseline",
+      "model": "persistence",
+      "group": "market_only",
+      "policy": "strict"
+    }
+  },
+  "configurations": {
+    "c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_only",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.01
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d"
+        ],
+        "predictor_path": "data/processed/phase3/market_features.parquet",
+        "predictor_sha256": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0009334999999999205,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5/scaler.joblib",
+        "sha256": "5fb7f24e2ed60e1ea687d4e71ff1762e49317eac98bd653a0a2cc1ec39dbf3df"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/c6a11d826810d437a23456bce033fedd13bd186c796404aff39581000afa32e5/seed_42.joblib",
+          "parameter_count": 11,
+          "train_seconds": 0.0031982079999997026,
+          "inference_seconds": 0.00011579200000033651,
+          "sha256": "f813d7a317a18c769a52b4c4fbcaab352764eb578630b26f03683b1ec7ef2779"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "ad2871fb3c843187dd3c1999229911cf4cdd227df9d3a4d1a6ece480cca7d21f": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.1
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/strict/market_plus_coverage.parquet",
+        "predictor_sha256": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.000861957999999774,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/ad2871fb3c843187dd3c1999229911cf4cdd227df9d3a4d1a6ece480cca7d21f/scaler.joblib",
+        "sha256": "48e9b3c6f7e0ff9cb63c850436821ed72e623e97447371e214a04ecee10b05f0"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/ad2871fb3c843187dd3c1999229911cf4cdd227df9d3a4d1a6ece480cca7d21f/seed_42.joblib",
+          "parameter_count": 22,
+          "train_seconds": 0.001418833999999869,
+          "inference_seconds": 0.0001072500000001142,
+          "sha256": "bb91dd717cf8f2f0c3539400b337163bad8f354b623cc09c4f0e69b4d3f7f6c7"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "04a724f8b9f041b4f806fbdbc581111527708f6786f753cf728992a22ec02806": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_limited_ffill.parquet",
+        "predictor_sha256": "0a6cc81b4ec1169a38a58e1e44b28ea0c8b5a5690974d1b12e1d1032b936039e",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0009135829999999956,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/04a724f8b9f041b4f806fbdbc581111527708f6786f753cf728992a22ec02806/scaler.joblib",
+        "sha256": "d9666c97553d18cb7e082f9f38ccfa64375b7350d3d5c99f2ed191106d99f8df"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/04a724f8b9f041b4f806fbdbc581111527708f6786f753cf728992a22ec02806/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0026676249999999513,
+          "inference_seconds": 0.00010933300000015578,
+          "sha256": "615ffbf7f783dd72280436f8f6289da5fa30557fe9ca63b2aa078cc8d26bbd34"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "679378bc9d617b818b10c284e54c8aac9fdf7f3227819856ccc8ecd0fd46b1dd": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/finbert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "b675127282cf36b130c3139009e351dbe5669306b44a5868393f431501c11b74",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008644579999996793,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/679378bc9d617b818b10c284e54c8aac9fdf7f3227819856ccc8ecd0fd46b1dd/scaler.joblib",
+        "sha256": "a56ab6b7fe78f8807feeb1d80c126a1f163c05d846bff51bb6d27a6f73427689"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/679378bc9d617b818b10c284e54c8aac9fdf7f3227819856ccc8ecd0fd46b1dd/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.002009624999999904,
+          "inference_seconds": 0.00010741600000008233,
+          "sha256": "c199258b1e5ac4c97823f78e0488be3a5be92fed228a7eb3834e8bd7d1e4e8b2"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "2c9801b854d8df855924bc8176c00b7533d1d2a40d30c56504d04ff5837eb236": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.1
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "a5281c3d619b6fc343727229c378dc64db293d7738c3a5a0be7889a2507e3ee8",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.000875750000000064,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/2c9801b854d8df855924bc8176c00b7533d1d2a40d30c56504d04ff5837eb236/scaler.joblib",
+        "sha256": "e7f54b19abc3cd8e279b67072f98fa020b9eaafeb30815e9cd663d7144de4ef0"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/2c9801b854d8df855924bc8176c00b7533d1d2a40d30c56504d04ff5837eb236/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.001749790999999945,
+          "inference_seconds": 0.00011091600000012747,
+          "sha256": "8c1e7c952453fff92cff647634c6240108b7535042a9cbf9868ea29d4ff1c833"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_only",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d"
+        ],
+        "predictor_path": "data/processed/phase3/market_features.parquet",
+        "predictor_sha256": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/9fd2fc6957031c37e9bbd52528e131e2d6f1bea099056f6f1e83a2df308afed8/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.010232416000000022,
+          "inference_seconds": 0.0003389999999998672,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "698402bc67e014f08506081741d0dae0fae7d28f531b29d1f50b29cb2ea4f6ea"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/strict/market_plus_coverage.parquet",
+        "predictor_sha256": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/ee9c77c36a42856b8924a7d363738db1cadf35426b30647d85b04cb007b6ccd7/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.005686374999999799,
+          "inference_seconds": 0.00020070799999993838,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "3eb6462671b2797d4407afaf471883366db83d7ebea01052e4e16eef04149deb"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "972b7e9da767e976f8985848030f097f0887b81800b2bbb2367556f05249abe7": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "native",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_native.parquet",
+        "predictor_sha256": "f8dc64d15ef90a01ee7b566c64ade85f017c39fd9808b6235be4e39997ca3f32",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/972b7e9da767e976f8985848030f097f0887b81800b2bbb2367556f05249abe7/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.00815245799999964,
+          "inference_seconds": 0.00021137500000012466,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "b032f9da541f44110949a377796a5d4b29e70e6a8553d2d1935367ba13e2921d"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/finbert/predictors_zero.parquet",
+        "predictor_sha256": "9252a7025399341741eeb8fa88c3f267dca0ce8e45ce174d789085d0ecd8957f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/7c5fe5f52a0c6cb84237ffb41e60bf661c9535715cf8eeb7c30c2dfe53aff126/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.006834791999999812,
+          "inference_seconds": 0.00020904200000027018,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "e370281a9590179eba09004c40c6d124c7fbdd1bcb588dc59929a1b9f7ec65dc"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "952ff1ec3220d3436abedb52534e8215c95e12d304de72aa6ab66f444eaed93d": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "expanding_mean",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_expanding_mean.parquet",
+        "predictor_sha256": "2226fac2456503c6945a4596368762ef2589b334576acaccd8457862465f6d90",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/952ff1ec3220d3436abedb52534e8215c95e12d304de72aa6ab66f444eaed93d/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.006960040999999695,
+          "inference_seconds": 0.00020612500000005696,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "a7787372e70771ba4ba1aafe9c1a72a025b17b483398852e64f30694e4259647"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_only",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d"
+        ],
+        "predictor_path": "data/processed/phase3/market_features.parquet",
+        "predictor_sha256": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-06",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 693,
+      "scaler_seconds": 0.0012015419999999999,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7/scaler.joblib",
+        "sha256": "4023453afe75369261f8820b4ae8ba25bd7009ab49a6709ab0f29cdce01bf105"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7/seed_42.pt",
+          "parameter_count": 4257,
+          "train_seconds": 0.9789907500000004,
+          "inference_seconds": 0.0022324169999996535,
+          "sha256": "198527d76d4fadf01cc4bdb6f86a2485d53bbd039d4c7010cb184c0f2ea42191"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7/seed_123.pt",
+          "parameter_count": 4257,
+          "train_seconds": 0.13493241699999992,
+          "inference_seconds": 0.0019890000000000185,
+          "sha256": "c67d55ff4219c3b1c7cd45c03c1662c0746f7383a65310a5fd3b680f5438443c"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/cc26a253383c2f6ca1d6d5cc55042c28e9c3cc969c4a28ff1c4426a969a23dd7/seed_2026.pt",
+          "parameter_count": 4257,
+          "train_seconds": 0.12841083300000022,
+          "inference_seconds": 0.0019163750000004143,
+          "sha256": "9147dfa1a38d29592b43663566d6c563f22a638836fa02c5ad67cba68691c091"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 16
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/strict/market_plus_coverage.parquet",
+        "predictor_sha256": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0011823749999999578,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a/scaler.joblib",
+        "sha256": "cf8f6950656bd223a111dc3537fcc5fb8ea9849bf8f3a9a7bc5d32a08171b14e"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a/seed_42.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.15765987500000023,
+          "inference_seconds": 0.0010642079999998444,
+          "sha256": "3490fd7a1874074b25eab581ecdbc0aee5046113af21bbc2a53dbfeb2f5c43db"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a/seed_123.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.15609033299999986,
+          "inference_seconds": 0.0010252079999997221,
+          "sha256": "813e32f26169093f3f45ad634aa7676b8eb62cd70d026bafea9326ca5fda0cd6"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/a0e60f49c71b9e1ca4e14e1857e724148e13f992355fd84ac95a21eab6d8a77a/seed_2026.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.1561707910000001,
+          "inference_seconds": 0.0010722499999999968,
+          "sha256": "c236649d9c50fb57145a08ea630d8977a5926f16a3ce276a115fd67de6a04bc4"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_zero.parquet",
+        "predictor_sha256": "cd257f0069d27b3a1da1adb95f39e31b19f27b12c7c66d883743e515f65e84f6",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0012496669999997323,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816/scaler.joblib",
+        "sha256": "71ef2b7bd1a4b382cfbfb08a5435d2898e1cdff058a2e3421f714b4996b9718a"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.08043620900000015,
+          "inference_seconds": 0.0010668329999994342,
+          "sha256": "5c9df44953af999019ebf8ac8385422fcfe0a8cf3f0b4f70c673ca1196953b2b"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.0796729169999999,
+          "inference_seconds": 0.001067416999999793,
+          "sha256": "c4f0f67bd9d1e95f4777d2384024e52e903a3780768d0766793bb2ea98039136"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/caea9b6b6692902a578d3ef3ce7a5c70e7f4e80f864b2ccd7da8be6347518816/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07954079199999953,
+          "inference_seconds": 0.001047500000000312,
+          "sha256": "c829324db9834bca9b192262b2fd81e05cb0db87871eaddc00b0e8127b9c823d"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "expanding_mean",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/finbert/predictors_expanding_mean.parquet",
+        "predictor_sha256": "34fcd51fa64120acdf12f02658968c59b725f22a2e84fdac0c23504be62e25ce",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0012641249999996163,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c/scaler.joblib",
+        "sha256": "a4ca8b02af9e23562aab9377203d337518a08d0d7809ee795ffa71cfbd1cbc46"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.08046812500000033,
+          "inference_seconds": 0.001060000000000727,
+          "sha256": "49449b536531c9f2fbc9b5c67123e6214fcb8c547a90d607a8e7b81671e5e584"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07991037499999987,
+          "inference_seconds": 0.0010706249999996587,
+          "sha256": "bd3eac40c4eb578ab7ae148a525b21e5ea2f296b4b4342bd645b41b4eb5d5607"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/f7a6336aa60ee0bff658b27d46355d10a85eea8ad5acf1ab49318d9a43bb469c/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07957995800000006,
+          "inference_seconds": 0.0010596249999998975,
+          "sha256": "a03bc8712944cb408886d49135d23f8662d03f21a1369c14e42cf904780a111d"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 16,
+          "epochs": 16
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "a5281c3d619b6fc343727229c378dc64db293d7738c3a5a0be7889a2507e3ee8",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0012771669999995794,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4/scaler.joblib",
+        "sha256": "21b6e99fe8d134329fec3e7046b7ad19048d134e030e95d9e65c6d50dff6c3be"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4/seed_42.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.13244958299999965,
+          "inference_seconds": 0.0006955419999998824,
+          "sha256": "85b760358f6412df016f5915996edd979ac8087619326d0823eb50b353aae5ef"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4/seed_123.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.1309918330000004,
+          "inference_seconds": 0.0006712499999999011,
+          "sha256": "38eeaf5da58a4171ebfcf92a918d9ca790d6e30f02ce1176ba172670a4100589"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/240124921475519e688658df26c06152cbe27a69c0a18a916466cfabfd67e8a4/seed_2026.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.13153925000000033,
+          "inference_seconds": 0.0006802080000003485,
+          "sha256": "254e7f130108be753360bb1a03e8921519a520cc6016a61251c8b81888cc2ad5"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "2b502aa3ac30c6707990c0081a166ae9c92f4bbfe8ea5c055c8f668bb6d72e2f": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.01
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/strict/market_plus_coverage.parquet",
+        "predictor_sha256": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0009142500000001164,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/2b502aa3ac30c6707990c0081a166ae9c92f4bbfe8ea5c055c8f668bb6d72e2f/scaler.joblib",
+        "sha256": "48e9b3c6f7e0ff9cb63c850436821ed72e623e97447371e214a04ecee10b05f0"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/2b502aa3ac30c6707990c0081a166ae9c92f4bbfe8ea5c055c8f668bb6d72e2f/seed_42.joblib",
+          "parameter_count": 22,
+          "train_seconds": 0.0011442910000001305,
+          "inference_seconds": 0.000108916000000292,
+          "sha256": "37f67f0c41536715436dab749f42fade59009d0eec2d8b028d899bcd126b3178"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "c0cfea1241999cc701c533706c48ebb01d827380acd4f546fbf38d515663e467": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.01
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_zero.parquet",
+        "predictor_sha256": "cd257f0069d27b3a1da1adb95f39e31b19f27b12c7c66d883743e515f65e84f6",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008982499999996563,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/c0cfea1241999cc701c533706c48ebb01d827380acd4f546fbf38d515663e467/scaler.joblib",
+        "sha256": "8b48b6301201ee98d5e35a6e1fee24de08abcaa4c2aa4681104786ac8fb870d6"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/c0cfea1241999cc701c533706c48ebb01d827380acd4f546fbf38d515663e467/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0011462909999995219,
+          "inference_seconds": 0.00011245899999945408,
+          "sha256": "c2e9f4ce6d6bd1c29b6e438e30cdd7fe5514d35bfb80ae0c6efd6b466b55c3bb"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "a1bef46b5c5cd2c994ca6e1188b3c6d23a310db149a9802a0c173e011c189468": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.01
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/finbert/predictors_zero.parquet",
+        "predictor_sha256": "9252a7025399341741eeb8fa88c3f267dca0ce8e45ce174d789085d0ecd8957f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008587909999997478,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/a1bef46b5c5cd2c994ca6e1188b3c6d23a310db149a9802a0c173e011c189468/scaler.joblib",
+        "sha256": "3fc72664b9cadc6eae28ce9ae6424a18005981569d5181165dbc561cd17c8f08"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/a1bef46b5c5cd2c994ca6e1188b3c6d23a310db149a9802a0c173e011c189468/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0013169169999995844,
+          "inference_seconds": 0.0001099590000004369,
+          "sha256": "3fc2582737e7a6a28691ca958f2b22944045f27a17f824e8feb214665fffa809"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "d601a0cb1fa95608884c78c4b605a42e2f5929db75f92118a34f8800cc88c13e": {
+      "specification": {
+        "model": "logistic",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.01
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_zero.parquet",
+        "predictor_sha256": "30827b53f0b5fade947d65501fedabc2afbfe72c0ddace121310568a3ebd39c3",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008598330000006982,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/d601a0cb1fa95608884c78c4b605a42e2f5929db75f92118a34f8800cc88c13e/scaler.joblib",
+        "sha256": "7ff2d1d51603be50152a340d5856e673e269f58392add24d956c82aa7f6889cb"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/d601a0cb1fa95608884c78c4b605a42e2f5929db75f92118a34f8800cc88c13e/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0010977499999995644,
+          "inference_seconds": 0.00010937500000007816,
+          "sha256": "eab6512c5a7210d42662c7a9c3bb97b21a239c00e72f3ddbd0e8771b5d357f8c"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "dbcaed04c44d6fdba50eb9b68fd91b8e9866aafa61e12a1af8caa76cf30b2903": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_zero.parquet",
+        "predictor_sha256": "cd257f0069d27b3a1da1adb95f39e31b19f27b12c7c66d883743e515f65e84f6",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/dbcaed04c44d6fdba50eb9b68fd91b8e9866aafa61e12a1af8caa76cf30b2903/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.007087499999999913,
+          "inference_seconds": 0.00021700000000013375,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "34ee488c1914e7762f7ed016a1a952808dce561afcc77ace1b01fc25c17622cb"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "daf0d6164f2bf20af6ec8ef874c58d42c3a888c0d971c05da8aacbc9fbc7408d": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_zero.parquet",
+        "predictor_sha256": "30827b53f0b5fade947d65501fedabc2afbfe72c0ddace121310568a3ebd39c3",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/daf0d6164f2bf20af6ec8ef874c58d42c3a888c0d971c05da8aacbc9fbc7408d/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.006763166999999903,
+          "inference_seconds": 0.00020883299999940874,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "7811778aeb572663bd17ca3080acfafa967c50b329da8420877af3c21705f0bb"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/strict/market_plus_coverage.parquet",
+        "predictor_sha256": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-06",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 693,
+      "scaler_seconds": 0.0013724579999996322,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c/scaler.joblib",
+        "sha256": "eac0fd0e721c5c2d85fe84a97df37fa71dae7f3feb58ae1472655b02645e3017"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c/seed_42.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.13035200000000025,
+          "inference_seconds": 0.002045374999999794,
+          "sha256": "786695a13080b472ad6ef6a9024c90cbe19bcc88a4219005c958b181caa1e8a3"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c/seed_123.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.1290334160000004,
+          "inference_seconds": 0.001993124999999374,
+          "sha256": "81e1a306e3aabaa5933db315ff485bd5ed8bf8d5f1ef3137fa00a776a0348af4"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/6d5800400715f0aa56d46ece97b9abdd2aa6ffeb95fecf36705581433490631c/seed_2026.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.12896775000000016,
+          "inference_seconds": 0.0019915409999997635,
+          "sha256": "5271154f179dc1ee2663e5ddaca553844dee8182afa0112bba4117fe88a2d2b2"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/vader/predictors_zero.parquet",
+        "predictor_sha256": "cd257f0069d27b3a1da1adb95f39e31b19f27b12c7c66d883743e515f65e84f6",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-06",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 693,
+      "scaler_seconds": 0.0017436249999995823,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800/scaler.joblib",
+        "sha256": "bb05b307e735819fadabfc1ba1d47c91161a224e6242f3495f59dc3cea42e2c0"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13117670799999992,
+          "inference_seconds": 0.0020798339999998916,
+          "sha256": "bbddf741e458ac90997400170e614c7bbabd0a729d85f82431363d59aeb04144"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13426166699999964,
+          "inference_seconds": 0.002087083000000156,
+          "sha256": "6004814fc4515847fca64e93393b9280cac05722ea53329a236a1db036de33b6"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/50b38a5bdb19f7b2b88b9e3663fd8d5ad5eca497b26f5891a2f1e346edff7800/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13098979200000027,
+          "inference_seconds": 0.002004374999999392,
+          "sha256": "34d8413a244154a9bde3ebddf17dcf7e1c3ae409bfcf2b536301d641e05f3572"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/finbert/predictors_zero.parquet",
+        "predictor_sha256": "9252a7025399341741eeb8fa88c3f267dca0ce8e45ce174d789085d0ecd8957f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-06",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 693,
+      "scaler_seconds": 0.0015013340000002984,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8/scaler.joblib",
+        "sha256": "5d48dfbb06c14087d1cf474b0c64f8471d619eeb8958331e04f89ae08ec5f5fc"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13198637500000032,
+          "inference_seconds": 0.002023333000000349,
+          "sha256": "f23c00ffba7d5df22bec61e3e65ad5ba3e119d988bd57893a526e2cdf0449c4b"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13065966699999976,
+          "inference_seconds": 0.002038125000000335,
+          "sha256": "f82ac526cee208a8f92da091b9ab35b49ea49fe1aaa3fcf1a26099ac23104aa0"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/e40aa07f257436c72190d2a5630260248ed4f9fc8852d33b3bce17d4c14f6fa8/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.1301873330000003,
+          "inference_seconds": 0.0020169580000004572,
+          "sha256": "0553148fb88bbd7b2fd2f075ea3ec23655d176d16e83579b8c452543c48a8a47"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d": {
+      "specification": {
+        "model": "gru",
+        "policy": "strict",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 14,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/strict/cryptobert/predictors_zero.parquet",
+        "predictor_sha256": "30827b53f0b5fade947d65501fedabc2afbfe72c0ddace121310568a3ebd39c3",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-06",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 693,
+      "scaler_seconds": 0.0014997499999997999,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d/scaler.joblib",
+        "sha256": "83594a2e20f90c24a236b6042d966b943bfe0de4bfc46b7221b58cab51a9029d"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.1309748749999997,
+          "inference_seconds": 0.0020129999999998205,
+          "sha256": "f7bc11328e9cb507e1569e54b105c17d203e2b09180d8e478b9d5c288934d30a"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.13051487500000025,
+          "inference_seconds": 0.0019976659999993984,
+          "sha256": "bbed2ad4ac247154e693abc12a8479fece2bfe93fdbcb132f2fc72edb7e0ef6b"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/6ccf5cc18253ba69e7d938d1ad4140a92c8213568dd7c680b4d57ec519901a6d/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.130810125,
+          "inference_seconds": 0.001998583999999859,
+          "sha256": "c925bf2cb8e4bb69d3d2a80ec3a1fdb9a5bced80d747524a967ecddcf8bdd74c"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "ffd7fa951929f9f3a4b03488eef069900a678e85d2b4430c9197bc2a8e995daf": {
+      "specification": {
+        "model": "logistic",
+        "policy": "retrospective",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.1
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/market_plus_coverage.parquet",
+        "predictor_sha256": "efa28857dd0d31d37d20d8ee1322bca7d1c5098ac53ecdb921d275d1c1c505cd",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0009259580000007261,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/ffd7fa951929f9f3a4b03488eef069900a678e85d2b4430c9197bc2a8e995daf/scaler.joblib",
+        "sha256": "5598570ccf0f7d3f8e56719d162c5eab70602087df87455272e8c16b62ecc991"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/ffd7fa951929f9f3a4b03488eef069900a678e85d2b4430c9197bc2a8e995daf/seed_42.joblib",
+          "parameter_count": 22,
+          "train_seconds": 0.0014912080000000216,
+          "inference_seconds": 0.00010808300000064719,
+          "sha256": "57f783cb5ef9f7c1d5850b8fc24ef965cbd0df707ca8ab1b231131f06c863625"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "1c2ce49e3a86b9e2988dca67405a417991c416b78021f5211d3b20248618830d": {
+      "specification": {
+        "model": "logistic",
+        "policy": "retrospective",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/vader/predictors_limited_ffill.parquet",
+        "predictor_sha256": "fa533920355fef370c2746721ed679bdfad17ac80df7c0c6b5f036b3db85d024",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0009183330000004375,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/1c2ce49e3a86b9e2988dca67405a417991c416b78021f5211d3b20248618830d/scaler.joblib",
+        "sha256": "07fb63fa43743810955b7cf0a2b3113efb71a9c8e9d871d7aa6ad01455b104b3"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/1c2ce49e3a86b9e2988dca67405a417991c416b78021f5211d3b20248618830d/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0022570840000000203,
+          "inference_seconds": 0.00011145800000011974,
+          "sha256": "678c77563b6bb776b52148eb1b52882c225d0ff93eac9b2a39466b90a3724358"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "47b4ab7dcde3b0d8b028dd4409721070f9639006c1100abafa6d7ac68f61d4d5": {
+      "specification": {
+        "model": "logistic",
+        "policy": "retrospective",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 1.0
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/finbert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "1234394a810e543c04e276fcbeae1c1246a745073a7ff3b27f211bdb712d2044",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008528329999997197,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/47b4ab7dcde3b0d8b028dd4409721070f9639006c1100abafa6d7ac68f61d4d5/scaler.joblib",
+        "sha256": "3c55feae32c6468f7096b70b4745c88a8141d3a7ea732b7693dd3481f22b4527"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/47b4ab7dcde3b0d8b028dd4409721070f9639006c1100abafa6d7ac68f61d4d5/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.00250204100000051,
+          "inference_seconds": 0.00011087499999984374,
+          "sha256": "3444bfe7400359254cf6c7967fc5042eeb02bb1032965c298fb3bea1da07d3a8"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "6b74ff5906f4c08cc892b0315cca09bd6d642962acf77fc5d33e63a6045362a1": {
+      "specification": {
+        "model": "logistic",
+        "policy": "retrospective",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "C": 0.1
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/cryptobert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "20973e42846fec61124d2f012090cf50a0137ca76ecc64c2f00b4de8c5c3aa39",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 709,
+      "scaler_seconds": 0.0008695410000001402,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/6b74ff5906f4c08cc892b0315cca09bd6d642962acf77fc5d33e63a6045362a1/scaler.joblib",
+        "sha256": "2f9b9db206a997831bdc8547232bd1f8083805f759beee66b1c095bfbce27d6d"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/6b74ff5906f4c08cc892b0315cca09bd6d642962acf77fc5d33e63a6045362a1/seed_42.joblib",
+          "parameter_count": 30,
+          "train_seconds": 0.0016102499999997022,
+          "inference_seconds": 0.00010862500000019537,
+          "sha256": "140b9c0114c841cb7ebee76dbf1cca296970188453d18d6ea15051768616cad4"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "4418533cc93cffd37bf5081c82bf341cfd8b2d96f8937672ccf5d08d4fb3b147": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "retrospective",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/market_plus_coverage.parquet",
+        "predictor_sha256": "efa28857dd0d31d37d20d8ee1322bca7d1c5098ac53ecdb921d275d1c1c505cd",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/4418533cc93cffd37bf5081c82bf341cfd8b2d96f8937672ccf5d08d4fb3b147/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.005754207999999927,
+          "inference_seconds": 0.0002093749999998451,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "3a426f505bf2d8ff20135d5ee3c1b1da0ba7928dc7514830971eb414a3d09fe1"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "bb0c4ee4fe41c7022ebbf16e922ebe5188a87c1bf79f7585f86577f8176fdcc8": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "retrospective",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "native",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/vader/predictors_native.parquet",
+        "predictor_sha256": "a6c4bbf6e77fa0c496198d65e6457667190a5c4428fd2131400d0601f5c8cc78",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/bb0c4ee4fe41c7022ebbf16e922ebe5188a87c1bf79f7585f86577f8176fdcc8/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.008121082999999807,
+          "inference_seconds": 0.0002192500000006703,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "60602646a0faf8fb2af75dbc2ef8387d5d6b14a142f75dbc5c94839159517b24"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "45ef5f1ee6837e232e35cd03cceeca21a6ad35a8ad618c6e94431c3769748192": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "retrospective",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/finbert/predictors_zero.parquet",
+        "predictor_sha256": "ed35434da12b7a67f193ff579d22f1d44210600709dcf6548d76826b0df42efb",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/45ef5f1ee6837e232e35cd03cceeca21a6ad35a8ad618c6e94431c3769748192/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.006976958000000089,
+          "inference_seconds": 0.00021129200000036263,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "daa3167187fe2f23dc5a67fcd3386587622de2920db3f54c68bea422d53d17d6"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "7fa52eb52fbd27532b9e644be36007674695eee6773266b59ceb39c27ce774df": {
+      "specification": {
+        "model": "xgboost",
+        "policy": "retrospective",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "min_child_weight": 8,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.1,
+          "max_depth": 1,
+          "learning_rate": 0.04,
+          "n_estimators": 60
+        },
+        "seeds": [
+          42
+        ],
+        "treatment": "expanding_mean",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/cryptobert/predictors_expanding_mean.parquet",
+        "predictor_sha256": "ee6be0dc8b3b1f273988f3158325a86853266043c3f98d0aee4aca8a82eb2c68",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/7fa52eb52fbd27532b9e644be36007674695eee6773266b59ceb39c27ce774df/seed_42.ubj",
+          "parameter_count": 120,
+          "train_seconds": 0.0069715000000005745,
+          "inference_seconds": 0.0002091250000004763,
+          "trees": 60,
+          "split_nodes": 60,
+          "parameter_count_definition": "Fitted leaf scores",
+          "sha256": "d03adb418a2280efbc739e50530197aab652b4e48bdd70fce07a923dfa52476f"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "42"
+    },
+    "20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316": {
+      "specification": {
+        "model": "gru",
+        "policy": "retrospective",
+        "group": "market_plus_coverage",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 16
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/market_plus_coverage.parquet",
+        "predictor_sha256": "efa28857dd0d31d37d20d8ee1322bca7d1c5098ac53ecdb921d275d1c1c505cd",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0010673749999998705,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316/scaler.joblib",
+        "sha256": "2c55975d5a5e80c53fc822f55a0e763410e063d8bc2fc47e5ef187e4411c5177"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316/seed_42.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.15801341700000027,
+          "inference_seconds": 0.001061958000000196,
+          "sha256": "879ac800772604cf686845eab7b549eb70d0063f6310e65bab88762e09333b06"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316/seed_123.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.1555592920000004,
+          "inference_seconds": 0.0010651670000001445,
+          "sha256": "b3e1c89d5c51e1e584bb5ef7d9df0128c269b8522cb70220db3cb205305cdcf4"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/20a4f093e0e82860664055e7e93027279db3ba9862c4a90fccc5a0de73a34316/seed_2026.pt",
+          "parameter_count": 5313,
+          "train_seconds": 0.15594800000000042,
+          "inference_seconds": 0.0010419170000002254,
+          "sha256": "12ee56084c223816db9eefb036835bc23edfd7c2b5cc565ac143f129e2ba8964"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684": {
+      "specification": {
+        "model": "gru",
+        "policy": "retrospective",
+        "group": "market_plus_vader",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "zero",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/vader/predictors_zero.parquet",
+        "predictor_sha256": "f48c14141bda2a398e7e4ed0dfe382c419dc4e3997b2c038c42af14c7cdd5b1f",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.001219500000000373,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684/scaler.joblib",
+        "sha256": "e5ea2f87a8a34e5678b6c94ed6da87e5169d5f554e7bf59521b255a20c58c5d6"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.08027566700000044,
+          "inference_seconds": 0.001093625000000209,
+          "sha256": "401f87468b85d156927ac000d4cbef2e698873aa7c3ad28d73aa7f0c39d0af54"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07953137500000107,
+          "inference_seconds": 0.0011378749999995108,
+          "sha256": "5812a079bba38ff8ae78a9df689a15da2488126b5934101ac26bdc059a521a9e"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/f45a15762c3227dab9b108a30ca2b3f17d99e3bcbf2e626d4162f3b405b4a684/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07949604100000052,
+          "inference_seconds": 0.0010799170000002078,
+          "sha256": "002fc01579893e594c0074f823b8934ee210e2cf4c30146a3ba96e908d8b94fa"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce": {
+      "specification": {
+        "model": "gru",
+        "policy": "retrospective",
+        "group": "market_plus_finbert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 32,
+          "epochs": 8
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "expanding_mean",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/finbert/predictors_expanding_mean.parquet",
+        "predictor_sha256": "df181959198db21911dffdbbea51cb721e9b5acacc59044c13bab5aed79ef42b",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0012309170000008862,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce/scaler.joblib",
+        "sha256": "4018dd052161b9bdc65604a228bd9c9246671298426a32da2b9201d74ccf91fa"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce/seed_42.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.08040779200000081,
+          "inference_seconds": 0.0010792920000000095,
+          "sha256": "a8766e6de2255ee71098ff562afc14cdb74b998ed7661ab26947872230d42333"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce/seed_123.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07989716599999852,
+          "inference_seconds": 0.0010627909999989527,
+          "sha256": "c821c6920c126eec040560555fd2882f6ca571a9e83e723fe2145f0639e79a93"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/69dce0682be4e71d948c10de2d11659d60e505c6d96713af6cfed1701eaa04ce/seed_2026.pt",
+          "parameter_count": 6081,
+          "train_seconds": 0.07947354100000048,
+          "inference_seconds": 0.0010451250000009793,
+          "sha256": "0105ed1550fe13cd63af8f284daa8311ddae92ebf3f4b36c7b975a69aa38860a"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728": {
+      "specification": {
+        "model": "gru",
+        "policy": "retrospective",
+        "group": "market_plus_cryptobert",
+        "threshold": 0.5,
+        "parameters": {
+          "num_layers": 1,
+          "batch_size": 64,
+          "learning_rate": 0.003,
+          "weight_decay": 0.001,
+          "dropout": 0.2,
+          "length": 7,
+          "hidden_size": 16,
+          "epochs": 16
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "treatment": "limited_ffill",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d",
+          "log_tweet_count",
+          "source_text_missing",
+          "sentiment_missing",
+          "dispersion_missing",
+          "inference_failure_present",
+          "collection_uncertain_tweet_count",
+          "days_since_last_observed_sentiment",
+          "no_sentiment_history",
+          "sentiment_change_1d_missing",
+          "sentiment_mean_3d_missing",
+          "sentiment_mean_7d_missing",
+          "mean_sentiment",
+          "std_sentiment",
+          "positive_proportion",
+          "negative_proportion",
+          "neutral_proportion",
+          "sentiment_change_1d",
+          "sentiment_mean_3d",
+          "sentiment_mean_7d"
+        ],
+        "predictor_path": "data/processed/phase3/retrospective/cryptobert/predictors_limited_ffill.parquet",
+        "predictor_sha256": "20973e42846fec61124d2f012090cf50a0137ca76ecc64c2f00b4de8c5c3aa39",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 680,
+      "fit_predictor_date_min": "2022-02-13",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 686,
+      "scaler_seconds": 0.0012085839999986803,
+      "preprocessing": {
+        "path": "data/processed/phase4b/models/e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728/scaler.joblib",
+        "sha256": "c3e729568fbdf41c7d317e69af692336df940ca5ff8084bfaf8cc3219f2c8385"
+      },
+      "fits": [
+        {
+          "seed": "42",
+          "path": "data/processed/phase4b/models/e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728/seed_42.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.13214145899999963,
+          "inference_seconds": 0.0006947920000008878,
+          "sha256": "19950388d3cb9764a542cbbc729518eaf62d502acc9c3ac535b90db45a0c1700"
+        },
+        {
+          "seed": "123",
+          "path": "data/processed/phase4b/models/e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728/seed_123.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.13108437500000036,
+          "inference_seconds": 0.0006880420000001664,
+          "sha256": "2cb040c28f5262b67df2ab768527cf9aa17d83d640c4ba88bb12381c5964e6bd"
+        },
+        {
+          "seed": "2026",
+          "path": "data/processed/phase4b/models/e7d1cc0877ba650d8c6eef0b4aa807e19eed440441f8077a32df154ea0e43728/seed_2026.pt",
+          "parameter_count": 2273,
+          "train_seconds": 0.13163616599999983,
+          "inference_seconds": 0.0006838750000000005,
+          "sha256": "ecf38a468a6547ca3817a6f2afd9f5e53a1fc8440d10369c8277b326f231d2d4"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "ensemble"
+    },
+    "50afd7970a16b88bdd04f60412e0fdd6248289ee15a0de0f27aa29b3b4a6dbcd": {
+      "specification": {
+        "model": "majority",
+        "policy": "strict",
+        "group": "market_only",
+        "threshold": 0.5,
+        "parameters": {
+          "rule": "Majority on final training labels, ties predict 0"
+        },
+        "seeds": [],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d"
+        ],
+        "predictor_path": "data/processed/phase3/market_features.parquet",
+        "predictor_sha256": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "hard",
+          "path": "data/processed/phase4b/models/50afd7970a16b88bdd04f60412e0fdd6248289ee15a0de0f27aa29b3b4a6dbcd/rule.json",
+          "parameter_count": 1,
+          "train_seconds": 0.000291499999999445,
+          "inference_seconds": 2.875000001623107e-06,
+          "sha256": "3cf68c83b95c4626a358fb8649558866e799863d6f4f3623b96bb0464bd3f288"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "hard"
+    },
+    "731905bfc7f40733ec631e9ef9ebafa5a9f2c1dcc601b523850e8b6ed062d7b6": {
+      "specification": {
+        "model": "persistence",
+        "policy": "strict",
+        "group": "market_only",
+        "threshold": 0.5,
+        "parameters": {
+          "rule": "1 when market return_1d is positive, otherwise 0. Both baselines emit class predictions only."
+        },
+        "seeds": [],
+        "treatment": "none",
+        "predictor_columns": [
+          "return_1d",
+          "log_return_1d",
+          "return_lag_1d",
+          "return_lag_2d",
+          "momentum_7d",
+          "rsi_14d",
+          "return_volatility_20d",
+          "volume_change_1d",
+          "price_vs_sma_7d",
+          "price_vs_sma_20d"
+        ],
+        "predictor_path": "data/processed/phase3/market_features.parquet",
+        "predictor_sha256": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+        "training_target_sha256": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+        "refit_protocol": {
+          "training_target_dates": "Eligible Phase 3 targets through 2023-12-31, inclusive",
+          "label_availability": "Every refit label must be available at the first held-out cutoff, 2024-01-01 00:00 UTC",
+          "tabular_training_rows_expected": 709,
+          "gru_training_rows_expected": 680,
+          "preprocessing": "Use frozen Phase 3 predictor allowlists and treatment. Fit StandardScaler anew on final training rows for Logistic Regression and unique feature days of final training windows for GRU. XGBoost uses original predictor scales.",
+          "gru": "Restrict training endpoints to Phase 3 eligibility for 30-day windows for every selected length. Use the frozen epochs and each listed seed independently, chronological batches, and average sigmoid probabilities before thresholding.",
+          "test_scoring": "Freeze models, scalers, threshold, feature groups and comparisons before opening 2024 outcomes. Use target-date split masks and common dates. Apply covered-day masks to the same predictions. No retuning, rolling model refits or test-fitted parameters.",
+          "policy_sensitivity": "Use selected strict model hyperparameters and treatment with retrospective predictors. Market-only and hard baselines are policy invariant."
+        }
+      },
+      "train_rows": 709,
+      "fit_predictor_date_min": "2022-01-21",
+      "fit_predictor_date_max": "2023-12-30",
+      "scaler_rows": 0,
+      "scaler_seconds": 0.0,
+      "preprocessing": null,
+      "fits": [
+        {
+          "seed": "hard",
+          "path": "data/processed/phase4b/models/731905bfc7f40733ec631e9ef9ebafa5a9f2c1dcc601b523850e8b6ed062d7b6/rule.json",
+          "parameter_count": 0,
+          "train_seconds": 0.0002579999999987592,
+          "inference_seconds": 5.625000000009095e-06,
+          "sha256": "ce775eefb55637e8a72abc9eb0c549dcb8594fb6e057f90f2f18dfbc88917972"
+        }
+      ],
+      "device": "cpu",
+      "summary_seed": "hard"
+    }
+  },
+  "test_target_dates": 366,
+  "bootstrap_plan": {
+    "resamples": 5000,
+    "block_days": [
+      7,
+      14
+    ],
+    "seed": 20241231,
+    "confidence": 0.95
+  }
+}

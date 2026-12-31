@@ -1,0 +1,1090 @@
+[
+  {
+    "policy": "strict",
+    "stage_order": 0,
+    "stage": "raw_snapshot",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 0,
+    "stage": "raw_snapshot",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 1,
+    "stage": "valid_creation_timestamp",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 1,
+    "stage": "valid_creation_timestamp",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 2,
+    "stage": "creation_in_research_period",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 68945,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 2,
+    "stage": "creation_in_research_period",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 68945,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 3,
+    "stage": "bitcoin_related",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 29661,
+    "tweets_on_research_calendar": 29661,
+    "days_with_tweets": 774,
+    "missing_days": 322,
+    "newly_missing_days": 5,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 3,
+    "stage": "bitcoin_related",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 29661,
+    "tweets_on_research_calendar": 29661,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 2,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 4,
+    "stage": "remove_retweets",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 28447,
+    "tweets_on_research_calendar": 28447,
+    "days_with_tweets": 774,
+    "missing_days": 322,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 4,
+    "stage": "remove_retweets",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 28447,
+    "tweets_on_research_calendar": 28447,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 5,
+    "stage": "remove_quote_tweets",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 3,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 5,
+    "stage": "remove_quote_tweets",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 3,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 6,
+    "stage": "nonempty_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 6,
+    "stage": "nonempty_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 7,
+    "stage": "meaningful_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 7,
+    "stage": "meaningful_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 8,
+    "stage": "valid_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 8,
+    "stage": "valid_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 9,
+    "stage": "unambiguous_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 9,
+    "stage": "unambiguous_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 10,
+    "stage": "unique_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 10,
+    "stage": "unique_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 11,
+    "stage": "known_collection_availability",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 673,
+    "missing_days": 423,
+    "newly_missing_days": 98,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 11,
+    "stage": "known_collection_availability",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 670,
+    "missing_days": 426,
+    "newly_missing_days": 98,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 12,
+    "stage": "consistent_timestamps",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 673,
+    "missing_days": 423,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 12,
+    "stage": "consistent_timestamps",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 670,
+    "missing_days": 426,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 13,
+    "stage": "availability_in_research_period",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 673,
+    "missing_days": 423,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 13,
+    "stage": "availability_in_research_period",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 18651,
+    "tweets_on_research_calendar": 18651,
+    "days_with_tweets": 670,
+    "missing_days": 426,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 14,
+    "stage": "remove_confident_non_english",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 18575,
+    "tweets_on_research_calendar": 18575,
+    "days_with_tweets": 673,
+    "missing_days": 423,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 14,
+    "stage": "remove_confident_non_english",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 18575,
+    "tweets_on_research_calendar": 18575,
+    "days_with_tweets": 670,
+    "missing_days": 426,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 15,
+    "stage": "unique_normalized_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 17348,
+    "tweets_on_research_calendar": 17348,
+    "days_with_tweets": 672,
+    "missing_days": 424,
+    "newly_missing_days": 1,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "strict",
+    "stage_order": 15,
+    "stage": "unique_normalized_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 17348,
+    "tweets_on_research_calendar": 17348,
+    "days_with_tweets": 669,
+    "missing_days": 427,
+    "newly_missing_days": 1,
+    "collection_uncertain_tweets_on_calendar": 0,
+    "longest_missing_interval": {
+      "days": 132,
+      "start": "2022-01-07",
+      "end": "2022-05-18"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 0,
+    "stage": "raw_snapshot",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 0,
+    "stage": "raw_snapshot",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 1,
+    "stage": "valid_creation_timestamp",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 1,
+    "stage": "valid_creation_timestamp",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 104379,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 2,
+    "stage": "creation_in_research_period",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 68945,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 779,
+    "missing_days": 317,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 2,
+    "stage": "creation_in_research_period",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 68945,
+    "tweets_on_research_calendar": 68945,
+    "days_with_tweets": 773,
+    "missing_days": 323,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 11510,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 3,
+    "stage": "bitcoin_related",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 29661,
+    "tweets_on_research_calendar": 29661,
+    "days_with_tweets": 774,
+    "missing_days": 322,
+    "newly_missing_days": 5,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 3,
+    "stage": "bitcoin_related",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 29661,
+    "tweets_on_research_calendar": 29661,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 2,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 4,
+    "stage": "remove_retweets",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 28447,
+    "tweets_on_research_calendar": 28447,
+    "days_with_tweets": 774,
+    "missing_days": 322,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 4,
+    "stage": "remove_retweets",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 28447,
+    "tweets_on_research_calendar": 28447,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 5234,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 5,
+    "stage": "remove_quote_tweets",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 3,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 5,
+    "stage": "remove_quote_tweets",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 3,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 6,
+    "stage": "nonempty_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 6,
+    "stage": "nonempty_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 7,
+    "stage": "meaningful_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 7,
+    "stage": "meaningful_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 8,
+    "stage": "valid_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 8,
+    "stage": "valid_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 9,
+    "stage": "unambiguous_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 9,
+    "stage": "unambiguous_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 10,
+    "stage": "unique_tweet_id",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 10,
+    "stage": "unique_tweet_id",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 11,
+    "stage": "known_collection_availability",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 11,
+    "stage": "known_collection_availability",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 12,
+    "stage": "consistent_timestamps",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 12,
+    "stage": "consistent_timestamps",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 13,
+    "stage": "availability_in_research_period",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 13,
+    "stage": "availability_in_research_period",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23628,
+    "tweets_on_research_calendar": 23628,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4977,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 14,
+    "stage": "remove_confident_non_english",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 23535,
+    "tweets_on_research_calendar": 23535,
+    "days_with_tweets": 771,
+    "missing_days": 325,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4960,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 14,
+    "stage": "remove_confident_non_english",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 23535,
+    "tweets_on_research_calendar": 23535,
+    "days_with_tweets": 768,
+    "missing_days": 328,
+    "newly_missing_days": 0,
+    "collection_uncertain_tweets_on_calendar": 4960,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 15,
+    "stage": "unique_normalized_text",
+    "date_basis": "creation",
+    "total_surviving_rows_all_dates": 21951,
+    "tweets_on_research_calendar": 21951,
+    "days_with_tweets": 770,
+    "missing_days": 326,
+    "newly_missing_days": 1,
+    "collection_uncertain_tweets_on_calendar": 4630,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  },
+  {
+    "policy": "retrospective",
+    "stage_order": 15,
+    "stage": "unique_normalized_text",
+    "date_basis": "alignment",
+    "total_surviving_rows_all_dates": 21951,
+    "tweets_on_research_calendar": 21951,
+    "days_with_tweets": 767,
+    "missing_days": 329,
+    "newly_missing_days": 1,
+    "collection_uncertain_tweets_on_calendar": 4630,
+    "longest_missing_interval": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "model_id": "vaderSentiment",
+  "revision": "3.3.2",
+  "license": "MIT",
+  "score_semantics": "Rule-based valence proportions and normalized compound; not neural posterior probabilities",
+  "documented_training_period": "VADER was published in 2014; this package includes later lexicon/emoji changes. No dated end-to-end lexicon construction manifest is supplied; no neural training period applies.",
+  "temporal_limitations": "The original method predates 2022, but exact resource construction cutoff is not independently certified. No claim of fully point-in-time validation.",
+  "source": "https://github.com/cjhutto/vaderSentiment",
+  "resource_files": [
+    {
+      "name": "vaderSentiment.py",
+      "sha256": "25cd814d23000b41c0e242d99960832c6620b3f1b844469173404500ce63206b"
+    },
+    {
+      "name": "vader_lexicon.txt",
+      "sha256": "1ec9c6e9ee19aade328f8beb393a6afa71a5bb3acf7d3cc22d4ef568df374bf5"
+    },
+    {
+      "name": "emoji_utf8_lexicon.txt",
+      "sha256": "b8d54223ae1ce22a3e12c1f745316b71678c328eb5f5d3063a842f37cfbe2823"
+    }
+  ]
+}

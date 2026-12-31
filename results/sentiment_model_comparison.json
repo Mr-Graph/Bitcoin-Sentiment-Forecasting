@@ -1,0 +1,535 @@
+{
+  "phase": 2,
+  "status": "completed",
+  "created_at_utc": "2026-12-30T17:56:13.103015+00:00",
+  "interpretation": "Descriptive comparison and agreement only, not classification accuracy or forecasting performance.",
+  "variants": {
+    "strict": {
+      "policy": "strict",
+      "interpretation": "Agreement and score correlations, not accuracy; no independent ground-truth labels are available.",
+      "methods": {
+        "vader": {
+          "successful_tweets": 17348,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 17348,
+            "mean": 0.14101596149412035,
+            "std": 0.41114733695782524,
+            "minimum": -0.9705,
+            "maximum": 0.9761,
+            "quantiles": {
+              "0.05": -0.5719,
+              "0.25": 0.0,
+              "0.5": 0.0,
+              "0.75": 0.4588,
+              "0.95": 0.8079949999999994
+            }
+          },
+          "class_counts": {
+            "negative": 4076,
+            "neutral": 5076,
+            "positive": 8196
+          },
+          "class_proportions": {
+            "negative": 0.2349550380447314,
+            "neutral": 0.2925985704403966,
+            "positive": 0.47244639151487205
+          },
+          "daily_mean_distribution": {
+            "count": 669,
+            "mean": 0.14127497475018258,
+            "std": 0.10576481507063865,
+            "minimum": -0.31458,
+            "maximum": 0.5627,
+            "quantiles": {
+              "0.05": -0.02961142857142857,
+              "0.25": 0.08074838709677418,
+              "0.5": 0.1387263157894737,
+              "0.75": 0.20741702127659573,
+              "0.95": 0.3172609032258066
+            }
+          }
+        },
+        "finbert": {
+          "successful_tweets": 17348,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 17348,
+            "mean": 0.02818140145180782,
+            "std": 0.3996778396916256,
+            "minimum": -0.9686202835291624,
+            "maximum": 0.9377926494926214,
+            "quantiles": {
+              "0.05": -0.8192715421319008,
+              "0.25": -0.07062877342104912,
+              "0.5": 0.030118772760033607,
+              "0.75": 0.16784161957912147,
+              "0.95": 0.7911767235025754
+            }
+          },
+          "class_counts": {
+            "negative": 2564,
+            "neutral": 12039,
+            "positive": 2745
+          },
+          "class_proportions": {
+            "negative": 0.14779801706248558,
+            "neutral": 0.6939704865114135,
+            "positive": 0.158231496426101
+          },
+          "daily_mean_distribution": {
+            "count": 669,
+            "mean": 0.02082482766623897,
+            "std": 0.11828552723159194,
+            "minimum": -0.6099892200902104,
+            "maximum": 0.467031292617321,
+            "quantiles": {
+              "0.05": -0.15842379794384423,
+              "0.25": -0.052331380481863844,
+              "0.5": 0.02531880369553199,
+              "0.75": 0.10026474886045263,
+              "0.95": 0.19111772377043965
+            }
+          }
+        },
+        "cryptobert": {
+          "successful_tweets": 17348,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 17348,
+            "mean": 0.2241557938431127,
+            "std": 0.3954835103310254,
+            "minimum": -0.9957382751163095,
+            "maximum": 0.931025630707154,
+            "quantiles": {
+              "0.05": -0.7415479125455022,
+              "0.25": 0.09067455702461302,
+              "0.5": 0.29362948797643185,
+              "0.75": 0.499364271221566,
+              "0.95": 0.6995981647720326
+            }
+          },
+          "class_counts": {
+            "negative": 2107,
+            "neutral": 10211,
+            "positive": 5030
+          },
+          "class_proportions": {
+            "negative": 0.12145492275766659,
+            "neutral": 0.5885981092921374,
+            "positive": 0.289946967950196
+          },
+          "daily_mean_distribution": {
+            "count": 669,
+            "mean": 0.22971346175945742,
+            "std": 0.12731223881639506,
+            "minimum": -0.3979731989093125,
+            "maximum": 0.7062100474722683,
+            "quantiles": {
+              "0.05": 0.023797247499387594,
+              "0.25": 0.14167757778577417,
+              "0.5": 0.2336113401734589,
+              "0.75": 0.31829891257879545,
+              "0.95": 0.4331671335680585
+            }
+          }
+        }
+      },
+      "pairwise": {
+        "vader__finbert": {
+          "tweet_score_correlations": {
+            "common_observations": 17348,
+            "pearson": 0.330659157890613,
+            "spearman": 0.3510323012030199
+          },
+          "class_agreement": 0.40978787180078396,
+          "class_agreement_denominator": 17348,
+          "class_contingency_rows": "vader",
+          "class_contingency_columns": "finbert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              1301,
+              2411,
+              364
+            ],
+            [
+              459,
+              4022,
+              595
+            ],
+            [
+              804,
+              5606,
+              1786
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 669,
+            "pearson": 0.3417674902888615,
+            "spearman": 0.3641229190516923
+          }
+        },
+        "vader__cryptobert": {
+          "tweet_score_correlations": {
+            "common_observations": 17348,
+            "pearson": 0.09189912183786793,
+            "spearman": 0.09140702466490207
+          },
+          "class_agreement": 0.31582891399584967,
+          "class_agreement_denominator": 17348,
+          "class_contingency_rows": "vader",
+          "class_contingency_columns": "cryptobert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              528,
+              2641,
+              907
+            ],
+            [
+              794,
+              2555,
+              1727
+            ],
+            [
+              785,
+              5015,
+              2396
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 669,
+            "pearson": 0.1901437380578529,
+            "spearman": 0.1760157234825816
+          }
+        },
+        "finbert__cryptobert": {
+          "tweet_score_correlations": {
+            "common_observations": 17348,
+            "pearson": 0.1761323977936062,
+            "spearman": 0.19272050778890867
+          },
+          "class_agreement": 0.47025593728383674,
+          "class_agreement_denominator": 17348,
+          "class_contingency_rows": "finbert",
+          "class_contingency_columns": "cryptobert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              447,
+              1716,
+              401
+            ],
+            [
+              1453,
+              6834,
+              3752
+            ],
+            [
+              207,
+              1661,
+              877
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 669,
+            "pearson": 0.3304115028844803,
+            "spearman": 0.3476992738303595
+          }
+        }
+      },
+      "all_three_common_successful_tweets": 17348,
+      "all_three_class_agreement": 0.15926908000922296,
+      "disagreement_examples": {
+        "path": "data/processed/phase2/examples/strict_disagreement_examples.csv",
+        "count": 30,
+        "selection": "Largest score spread plus short disagreements; examples are not ground-truth errors"
+      },
+      "short_and_uncertain_text": {
+        "short_definition": "Five or fewer whitespace-delimited words; descriptive subgroup only",
+        "short_common_tweets": 1481,
+        "short_class_agreement": 0.24577987846049967,
+        "language_uncertain_common_tweets": 2371,
+        "language_uncertain_class_agreement": 0.2205820328975116,
+        "handling": "All accepted short/uncertain texts are scored without invented context, deletion or relabeling. VADER may lack crypto vocabulary; FinBERT differs from tweet language; CryptoBERT has temporal overlap. Disagreement does not establish an error."
+      }
+    },
+    "retrospective": {
+      "policy": "retrospective",
+      "interpretation": "Agreement and score correlations, not accuracy; no independent ground-truth labels are available.",
+      "methods": {
+        "vader": {
+          "successful_tweets": 21951,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 21951,
+            "mean": 0.1484740467404674,
+            "std": 0.42422152411535297,
+            "minimum": -0.9726,
+            "maximum": 0.9927,
+            "quantiles": {
+              "0.05": -0.5994,
+              "0.25": 0.0,
+              "0.5": 0.0,
+              "0.75": 0.4927,
+              "0.95": 0.8254
+            }
+          },
+          "class_counts": {
+            "negative": 5171,
+            "neutral": 6163,
+            "positive": 10617
+          },
+          "class_proportions": {
+            "negative": 0.23557013347911257,
+            "neutral": 0.280761696505854,
+            "positive": 0.4836681700150335
+          },
+          "daily_mean_distribution": {
+            "count": 767,
+            "mean": 0.14489707119873005,
+            "std": 0.10579759342323224,
+            "minimum": -0.31458,
+            "maximum": 0.5627,
+            "quantiles": {
+              "0.05": -0.027987368421052625,
+              "0.25": 0.08237397660818715,
+              "0.5": 0.14423636363636363,
+              "0.75": 0.21078303225806452,
+              "0.95": 0.3166412777777776
+            }
+          }
+        },
+        "finbert": {
+          "successful_tweets": 21951,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 21951,
+            "mean": 0.02623781986258563,
+            "std": 0.3992608061159619,
+            "minimum": -0.9686202835291624,
+            "maximum": 0.9377926494926214,
+            "quantiles": {
+              "0.05": -0.817852278240025,
+              "0.25": -0.07257440313696861,
+              "0.5": 0.02923562377691269,
+              "0.75": 0.16239380184561014,
+              "0.95": 0.7920127864927053
+            }
+          },
+          "class_counts": {
+            "negative": 3269,
+            "neutral": 15264,
+            "positive": 3418
+          },
+          "class_proportions": {
+            "negative": 0.1489226003371145,
+            "neutral": 0.6953669536695367,
+            "positive": 0.15571044599334882
+          },
+          "daily_mean_distribution": {
+            "count": 767,
+            "mean": 0.018355061888987334,
+            "std": 0.11797694923381855,
+            "minimum": -0.6208768710494041,
+            "maximum": 0.467031292617321,
+            "quantiles": {
+              "0.05": -0.15950001531546068,
+              "0.25": -0.0518209193026026,
+              "0.5": 0.022022396933449352,
+              "0.75": 0.09609302720432547,
+              "0.95": 0.18716758597446093
+            }
+          }
+        },
+        "cryptobert": {
+          "successful_tweets": 21951,
+          "failed_tweets": 0,
+          "score_distribution": {
+            "count": 21951,
+            "mean": 0.22103474996260078,
+            "std": 0.39168790892233984,
+            "minimum": -0.9957382751163095,
+            "maximum": 0.9488072941894643,
+            "quantiles": {
+              "0.05": -0.7351487763226032,
+              "0.25": 0.09063961915671825,
+              "0.5": 0.28738944767974317,
+              "0.75": 0.4918068691622466,
+              "0.95": 0.6944416869810084
+            }
+          },
+          "class_counts": {
+            "negative": 2616,
+            "neutral": 13246,
+            "positive": 6089
+          },
+          "class_proportions": {
+            "negative": 0.11917452507858411,
+            "neutral": 0.6034349232381213,
+            "positive": 0.27739055168329463
+          },
+          "daily_mean_distribution": {
+            "count": 767,
+            "mean": 0.22700776809740258,
+            "std": 0.12182639058070308,
+            "minimum": -0.3979731989093125,
+            "maximum": 0.7062100474722683,
+            "quantiles": {
+              "0.05": 0.02531145183675108,
+              "0.25": 0.1455170478635104,
+              "0.5": 0.2285467732984086,
+              "0.75": 0.30745585405365294,
+              "0.95": 0.4177667039707763
+            }
+          }
+        }
+      },
+      "pairwise": {
+        "vader__finbert": {
+          "tweet_score_correlations": {
+            "common_observations": 21951,
+            "pearson": 0.3416081715546117,
+            "spearman": 0.36168544034087297
+          },
+          "class_agreement": 0.40189513006241173,
+          "class_agreement_denominator": 21951,
+          "class_contingency_rows": "vader",
+          "class_contingency_columns": "finbert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              1655,
+              3084,
+              432
+            ],
+            [
+              568,
+              4888,
+              707
+            ],
+            [
+              1046,
+              7292,
+              2279
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 767,
+            "pearson": 0.34653906231811904,
+            "spearman": 0.37451044635423253
+          }
+        },
+        "vader__cryptobert": {
+          "tweet_score_correlations": {
+            "common_observations": 21951,
+            "pearson": 0.09282003650038352,
+            "spearman": 0.09130153793399964
+          },
+          "class_agreement": 0.31114755592000365,
+          "class_agreement_denominator": 21951,
+          "class_contingency_rows": "vader",
+          "class_contingency_columns": "cryptobert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              671,
+              3401,
+              1099
+            ],
+            [
+              924,
+              3204,
+              2035
+            ],
+            [
+              1021,
+              6641,
+              2955
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 767,
+            "pearson": 0.17579492169415695,
+            "spearman": 0.16887474113253112
+          }
+        },
+        "finbert__cryptobert": {
+          "tweet_score_correlations": {
+            "common_observations": 21951,
+            "pearson": 0.17965701167450632,
+            "spearman": 0.19889358228734624
+          },
+          "class_agreement": 0.4823014896815635,
+          "class_agreement_denominator": 21951,
+          "class_contingency_rows": "finbert",
+          "class_contingency_columns": "cryptobert",
+          "class_order": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "class_contingency_counts": [
+            [
+              572,
+              2204,
+              493
+            ],
+            [
+              1787,
+              8948,
+              4529
+            ],
+            [
+              257,
+              2094,
+              1067
+            ]
+          ],
+          "daily_mean_correlations": {
+            "common_observations": 767,
+            "pearson": 0.3288193548083541,
+            "spearman": 0.3476483114674855
+          }
+        }
+      },
+      "all_three_common_successful_tweets": 21951,
+      "all_three_class_agreement": 0.1587171427269828,
+      "disagreement_examples": {
+        "path": "data/processed/phase2/examples/retrospective_disagreement_examples.csv",
+        "count": 30,
+        "selection": "Largest score spread plus short disagreements; examples are not ground-truth errors"
+      },
+      "short_and_uncertain_text": {
+        "short_definition": "Five or fewer whitespace-delimited words; descriptive subgroup only",
+        "short_common_tweets": 1805,
+        "short_class_agreement": 0.253185595567867,
+        "language_uncertain_common_tweets": 2945,
+        "language_uncertain_class_agreement": 0.23225806451612904,
+        "handling": "All accepted short/uncertain texts are scored without invented context, deletion or relabeling. VADER may lack crypto vocabulary; FinBERT differs from tweet language; CryptoBERT has temporal overlap. Disagreement does not establish an error."
+      }
+    }
+  },
+  "audit_config_sha256": "5e68da555711f4388366348b3140fa98cc6546526cccb125c7f799b0b37f9f9b"
+}

@@ -1,0 +1,19 @@
+{
+  "method": "cryptobert",
+  "started_at_utc": "2026-12-30T17:56:11.881862+00:00",
+  "unique_inputs": 21956,
+  "cache_hits": 21956,
+  "inputs_attempted": 0,
+  "device_validation": {
+    "status": "cache_only; see persisted device-validation events"
+  },
+  "inference_seconds": 0.0,
+  "validation": {
+    "passed": true,
+    "rows": 21956,
+    "successes": 21956,
+    "failures": 0
+  },
+  "elapsed_seconds": 2.065261499999999,
+  "completed_at_utc": "2026-12-30T17:56:12.946435+00:00"
+}

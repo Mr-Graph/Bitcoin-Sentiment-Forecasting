@@ -1,0 +1,81 @@
+{
+  "model_id": "ElKulako/cryptobert",
+  "revision": "9e37c910fe87727cb842a9ac55c6388256fe0f15",
+  "repository_created_at": "2022-06-20 02:29:26+00:00",
+  "repository_last_modified_at": "2025-05-26 11:52:00+00:00",
+  "retrieved_at_utc": "2026-12-30T17:38:48.142457+00:00",
+  "license_in_pinned_card": "mit",
+  "classifier_id2label": {
+    "0": "Bearish",
+    "1": "Neutral",
+    "2": "Bullish"
+  },
+  "classifier_label2id": {
+    "Bearish": 0,
+    "Bullish": 2,
+    "Neutral": 1
+  },
+  "canonical_id2label": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "documented_provenance": {
+    "license": "mit",
+    "base": "vinai/bertweet-base",
+    "base_training": "BERTweet card describes January 2012-August 2019 tweets plus 2020 COVID tweets",
+    "domain_training": "StockTwits November 2021-June 16 2022; Reddit May 2021-May 2022; Telegram November 16 2020-January 30 2021; Twitter May 2018",
+    "classifier_training": "Balanced 2M labelled StockTwits messages; exact classifier training cutoff not independently certified",
+    "checkpoint_cutoff": "Pinned repository revision is from 2025; end-to-end checkpoint training manifest unavailable",
+    "temporal_overlap": "Documented domain corpus overlaps January-June 2022; exact tweet contamination is unmeasured; not point-in-time validated",
+    "sources": [
+      "https://huggingface.co/ElKulako/cryptobert",
+      "https://huggingface.co/vinai/bertweet-base",
+      "https://ieeexplore.ieee.org/document/10223689"
+    ]
+  },
+  "checkpoint_format": "safetensors; no remote code; no training or fine-tuning",
+  "model_card_sha256": "17510b55c5aba9034d4d71f338c31bbcd8185296a919c680ec01d2f2e8394c05",
+  "checkpoint_files": [
+    {
+      "name": "README.md",
+      "bytes": 3698,
+      "sha256": "17510b55c5aba9034d4d71f338c31bbcd8185296a919c680ec01d2f2e8394c05"
+    },
+    {
+      "name": "config.json",
+      "bytes": 932,
+      "sha256": "b8692615f3f78d0f074c82c9c0708fd5130caa9ce252bcfd448c25fb5b1eafcb"
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 456356,
+      "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+    },
+    {
+      "name": "model.safetensors",
+      "bytes": 498620100,
+      "sha256": "fe34ba09b3d701ff2b4ee69205e42c8143fcee1f89fe3a0cf10444988634a3c9"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 957,
+      "sha256": "8293ae960b0a0852d4d3813118030a1149a3ed9fe37bc2e1e7b3c2e62eb2d4b7"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 2108586,
+      "sha256": "783c7e86aedf79dd0aae603805c9591f397ca4475620b58f9a9b78151e2cfb7c"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 1346,
+      "sha256": "e6d01bdb677a7b1b487070e0666a68da88922ff87ccb95999dbd5e23b8718360"
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 798293,
+      "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+    }
+  ]
+}

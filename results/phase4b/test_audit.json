@@ -1,0 +1,61 @@
+{
+  "phase": "4B",
+  "requested_stage": "score",
+  "status": "completed",
+  "started_at_utc": "2026-12-30T19:05:12.061361+00:00",
+  "preservation_before": {
+    "passed": true,
+    "files_checked": 223,
+    "baseline_sha256": "a89c3a4b549190438d3327cfee7627ea1dd27c1561d155a5a66bb1e9522087b9",
+    "phase4a_selection_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4"
+  },
+  "refit_seal": {
+    "sealed_at_utc": "2026-12-30T19:02:56.657526+00:00",
+    "target_labels_loaded_for_scoring": false,
+    "frozen_manifest_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4",
+    "bootstrap_plan_sha256": "b1a1470bf937b5c9b1807efc3f3d90abec34c76407e01369e576b3d110edba4b",
+    "prediction_sha256": "3c851ac027ab2a0a825d9c21ac6b429e103ecb36dc5723b2421d8e1c5bcf40d1",
+    "model_manifest_sha256": "b16e5f2ae664de3b116388ab6e2e7f90de1bb54db235eb656e41020bc1b7906f",
+    "prediction_rows": 28548,
+    "unique_configurations": 39,
+    "experiment_identities": 44,
+    "last_training_target_date": "2023-12-31",
+    "first_heldout_cutoff_utc": "2024-01-01 00:00:00+00:00",
+    "refit_elapsed_seconds": 6.272653791
+  },
+  "heldout_labels_opened_at_utc": "2026-12-30T19:05:13.287919+00:00",
+  "test_class_counts": {
+    "0": 175,
+    "1": 191
+  },
+  "test_rows": 366,
+  "matched_strict_test_rows": 242,
+  "matched_retrospective_test_rows": 242,
+  "trained_members": 65,
+  "probability_threshold": 0.5,
+  "output_sha256": {
+    "results/phase4b/final_model_manifest.json": "b16e5f2ae664de3b116388ab6e2e7f90de1bb54db235eb656e41020bc1b7906f",
+    "results/phase4b/gru_test_seed_metrics.csv": "d5f20159728f8410429fb9003697e73758c006985b3174b58bba778c9c9469b7",
+    "results/phase4b/plots/heldout_ablation.png": "43383be695707782801ae2fa4bc243cfaba2a35863535e156284c0a1fd8e6555",
+    "results/phase4b/plots/heldout_model_comparison.png": "f771073407a02422a311c4feae1fe6a9094a4e201598d20e0e1291aeddc11a0b",
+    "results/phase4b/plots/heldout_roc.png": "7ef024f7c50388e20026945790dd169a7d737ff7f17bd51f3366ef2d42e29522",
+    "results/phase4b/plots/paired_confidence_intervals.png": "a36f2e9801f4d11266d96e4d787b3931081f1eacab7e3e5a580d3db4059eb771",
+    "results/phase4b/plots/primary_confusion_matrices.png": "713e159acf5be041f004dde469db487577ee2b672996614150452115f21e2df1",
+    "results/phase4b/plots/quarterly_performance.png": "5b7dbe451424a1b4b562a9037917e9da43ce5c1d5b88a8a8deb0962b26153fd0",
+    "results/phase4b/plots/validation_vs_test.png": "c5fe70b8abf3be956f6ac9d2ed49c3169f17771359be9bdf4e5c226077c0c1af",
+    "results/phase4b/prediction_seal.json": "8bed33ce74279b1e092bc97c872bd71ef97e7e42b76e3e4f8c674011b6c9f234",
+    "results/phase4b/quarterly_test_metrics.csv": "76ce65031fdf02f5cf50d56f01426045f7cf1dd101b9a84f93d5845699bdf452",
+    "results/phase4b/statistical_analysis.json": "b9348f478f691fca2e37bcc1ab5ec583e5f4101a57da1ea95f3325473f927950",
+    "results/phase4b/test_ablation_results.csv": "22877fcc997b5e6daf4ce88008b6bae88713bfef5cb7d8cfbcaf37c5929e9fd3",
+    "results/phase4b/test_model_comparison.csv": "b65944dfbf29cfe38c549cd8cfb8dff679458525a11a5a2fdae2e4d1c9663ffe",
+    "results/phase4b/test_predictions.parquet": "3c851ac027ab2a0a825d9c21ac6b429e103ecb36dc5723b2421d8e1c5bcf40d1",
+    "results/phase4b/validation_vs_test.csv": "a498289aa1d7532ff01c00a05a81caa9f4b49a8797b23d10c66c2d32372feaa5"
+  },
+  "preservation_after": {
+    "passed": true,
+    "files_checked": 223,
+    "baseline_sha256": "a89c3a4b549190438d3327cfee7627ea1dd27c1561d155a5a66bb1e9522087b9",
+    "phase4a_selection_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4"
+  },
+  "finished_at_utc": "2026-12-30T19:05:20.001336+00:00"
+}

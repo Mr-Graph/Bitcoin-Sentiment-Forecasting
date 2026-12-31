@@ -1,0 +1,72 @@
+{
+  "method": "cryptobert",
+  "model": "ElKulako/cryptobert",
+  "revision": "9e37c910fe87727cb842a9ac55c6388256fe0f15",
+  "checkpoint_files": [
+    {
+      "name": "README.md",
+      "bytes": 3698,
+      "sha256": "17510b55c5aba9034d4d71f338c31bbcd8185296a919c680ec01d2f2e8394c05"
+    },
+    {
+      "name": "config.json",
+      "bytes": 932,
+      "sha256": "b8692615f3f78d0f074c82c9c0708fd5130caa9ce252bcfd448c25fb5b1eafcb"
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 456356,
+      "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+    },
+    {
+      "name": "model.safetensors",
+      "bytes": 498620100,
+      "sha256": "fe34ba09b3d701ff2b4ee69205e42c8143fcee1f89fe3a0cf10444988634a3c9"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 957,
+      "sha256": "8293ae960b0a0852d4d3813118030a1149a3ed9fe37bc2e1e7b3c2e62eb2d4b7"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 2108586,
+      "sha256": "783c7e86aedf79dd0aae603805c9591f397ca4475620b58f9a9b78151e2cfb7c"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 1346,
+      "sha256": "e6d01bdb677a7b1b487070e0666a68da88922ff87ccb95999dbd5e23b8718360"
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 798293,
+      "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+    }
+  ],
+  "settings": {
+    "device": "auto",
+    "max_length": 128,
+    "batch_size": 32,
+    "cpu_batch_size": 16,
+    "cpu_threads": 4,
+    "seed": 42,
+    "dtype": "float32",
+    "padding": "longest",
+    "truncation": true,
+    "tokenizer_use_fast": true,
+    "attention_implementation": "eager",
+    "parity_samples": 24,
+    "parity_atol": 0.0001,
+    "parity_rtol": 0.001
+  },
+  "software": {
+    "torch": "2.7.1",
+    "transformers": "4.53.2",
+    "tokenizers": "0.21.2",
+    "safetensors": "0.5.3",
+    "numpy": "2.0.2"
+  },
+  "input_transform": "exact text_clean; checkpoint tokenizer only",
+  "schema": 1
+}

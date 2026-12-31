@@ -1,0 +1,24 @@
+threshold: 0.5
+screen_seed: 42
+gru_seeds: [42, 123, 2026]
+cpu_threads: 2
+finite_treatments: [zero, limited_ffill, expanding_mean]
+xgboost_extra_treatment: native
+logistic:
+  C: [0.01, 0.1, 1.0]
+xgboost:
+  fixed: {min_child_weight: 8, subsample: 0.85, colsample_bytree: 0.85, reg_lambda: 5.0, reg_alpha: 0.1}
+  candidates:
+    - {max_depth: 1, learning_rate: 0.04, n_estimators: 60}
+    - {max_depth: 2, learning_rate: 0.04, n_estimators: 60}
+    - {max_depth: 2, learning_rate: 0.02, n_estimators: 120}
+    - {max_depth: 3, learning_rate: 0.03, n_estimators: 80}
+gru:
+  sequence_lengths: [7, 14, 30]
+  hidden_sizes: [16, 32]
+  epoch_budgets: [8, 16]
+  num_layers: 1
+  batch_size: 64
+  learning_rate: 0.003
+  weight_decay: 0.001
+  dropout: 0.20

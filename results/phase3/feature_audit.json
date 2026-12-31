@@ -1,0 +1,127 @@
+{
+  "phase": 3,
+  "status": "completed",
+  "started_at_utc": "2026-12-30T18:18:53.529903+00:00",
+  "preservation_before": {
+    "passed": true,
+    "files_checked": 141,
+    "baseline_sha256": "9805e7028ea050b70c6695062359479ba9265984fef76c3631cadb7f0b87b94b"
+  },
+  "input_sha256": {
+    "data/processed/btc_usd_ohlcv.parquet": "5cf4f334f3994e3a368e0a87ae8d1a87760b2aea6000f4d8ac252e6da64da586",
+    "data/processed/phase2/strict/vader_daily.parquet": "7405e30a17fb0cf6b3fe4837190d23f39e450a2e09e987c666d253e862a9e6ec",
+    "data/processed/phase2/strict/finbert_daily.parquet": "f6200d996d72ae2b42a029e1f335010cc85cfa770b691db22d3483b19d77b10e",
+    "data/processed/phase2/strict/cryptobert_daily.parquet": "7933145fd136bd378d396b75136e60a355d7b39e6eaf812f1c999cece51ec1e5",
+    "data/processed/phase2/retrospective/vader_daily.parquet": "021f4c92f1f4d91fc85e3dfd11d09300d33b3ccab656081efdf1805417e24a9c",
+    "data/processed/phase2/retrospective/finbert_daily.parquet": "d5daddd5c9aef9dba9731647b75990ec75d7125bcf4acf30476a5689d7aaf6e5",
+    "data/processed/phase2/retrospective/cryptobert_daily.parquet": "b833e13ca51b1009c4897954a9eb2bbd75ca6f158c78eaf1c64994d004ced3cd"
+  },
+  "config_sha256": "70a9950c4efce61de51f5867b6705a96ee09533fde27308d9400ad65bee74d2b",
+  "prefix_invariance": {
+    "passed": true,
+    "prefix_end_dates": [
+      "2022-01-06",
+      "2022-03-01",
+      "2022-12-31",
+      "2023-12-31"
+    ],
+    "market_prefixes": 4,
+    "sentiment_treatment_prefix_comparisons": 96
+  },
+  "rows": {
+    "calendar": 1096,
+    "available_targets": 1095,
+    "supervised_eligible": 1075,
+    "unavailable_targets": 1
+  },
+  "market_warmup": {
+    "initial_unusable_rows": 20,
+    "first_complete_decision_date": "2022-01-21",
+    "incomplete_rows_after_warmup": 0,
+    "missing_by_feature": {
+      "return_1d": 1,
+      "log_return_1d": 1,
+      "return_lag_1d": 2,
+      "return_lag_2d": 3,
+      "momentum_7d": 7,
+      "rsi_14d": 14,
+      "return_volatility_20d": 20,
+      "volume_change_1d": 1,
+      "price_vs_sma_7d": 6,
+      "price_vs_sma_20d": 19
+    }
+  },
+  "feature_counts": {
+    "market_only": 10,
+    "market_plus_coverage": 21,
+    "market_plus_vader": 29,
+    "market_plus_finbert": 29,
+    "market_plus_cryptobert": 29
+  },
+  "leakage_checks": {
+    "physical_target_separation": true,
+    "split_key": "target_date",
+    "prefix_invariance_checked": true,
+    "whole_day_cutoff": "[t+1] 00:00 UTC, including the close of bar t",
+    "selection_scope": "Feature formulas, candidate treatments and fold boundaries fixed in code/config. No 2024 outcomes used for selection or summarized.",
+    "phase4_preprocessing": "Fit scalers, encoders and other model preprocessing on the applicable training fold only."
+  },
+  "plots": [
+    "results/phase3/plots/market_indicators_pre2024.png",
+    "results/phase3/plots/monthly_sentiment_missingness_pre2024.png",
+    "results/phase3/plots/strict_finbert_fill_example.png"
+  ],
+  "preservation_after": {
+    "passed": true,
+    "files_checked": 141,
+    "baseline_sha256": "9805e7028ea050b70c6695062359479ba9265984fef76c3631cadb7f0b87b94b"
+  },
+  "artifacts": {
+    "data/processed/phase3/decision_index.parquet": "d14330c2ebf45667612e4659445de73b2482eed030d2390ecf382a9f2ab04b88",
+    "data/processed/phase3/market_features.parquet": "1d0bf4e0edc39d78f93b5391443c5790922bed50a0e89c2045a74a62da71cf01",
+    "data/processed/phase3/retrospective/cryptobert/canonical_sentiment.parquet": "f493f59f30f988dd7a394c8b1c6de7d86daef626137ba514485fa80a6e493232",
+    "data/processed/phase3/retrospective/cryptobert/predictors_expanding_mean.parquet": "ee6be0dc8b3b1f273988f3158325a86853266043c3f98d0aee4aca8a82eb2c68",
+    "data/processed/phase3/retrospective/cryptobert/predictors_limited_ffill.parquet": "20973e42846fec61124d2f012090cf50a0137ca76ecc64c2f00b4de8c5c3aa39",
+    "data/processed/phase3/retrospective/cryptobert/predictors_native.parquet": "19bb797982d35a1ede9f63a555393b091d07e829dc56bf30247d24341f51d79f",
+    "data/processed/phase3/retrospective/cryptobert/predictors_zero.parquet": "2da0eec4f15b040f5e3b1a02b91e638e4d77a70cedf8bb0c34325e72f194f1af",
+    "data/processed/phase3/retrospective/finbert/canonical_sentiment.parquet": "3aeba3b3d4bde7bd48e5efa1c71da56a6441b20fec63f959a7751f9150797292",
+    "data/processed/phase3/retrospective/finbert/predictors_expanding_mean.parquet": "df181959198db21911dffdbbea51cb721e9b5acacc59044c13bab5aed79ef42b",
+    "data/processed/phase3/retrospective/finbert/predictors_limited_ffill.parquet": "1234394a810e543c04e276fcbeae1c1246a745073a7ff3b27f211bdb712d2044",
+    "data/processed/phase3/retrospective/finbert/predictors_native.parquet": "3ea4937e29f512bcdf4f588cbc1080ecadc51df39c983df236f9b5c40970ffd2",
+    "data/processed/phase3/retrospective/finbert/predictors_zero.parquet": "ed35434da12b7a67f193ff579d22f1d44210600709dcf6548d76826b0df42efb",
+    "data/processed/phase3/retrospective/market_plus_coverage.parquet": "efa28857dd0d31d37d20d8ee1322bca7d1c5098ac53ecdb921d275d1c1c505cd",
+    "data/processed/phase3/retrospective/vader/canonical_sentiment.parquet": "27e6fe55a928813f48652bf0ac3d563ef86456f29ff0d1589beb23ed9aad6707",
+    "data/processed/phase3/retrospective/vader/predictors_expanding_mean.parquet": "6ad3196ed5a2bf41b65f98fe49edb3e338b0a13b68306257883a03bd79bf3237",
+    "data/processed/phase3/retrospective/vader/predictors_limited_ffill.parquet": "fa533920355fef370c2746721ed679bdfad17ac80df7c0c6b5f036b3db85d024",
+    "data/processed/phase3/retrospective/vader/predictors_native.parquet": "a6c4bbf6e77fa0c496198d65e6457667190a5c4428fd2131400d0601f5c8cc78",
+    "data/processed/phase3/retrospective/vader/predictors_zero.parquet": "f48c14141bda2a398e7e4ed0dfe382c419dc4e3997b2c038c42af14c7cdd5b1f",
+    "data/processed/phase3/sequence_windows.parquet": "69c3b49a99d9a3e994a34cd897ba091d66e465380e14b7503b4eaa4fb49d2fd8",
+    "data/processed/phase3/strict/cryptobert/canonical_sentiment.parquet": "f1ec9d7cc3fcfaec63089985d2ccaaea08888fa412cd9a907601ffdf0062a540",
+    "data/processed/phase3/strict/cryptobert/predictors_expanding_mean.parquet": "2226fac2456503c6945a4596368762ef2589b334576acaccd8457862465f6d90",
+    "data/processed/phase3/strict/cryptobert/predictors_limited_ffill.parquet": "a5281c3d619b6fc343727229c378dc64db293d7738c3a5a0be7889a2507e3ee8",
+    "data/processed/phase3/strict/cryptobert/predictors_native.parquet": "7b2e1745ce293408587c56849b934ded80877bc593bddc6193a70a2cdc632f19",
+    "data/processed/phase3/strict/cryptobert/predictors_zero.parquet": "30827b53f0b5fade947d65501fedabc2afbfe72c0ddace121310568a3ebd39c3",
+    "data/processed/phase3/strict/finbert/canonical_sentiment.parquet": "9917e404e63af7adcd0950147adcacd66bc2c34fcc6b4777462bb7809ae7e092",
+    "data/processed/phase3/strict/finbert/predictors_expanding_mean.parquet": "34fcd51fa64120acdf12f02658968c59b725f22a2e84fdac0c23504be62e25ce",
+    "data/processed/phase3/strict/finbert/predictors_limited_ffill.parquet": "b675127282cf36b130c3139009e351dbe5669306b44a5868393f431501c11b74",
+    "data/processed/phase3/strict/finbert/predictors_native.parquet": "996d58ec9b82634848e213e9e139fd5fb59016c2c7f24b760e53302d22c19dcd",
+    "data/processed/phase3/strict/finbert/predictors_zero.parquet": "9252a7025399341741eeb8fa88c3f267dca0ce8e45ce174d789085d0ecd8957f",
+    "data/processed/phase3/strict/market_plus_coverage.parquet": "c1255bb0819a6a1eb6ca636b25bce0e674f071461cc18dc02d2862876dc0249f",
+    "data/processed/phase3/strict/vader/canonical_sentiment.parquet": "deae6977933847c72b7eda81bbf54e1fc8d77348009f40de898eb036dfae6f56",
+    "data/processed/phase3/strict/vader/predictors_expanding_mean.parquet": "ca62df29345482c7b0162cf1bbce6bcd5c46ff016d112d8bd1b8180a0dfc867e",
+    "data/processed/phase3/strict/vader/predictors_limited_ffill.parquet": "0a6cc81b4ec1169a38a58e1e44b28ea0c8b5a5690974d1b12e1d1032b936039e",
+    "data/processed/phase3/strict/vader/predictors_native.parquet": "f8dc64d15ef90a01ee7b566c64ade85f017c39fd9808b6235be4e39997ca3f32",
+    "data/processed/phase3/strict/vader/predictors_zero.parquet": "cd257f0069d27b3a1da1adb95f39e31b19f27b12c7c66d883743e515f65e84f6",
+    "data/processed/phase3/targets.parquet": "a3550d86d1beaefd29fe9d7319f92afc7d957caa3e822ca135529f5d98b3a620",
+    "data/processed/phase3/validation_folds.parquet": "4d2f109e604669aa70263eca7645fd2551e9c5dc8671751f9777a9e196549b75",
+    "results/phase3/experiment_manifest_retrospective.json": "c56115033a76af1532f3ce8ac93370c7a1232eb8d1c70e15502f122aad6b41e3",
+    "results/phase3/experiment_manifest_strict.json": "fba1411b4431b69c3741db35a1dd58b63f1be46d172c3eb36504f5ca10748f64",
+    "results/phase3/feature_dictionary.json": "0ee8f25c0f307ce7c2d0673598759de8b4f28afe608c562528ca59f94f61e150",
+    "results/phase3/missing_data_comparison.json": "2b99d63072db9de11ebe553a6d081508739c99bb902120195b7f8a7af025d8fe",
+    "results/phase3/plots/market_indicators_pre2024.png": "66dfb129ae76ce5625c06f12b8cab75be297d1a6cde01eff5c495339adc7789d",
+    "results/phase3/plots/monthly_sentiment_missingness_pre2024.png": "285d9438d420d2da0d1f365f882b0f928b13fab3b6caef772f77cd1353411933",
+    "results/phase3/plots/strict_finbert_fill_example.png": "643f741ee4eb43286c2de3ce3ddbce3256b7d7adb21d0e8067cf2cd8392027f6",
+    "results/phase3/split_summary.json": "5fc76074974e4c083cb34b6036f613c361260a94447160e4522cddd6d326839f"
+  },
+  "finished_at_utc": "2026-12-30T18:18:55.885282+00:00"
+}

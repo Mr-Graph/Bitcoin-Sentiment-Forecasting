@@ -1,0 +1,241 @@
+{
+  "plan": {
+    "resamples": 5000,
+    "block_days": [
+      7,
+      14
+    ],
+    "seed": 20241231,
+    "confidence": 0.95
+  },
+  "primary": {
+    "policy": "strict",
+    "family": "logistic",
+    "group": "market_plus_finbert",
+    "reference": "market_plus_coverage",
+    "cohort": "common",
+    "additional_locked_cohort": "matched_strict",
+    "controlled_comparison": "shared market-only hyperparameters"
+  },
+  "analyses": [
+    {
+      "comparison": "independent",
+      "cohort": "common",
+      "block_days": 7,
+      "observed_pairs": 366,
+      "min_resampled_pairs": 366,
+      "max_resampled_pairs": 366,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.04918032786885246,
+        "interval": [
+          0.00819672131147541,
+          0.09016393442622951
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.04592370979805535,
+        "interval": [
+          0.006241063091164864,
+          0.08528644263797718
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "independent",
+      "cohort": "matched_strict",
+      "block_days": 7,
+      "observed_pairs": 242,
+      "min_resampled_pairs": 145,
+      "max_resampled_pairs": 304,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.0743801652892562,
+        "interval": [
+          0.019683109464258153,
+          0.12773722627737227
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.07108648056923919,
+        "interval": [
+          0.015917637085924148,
+          0.12477353510064265
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "controlled",
+      "cohort": "common",
+      "block_days": 7,
+      "observed_pairs": 366,
+      "min_resampled_pairs": 366,
+      "max_resampled_pairs": 366,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.04371584699453552,
+        "interval": [
+          0.00819672131147541,
+          0.08196721311475409
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.043081525804038893,
+        "interval": [
+          0.007439696959882541,
+          0.08134467494403066
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "controlled",
+      "cohort": "matched_strict",
+      "block_days": 7,
+      "observed_pairs": 242,
+      "min_resampled_pairs": 145,
+      "max_resampled_pairs": 304,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.028925619834710745,
+        "interval": [
+          -0.013044902221378387,
+          0.071435685828116
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.027777777777777776,
+        "interval": [
+          -0.015526754416260361,
+          0.07110685040280482
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "independent",
+      "cohort": "common",
+      "block_days": 14,
+      "observed_pairs": 366,
+      "min_resampled_pairs": 366,
+      "max_resampled_pairs": 366,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.04918032786885246,
+        "interval": [
+          0.00819672131147541,
+          0.09016393442622951
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.04592370979805535,
+        "interval": [
+          0.003940471563674057,
+          0.08808777357096681
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "independent",
+      "cohort": "matched_strict",
+      "block_days": 14,
+      "observed_pairs": 242,
+      "min_resampled_pairs": 132,
+      "max_resampled_pairs": 325,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.0743801652892562,
+        "interval": [
+          0.012144524617996609,
+          0.13285362853628518
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.07108648056923919,
+        "interval": [
+          0.008580515951439882,
+          0.13016273274747844
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "controlled",
+      "cohort": "common",
+      "block_days": 14,
+      "observed_pairs": 366,
+      "min_resampled_pairs": 366,
+      "max_resampled_pairs": 366,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.04371584699453552,
+        "interval": [
+          0.01092896174863388,
+          0.07923497267759563
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.043081525804038893,
+        "interval": [
+          0.011001856202090566,
+          0.07855081058317213
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    },
+    {
+      "comparison": "controlled",
+      "cohort": "matched_strict",
+      "block_days": 14,
+      "observed_pairs": 242,
+      "min_resampled_pairs": 132,
+      "max_resampled_pairs": 325,
+      "empty_resamples": 0,
+      "accuracy": {
+        "observed_difference": 0.028925619834710745,
+        "interval": [
+          -0.0096630083016744,
+          0.06513618190904544
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      },
+      "balanced_accuracy": {
+        "observed_difference": 0.027777777777777776,
+        "interval": [
+          -0.01247207521051089,
+          0.06447439621781727
+        ],
+        "valid_resamples": 5000,
+        "invalid_resamples": 0
+      }
+    }
+  ],
+  "method": "Non-circular overlapping calendar blocks sampled uniformly with replacement. Concatenate blocks and truncate to 366 dates. Apply the matched mask after sampling. Use paired correctness differences and percentile quantiles. Accuracy excludes empty matched samples. Balanced accuracy also excludes samples lacking either class.",
+  "assumptions": "Approximate intervals describe the fixed fitted predictions on this calendar and assume dependence is captured sufficiently by the chosen block length. They do not incorporate refit uncertainty, model selection uncertainty or regime changes. Non-circular blocks weight edge dates less often. The 14-day result is a dependence sensitivity check.",
+  "multiplicity": "The independent common-cohort 7-day comparison is primary. The controlled and matched comparisons and 14-day intervals are supporting diagnostics. Intervals are nominal and unadjusted. Other comparisons are exploratory, with multiple comparisons and no replacement primary."
+}

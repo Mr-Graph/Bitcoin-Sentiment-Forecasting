@@ -1,0 +1,14 @@
+{
+  "sealed_at_utc": "2026-12-30T19:02:56.657526+00:00",
+  "target_labels_loaded_for_scoring": false,
+  "frozen_manifest_sha256": "282e41e82550aadb658fb5e33c94ea60c1e181e55529cd801a89365d22e8ebe4",
+  "bootstrap_plan_sha256": "b1a1470bf937b5c9b1807efc3f3d90abec34c76407e01369e576b3d110edba4b",
+  "prediction_sha256": "3c851ac027ab2a0a825d9c21ac6b429e103ecb36dc5723b2421d8e1c5bcf40d1",
+  "model_manifest_sha256": "b16e5f2ae664de3b116388ab6e2e7f90de1bb54db235eb656e41020bc1b7906f",
+  "prediction_rows": 28548,
+  "unique_configurations": 39,
+  "experiment_identities": 44,
+  "last_training_target_date": "2023-12-31",
+  "first_heldout_cutoff_utc": "2024-01-01 00:00:00+00:00",
+  "refit_elapsed_seconds": 6.272653791
+}

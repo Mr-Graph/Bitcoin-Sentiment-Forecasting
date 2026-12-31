@@ -1,0 +1,28 @@
+{
+  "purpose": "Pre-Phase-1.1 hashes of primary Phase 1 artifacts; none may be overwritten",
+  "files": {
+    "Phase1_Review.zip": "5333eb05a7415802928f02a18570d64081c105fbbc0cc7aa094959946c2269d5",
+    "config/phase1.yaml": "cb568cc7f88fa050419f4c743610ec9dc720d527afcddce8f3ba323ea215c3fa",
+    "data/processed/bitcoin_tweets.parquet": "4e69f09317b9dab2d4bd9b6f7cbe9eebc8f86c5a661078fe967c34d93ed33129",
+    "data/processed/btc_usd_ohlcv.csv": "8a0f6df6f8527b7de2649d9bf4554a4fee015d39416ff009048f8f2b6a7df869",
+    "data/processed/btc_usd_ohlcv.parquet": "5cf4f334f3994e3a368e0a87ae8d1a87760b2aea6000f4d8ac252e6da64da586",
+    "data/processed/daily_tweet_counts.csv": "128d9f536378d6edd21b1afc56d0a0cb48b66dcecdf4bae24d5ec1e2f96ba1f5",
+    "data/processed/market_calendar_with_text_coverage.csv": "28f01d8a5e8347b9fed4eaf643d3c76062d4cd0bc956b5c8ad34441f3e0875f9",
+    "data/processed/monthly_tweet_counts.csv": "75f5fdd0899d524105c1f84130d8c3a43958354d784e1faa4ab5981501cd394a",
+    "data/processed/tweet_exclusion_ledger.parquet": "fb2d93a04e8ada4774d3012c3ec82a20f1f9a9433996e675e4b7fee387ca1e87",
+    "data/processed/yearly_tweet_counts.csv": "592a052e4333754918df3ed672106ebd8704ef851b66c9004c963e63d4ae0aad",
+    "data/raw/huggingface/c4b17a94a667af3da1c9ed5144f998e3a4f29966/dataset_card.md": "394a3956cf270b3e4dc1e3c750c27bc07ea97afbc903b4e4cd6781b212cabb30",
+    "data/raw/huggingface/c4b17a94a667af3da1c9ed5144f998e3a4f29966/provenance.json": "cae5ec203acb95b6fb9dd6ca54ae1391b5051fec395c8d9619a50944ff7e3829",
+    "data/raw/huggingface/c4b17a94a667af3da1c9ed5144f998e3a4f29966/tweets.parquet": "a2e422aaa74cb0dafb4abb75c86041e645c4ea2cd2990347bb0349c8fa9244e3",
+    "data/raw/market/BTC-USD_2022-01-01_2025-01-01.json": "68cb1470b196fbe1351b3f1373bbb89a936e2fdc3c2bed67977214e284bb9665",
+    "data/raw/market/BTC-USD_2022-01-01_2025-01-01.parquet": "5cf4f334f3994e3a368e0a87ae8d1a87760b2aea6000f4d8ac252e6da64da586",
+    "results/data_audit.json": "492dbdddf8f48a84d5354f50a32745bd726f5978cf5e26315657789fe694643b",
+    "results/plots/daily_count_distribution.png": "60042e0dbd5af7d6ffdae66082665df661439cd832331de9a584f5382328b2a8",
+    "results/plots/daily_tweet_counts.png": "8e43f22cc91326787da5fd9e85509597d0fbb7fbee0661703f46c0e180f03b40",
+    "results/plots/missing_text_heatmap.png": "57395819eeab71aefc9c7af011af4f5546a57e2bbcd98d8e5c93536d26c02902",
+    "results/plots/monthly_tweet_counts.png": "a38972b6222873c442b4c49aa2e47872fc88a0e1758c551709ddc25dfef4624e",
+    "results/plots/preprocessing_counts.png": "234c6b937653274fb340d66552804efca415e2b447a13b5b1dff114ccdef672b",
+    "results/plots/yearly_tweets_and_coverage.png": "63d5e9764855ddde528536e7d0145d41651d8b0add45b9e04b9bbda1c50b07c5",
+    "results/pytest_results.xml": "48fdc40ede00e5c14e2e3171ad554b477ebee65fca53b8ff38172f8b896d3a25"
+  }
+}

@@ -1,0 +1,1344 @@
+{
+  "phase": "1.1",
+  "status": "completed",
+  "timestamp_policy": "retrospective",
+  "primary_dataset": false,
+  "configuration": {
+    "research": {
+      "start_date": "2022-01-01",
+      "end_date": "2024-12-31"
+    },
+    "dataset": {
+      "id": "StephanAkkerman/financial-tweets-crypto",
+      "config": "default",
+      "revision": "c4b17a94a667af3da1c9ed5144f998e3a4f29966",
+      "split": "train"
+    },
+    "market": {
+      "ticker": "BTC-USD",
+      "attempts": 3
+    },
+    "preprocessing": {
+      "language_seed": 42,
+      "language_min_letters": 20,
+      "non_english_confidence": 0.9,
+      "language_policy": "remove_confident_non_english",
+      "timestamp_policy": "retrospective",
+      "require_first_posted_at": false
+    },
+    "reference_audit": {
+      "bitcoin_records": 29699,
+      "original_nonempty_records": 26666,
+      "covered_creation_days": 769,
+      "calendar_days": 1096
+    }
+  },
+  "configuration_sha256": "ada6960b67c05211c2fade375fce721a370d1644a97690e1ea9bb6aade3c977a",
+  "primary_audit_sha256": "492dbdddf8f48a84d5354f50a32745bd726f5978cf5e26315657789fe694643b",
+  "tweet_provenance": {
+    "provider": "Hugging Face; third-party collection by Stephan Akkerman",
+    "url": "https://huggingface.co/datasets/StephanAkkerman/financial-tweets-crypto",
+    "dataset_id": "StephanAkkerman/financial-tweets-crypto",
+    "configuration": "default",
+    "split": "train",
+    "revision": "c4b17a94a667af3da1c9ed5144f998e3a4f29966",
+    "dataset_version": "0.0.0",
+    "dataset_fingerprint": "671c8c2accb207c4",
+    "retrieved_at_utc": "2026-12-30T08:06:36.673841+00:00",
+    "rows": 104379,
+    "features": "{'tweet_id': Value(dtype='string', id=None), 'created_at': Value(dtype='timestamp[us, tz=UTC]', id=None), 'source': Value(dtype='string', id=None), 'categories': Sequence(feature=Value(dtype='string', id=None), length=-1, id=None), 'url': Value(dtype='string', id=None), 'user_name': Value(dtype='string', id=None), 'user_screen_name': Value(dtype='string', id=None), 'user_img': Value(dtype='string', id=None), 'text': Value(dtype='string', id=None), 'title': Value(dtype='string', id=None), 'tweet_type': Value(dtype='string', id=None), 'media': [{'url': Value(dtype='string', id=None), 'type': Value(dtype='string', id=None)}], 'tickers': Sequence(feature=Value(dtype='string', id=None), length=-1, id=None), 'hashtags': Sequence(feature=Value(dtype='string', id=None), length=-1, id=None), 'sentiment_label': Value(dtype='string', id=None), 'sentiment_score': Value(dtype='float64', id=None), 'quoted_sentiment_label': Value(dtype='string', id=None), 'quoted_sentiment_score': Value(dtype='float64', id=None), 'ticker_sentiment': Value(dtype='string', id=None), 'quoted_tweet': Value(dtype='string', id=None), 'replies': Value(dtype='int64', id=None), 'likes': Value(dtype='int64', id=None), 'views': Value(dtype='int64', id=None), 'retweets': Value(dtype='int64', id=None), 'has_chart': Value(dtype='bool', id=None), 'chart_extraction': Value(dtype='string', id=None), 'image_text': Value(dtype='string', id=None), 'is_options_tweet': Value(dtype='bool', id=None), 'options_context': Value(dtype='string', id=None), 'edited_at': Value(dtype='timestamp[us, tz=UTC]', id=None), 'assets': Value(dtype='string', id=None), 'channels': Sequence(feature=Value(dtype='string', id=None), length=-1, id=None), 'first_posted_at': Value(dtype='timestamp[us, tz=UTC]', id=None), 'n_posts': Value(dtype='int64', id=None), 'financial_info': [{'ticker': Value(dtype='string', id=None), 'exchanges': Sequence(feature=Value(dtype='string', id=None), length=-1, id=None), 'price': Value(dtype='string', id=None), 'percentage_change': Value(dtype='string', id=None), 'after_hours_price': Value(dtype='string', id=None), 'after_hours_change': Value(dtype='string', id=None), 'source_url': Value(dtype='string', id=None), '4h_ta_result': Value(dtype='string', id=None), '4h_ta_details': Value(dtype='string', id=None), '1d_ta_result': Value(dtype='string', id=None), '1d_ta_details': Value(dtype='string', id=None)}]}",
+    "license_in_dataset_card": "mit",
+    "snapshot_path": "data/raw/huggingface/c4b17a94a667af3da1c9ed5144f998e3a4f29966/tweets.parquet",
+    "snapshot_sha256": "a2e422aaa74cb0dafb4abb75c86041e645c4ea2cd2990347bb0349c8fa9244e3",
+    "card_sha256": "394a3956cf270b3e4dc1e3c750c27bc07ea97afbc903b4e4cd6781b212cabb30",
+    "collection_statement": "Downloaded an existing dataset; we did not scrape Twitter/X."
+  },
+  "market_provenance": {
+    "provider": "Yahoo Finance via yfinance",
+    "ticker": "BTC-USD",
+    "start_inclusive": "2022-01-01",
+    "end_exclusive": "2025-01-01",
+    "interval": "1d",
+    "auto_adjust": false,
+    "repair": false,
+    "retrieved_at_utc": "2026-12-30T08:06:38.891089+00:00",
+    "source_timezone": "UTC",
+    "rows": 1096,
+    "previous_attempt_errors": [],
+    "snapshot_path": "data/raw/market/BTC-USD_2022-01-01_2025-01-01.parquet",
+    "snapshot_sha256": "5cf4f334f3994e3a368e0a87ae8d1a87760b2aea6000f4d8ac252e6da64da586"
+  },
+  "tweets": {
+    "raw_cryptocurrency_rows": 104379,
+    "timestamp_statistics_raw": {
+      "created_at": {
+        "total": 104379,
+        "missing": 0,
+        "unparseable_nonmissing": 0,
+        "naive_nonmissing": 0,
+        "missing_or_invalid_percent": 0.0
+      },
+      "first_posted_at": {
+        "total": 104379,
+        "missing": 29756,
+        "unparseable_nonmissing": 0,
+        "naive_nonmissing": 0,
+        "missing_or_invalid_percent": 28.50765000622731
+      },
+      "edited_at": {
+        "total": 104379,
+        "missing": 104368,
+        "unparseable_nonmissing": 0,
+        "naive_nonmissing": 0,
+        "missing_or_invalid_percent": 99.98946148171567
+      }
+    },
+    "raw_rows_created_in_period": 68945,
+    "bitcoin_rows_all_dates": 41387,
+    "bitcoin_rows_created_in_period": 29661,
+    "type_only_original_nonempty": 26638,
+    "type_only_original_creation_days": 773,
+    "strict_original_nonempty": 23628,
+    "strict_original_creation_days": 771,
+    "mislabelled_type_tweet_diagnostics": {
+      "retweet_evidence": 46,
+      "quote_evidence": 2964
+    },
+    "bitcoin_keyword_diagnostics": {
+      "bounded_keywords_including_urls_handles_or_metadata": 29666,
+      "unbounded_substrings_or_metadata_investigation_only": 30416
+    },
+    "bitcoin_match_breakdown_in_period": {
+      "both": 28390,
+      "ticker_only": 77,
+      "keyword_only": 1194
+    },
+    "tweet_types_bitcoin_in_period": {
+      "tweet": 26638,
+      "quote tweet": 1855,
+      "retweet": 1168
+    },
+    "missing_timestamps_bitcoin_in_period": {
+      "created_at": 0,
+      "first_posted_at": 5234,
+      "edited_at": 29661
+    },
+    "bitcoin_rows_with_missing_creation_timestamp": 0,
+    "duplicate_id_excess_raw": 0,
+    "duplicate_id_excess_bitcoin_in_period": 0,
+    "availability_bitcoin_in_period": {
+      "first_posted_before_creation": 0,
+      "edited_before_creation": 0,
+      "available_on_later_utc_day": 36,
+      "available_outside_research_period": 0,
+      "edited_timestamp_present": 0
+    },
+    "conflicting_text_tweet_ids": 0,
+    "language_before_filter": {
+      "en": 20478,
+      "unknown_short": 2844,
+      "af": 57,
+      "nl": 54,
+      "da": 32,
+      "it": 31,
+      "fr": 21,
+      "de": 18,
+      "no": 16,
+      "tl": 14,
+      "sv": 11,
+      "ro": 8,
+      "so": 7,
+      "id": 7,
+      "et": 6,
+      "ca": 5,
+      "pt": 4,
+      "es": 3,
+      "vi": 3,
+      "cy": 2,
+      "sk": 2,
+      "sl": 2,
+      "pl": 1,
+      "zh-cn": 1,
+      "hu": 1
+    },
+    "confident_non_english_removed": 93,
+    "text_duplicates_before_removal": {
+      "excess_rows_casefold_whitespace_normalized": 1584,
+      "groups": 825,
+      "excess_rows_after_url_removal_investigation_only": 1649
+    },
+    "stages": [
+      {
+        "stage": "valid_creation_timestamp",
+        "before": 104379,
+        "removed": 0,
+        "remaining": 104379
+      },
+      {
+        "stage": "creation_in_research_period",
+        "before": 104379,
+        "removed": 35434,
+        "remaining": 68945
+      },
+      {
+        "stage": "bitcoin_related",
+        "before": 68945,
+        "removed": 39284,
+        "remaining": 29661
+      },
+      {
+        "stage": "remove_retweets",
+        "before": 29661,
+        "removed": 1214,
+        "remaining": 28447
+      },
+      {
+        "stage": "remove_quote_tweets",
+        "before": 28447,
+        "removed": 4819,
+        "remaining": 23628
+      },
+      {
+        "stage": "nonempty_text",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "meaningful_text",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "valid_tweet_id",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "unambiguous_tweet_id",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "unique_tweet_id",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "known_collection_availability",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "consistent_timestamps",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "availability_in_research_period",
+        "before": 23628,
+        "removed": 0,
+        "remaining": 23628
+      },
+      {
+        "stage": "remove_confident_non_english",
+        "before": 23628,
+        "removed": 93,
+        "remaining": 23535
+      },
+      {
+        "stage": "unique_normalized_text",
+        "before": 23535,
+        "removed": 1584,
+        "remaining": 21951
+      }
+    ],
+    "cleaned_rows": 21951,
+    "cleaned_language_counts": {
+      "en": 19521,
+      "unknown_short": 2226,
+      "af": 43,
+      "nl": 32,
+      "da": 24,
+      "it": 17,
+      "fr": 14,
+      "no": 12,
+      "tl": 10,
+      "de": 9,
+      "sv": 9,
+      "ro": 6,
+      "so": 6,
+      "id": 6,
+      "et": 4,
+      "es": 2,
+      "pt": 2,
+      "cy": 2,
+      "sk": 2,
+      "sl": 2,
+      "ca": 1,
+      "hu": 1
+    },
+    "cleaned_language_uncertain": 2945,
+    "reference_comparison": {
+      "bitcoin_records": {
+        "reference": 29699,
+        "actual": 29661,
+        "difference": -38
+      },
+      "original_nonempty_records": {
+        "reference": 26666,
+        "actual": 26638,
+        "difference": -28
+      },
+      "creation_days": {
+        "reference": 769,
+        "actual": 773,
+        "difference": 4
+      },
+      "interpretation": "Closest pre-cleaning comparison uses source tweet_type=tweet, nonempty text and creation-day coverage. Strong RT/quote checks are reported separately because source types mislabel some quoted/retweeted text. Exact reference code/revision was not supplied; the small pre-cleaning differences cannot be fully attributed. Language, text deduplication and strict collection availability further reduce the final corpus; no counts are forced."
+    }
+  },
+  "coverage": {
+    "calendar_days": 1096,
+    "days_with_tweets": 767,
+    "days_missing_tweets": 329,
+    "missing_tweet_days_percent": 30.01824817518248,
+    "longest_consecutive_missing_period": {
+      "days": 48,
+      "start": "2023-12-25",
+      "end": "2024-02-10"
+    },
+    "daily_tweet_count_all_calendar_days": {
+      "mean": 20.028284671532848,
+      "median": 16.5,
+      "minimum": 0,
+      "maximum": 138
+    },
+    "monthly": [
+      {
+        "month": "2022-01",
+        "tweet_count": 1664,
+        "days_with_tweets": 29,
+        "days_missing_tweets": 2,
+        "missing_tweet_days_percent": 6.451612903225806
+      },
+      {
+        "month": "2022-02",
+        "tweet_count": 789,
+        "days_with_tweets": 15,
+        "days_missing_tweets": 13,
+        "missing_tweet_days_percent": 46.42857142857143
+      },
+      {
+        "month": "2022-03",
+        "tweet_count": 1195,
+        "days_with_tweets": 25,
+        "days_missing_tweets": 6,
+        "missing_tweet_days_percent": 19.35483870967742
+      },
+      {
+        "month": "2022-04",
+        "tweet_count": 854,
+        "days_with_tweets": 23,
+        "days_missing_tweets": 7,
+        "missing_tweet_days_percent": 23.333333333333332
+      },
+      {
+        "month": "2022-05",
+        "tweet_count": 566,
+        "days_with_tweets": 24,
+        "days_missing_tweets": 7,
+        "missing_tweet_days_percent": 22.580645161290324
+      },
+      {
+        "month": "2022-06",
+        "tweet_count": 1061,
+        "days_with_tweets": 30,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2022-07",
+        "tweet_count": 940,
+        "days_with_tweets": 31,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2022-08",
+        "tweet_count": 854,
+        "days_with_tweets": 31,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2022-09",
+        "tweet_count": 631,
+        "days_with_tweets": 28,
+        "days_missing_tweets": 2,
+        "missing_tweet_days_percent": 6.666666666666667
+      },
+      {
+        "month": "2022-10",
+        "tweet_count": 649,
+        "days_with_tweets": 27,
+        "days_missing_tweets": 4,
+        "missing_tweet_days_percent": 12.903225806451612
+      },
+      {
+        "month": "2022-11",
+        "tweet_count": 475,
+        "days_with_tweets": 27,
+        "days_missing_tweets": 3,
+        "missing_tweet_days_percent": 10.0
+      },
+      {
+        "month": "2022-12",
+        "tweet_count": 415,
+        "days_with_tweets": 22,
+        "days_missing_tweets": 9,
+        "missing_tweet_days_percent": 29.032258064516128
+      },
+      {
+        "month": "2023-01",
+        "tweet_count": 691,
+        "days_with_tweets": 25,
+        "days_missing_tweets": 6,
+        "missing_tweet_days_percent": 19.35483870967742
+      },
+      {
+        "month": "2023-02",
+        "tweet_count": 852,
+        "days_with_tweets": 27,
+        "days_missing_tweets": 1,
+        "missing_tweet_days_percent": 3.5714285714285716
+      },
+      {
+        "month": "2023-03",
+        "tweet_count": 855,
+        "days_with_tweets": 18,
+        "days_missing_tweets": 13,
+        "missing_tweet_days_percent": 41.935483870967744
+      },
+      {
+        "month": "2023-04",
+        "tweet_count": 807,
+        "days_with_tweets": 26,
+        "days_missing_tweets": 4,
+        "missing_tweet_days_percent": 13.333333333333334
+      },
+      {
+        "month": "2023-05",
+        "tweet_count": 652,
+        "days_with_tweets": 24,
+        "days_missing_tweets": 7,
+        "missing_tweet_days_percent": 22.580645161290324
+      },
+      {
+        "month": "2023-06",
+        "tweet_count": 203,
+        "days_with_tweets": 8,
+        "days_missing_tweets": 22,
+        "missing_tweet_days_percent": 73.33333333333333
+      },
+      {
+        "month": "2023-07",
+        "tweet_count": 270,
+        "days_with_tweets": 16,
+        "days_missing_tweets": 15,
+        "missing_tweet_days_percent": 48.38709677419355
+      },
+      {
+        "month": "2023-08",
+        "tweet_count": 670,
+        "days_with_tweets": 28,
+        "days_missing_tweets": 3,
+        "missing_tweet_days_percent": 9.67741935483871
+      },
+      {
+        "month": "2023-09",
+        "tweet_count": 43,
+        "days_with_tweets": 3,
+        "days_missing_tweets": 27,
+        "missing_tweet_days_percent": 90.0
+      },
+      {
+        "month": "2023-10",
+        "tweet_count": 70,
+        "days_with_tweets": 3,
+        "days_missing_tweets": 28,
+        "missing_tweet_days_percent": 90.3225806451613
+      },
+      {
+        "month": "2023-11",
+        "tweet_count": 339,
+        "days_with_tweets": 14,
+        "days_missing_tweets": 16,
+        "missing_tweet_days_percent": 53.333333333333336
+      },
+      {
+        "month": "2023-12",
+        "tweet_count": 565,
+        "days_with_tweets": 20,
+        "days_missing_tweets": 11,
+        "missing_tweet_days_percent": 35.483870967741936
+      },
+      {
+        "month": "2024-01",
+        "tweet_count": 0,
+        "days_with_tweets": 0,
+        "days_missing_tweets": 31,
+        "missing_tweet_days_percent": 100.0
+      },
+      {
+        "month": "2024-02",
+        "tweet_count": 101,
+        "days_with_tweets": 7,
+        "days_missing_tweets": 22,
+        "missing_tweet_days_percent": 75.86206896551724
+      },
+      {
+        "month": "2024-03",
+        "tweet_count": 28,
+        "days_with_tweets": 4,
+        "days_missing_tweets": 27,
+        "missing_tweet_days_percent": 87.09677419354838
+      },
+      {
+        "month": "2024-04",
+        "tweet_count": 504,
+        "days_with_tweets": 19,
+        "days_missing_tweets": 11,
+        "missing_tweet_days_percent": 36.666666666666664
+      },
+      {
+        "month": "2024-05",
+        "tweet_count": 506,
+        "days_with_tweets": 22,
+        "days_missing_tweets": 9,
+        "missing_tweet_days_percent": 29.032258064516128
+      },
+      {
+        "month": "2024-06",
+        "tweet_count": 678,
+        "days_with_tweets": 27,
+        "days_missing_tweets": 3,
+        "missing_tweet_days_percent": 10.0
+      },
+      {
+        "month": "2024-07",
+        "tweet_count": 849,
+        "days_with_tweets": 30,
+        "days_missing_tweets": 1,
+        "missing_tweet_days_percent": 3.225806451612903
+      },
+      {
+        "month": "2024-08",
+        "tweet_count": 172,
+        "days_with_tweets": 12,
+        "days_missing_tweets": 19,
+        "missing_tweet_days_percent": 61.29032258064516
+      },
+      {
+        "month": "2024-09",
+        "tweet_count": 643,
+        "days_with_tweets": 30,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2024-10",
+        "tweet_count": 728,
+        "days_with_tweets": 31,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2024-11",
+        "tweet_count": 837,
+        "days_with_tweets": 30,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      },
+      {
+        "month": "2024-12",
+        "tweet_count": 795,
+        "days_with_tweets": 31,
+        "days_missing_tweets": 0,
+        "missing_tweet_days_percent": 0.0
+      }
+    ],
+    "yearly": [
+      {
+        "year": 2022,
+        "tweet_count": 10093,
+        "days_with_tweets": 312,
+        "days_missing_tweets": 53,
+        "missing_tweet_days_percent": 14.520547945205479,
+        "collection_uncertain_tweets": 4630,
+        "collection_uncertain_creation_year_tweets": 4630,
+        "days_relying_entirely_on_uncertain_collection": 98
+      },
+      {
+        "year": 2023,
+        "tweet_count": 6017,
+        "days_with_tweets": 212,
+        "days_missing_tweets": 153,
+        "missing_tweet_days_percent": 41.917808219178085,
+        "collection_uncertain_tweets": 0,
+        "collection_uncertain_creation_year_tweets": 0,
+        "days_relying_entirely_on_uncertain_collection": 0
+      },
+      {
+        "year": 2024,
+        "tweet_count": 5841,
+        "days_with_tweets": 243,
+        "days_missing_tweets": 123,
+        "missing_tweet_days_percent": 33.60655737704918,
+        "collection_uncertain_tweets": 0,
+        "collection_uncertain_creation_year_tweets": 0,
+        "days_relying_entirely_on_uncertain_collection": 0
+      }
+    ],
+    "alignment": "Day t uses max(created_at, observed first_posted_at, observed edited_at) in [t, t+1) UTC; missing collection time stays null and is flagged. For retrospective rows without collection time, alignment is an assumption, not verified historical availability. No known later observation is backdated.",
+    "timestamp_policy": "retrospective",
+    "total_tweets": 21951,
+    "missing_dates": [
+      "2022-01-01",
+      "2022-01-16",
+      "2022-02-16",
+      "2022-02-17",
+      "2022-02-18",
+      "2022-02-19",
+      "2022-02-20",
+      "2022-02-21",
+      "2022-02-22",
+      "2022-02-23",
+      "2022-02-24",
+      "2022-02-25",
+      "2022-02-26",
+      "2022-02-27",
+      "2022-02-28",
+      "2022-03-01",
+      "2022-03-02",
+      "2022-03-03",
+      "2022-03-04",
+      "2022-03-17",
+      "2022-03-18",
+      "2022-04-01",
+      "2022-04-02",
+      "2022-04-03",
+      "2022-04-04",
+      "2022-04-05",
+      "2022-04-29",
+      "2022-04-30",
+      "2022-05-01",
+      "2022-05-02",
+      "2022-05-03",
+      "2022-05-04",
+      "2022-05-05",
+      "2022-05-09",
+      "2022-05-10",
+      "2022-09-14",
+      "2022-09-18",
+      "2022-10-09",
+      "2022-10-16",
+      "2022-10-19",
+      "2022-10-20",
+      "2022-11-09",
+      "2022-11-20",
+      "2022-11-29",
+      "2022-12-02",
+      "2022-12-03",
+      "2022-12-04",
+      "2022-12-24",
+      "2022-12-25",
+      "2022-12-26",
+      "2022-12-27",
+      "2022-12-28",
+      "2022-12-29",
+      "2023-01-12",
+      "2023-01-13",
+      "2023-01-14",
+      "2023-01-15",
+      "2023-01-16",
+      "2023-01-17",
+      "2023-02-19",
+      "2023-03-03",
+      "2023-03-04",
+      "2023-03-05",
+      "2023-03-06",
+      "2023-03-07",
+      "2023-03-23",
+      "2023-03-24",
+      "2023-03-25",
+      "2023-03-26",
+      "2023-03-27",
+      "2023-03-28",
+      "2023-03-29",
+      "2023-03-30",
+      "2023-04-27",
+      "2023-04-28",
+      "2023-04-29",
+      "2023-04-30",
+      "2023-05-01",
+      "2023-05-02",
+      "2023-05-03",
+      "2023-05-04",
+      "2023-05-27",
+      "2023-05-28",
+      "2023-05-29",
+      "2023-06-09",
+      "2023-06-10",
+      "2023-06-11",
+      "2023-06-12",
+      "2023-06-13",
+      "2023-06-14",
+      "2023-06-15",
+      "2023-06-16",
+      "2023-06-17",
+      "2023-06-18",
+      "2023-06-19",
+      "2023-06-20",
+      "2023-06-21",
+      "2023-06-22",
+      "2023-06-23",
+      "2023-06-24",
+      "2023-06-25",
+      "2023-06-26",
+      "2023-06-27",
+      "2023-06-28",
+      "2023-06-29",
+      "2023-06-30",
+      "2023-07-01",
+      "2023-07-02",
+      "2023-07-03",
+      "2023-07-04",
+      "2023-07-05",
+      "2023-07-06",
+      "2023-07-07",
+      "2023-07-08",
+      "2023-07-09",
+      "2023-07-16",
+      "2023-07-20",
+      "2023-07-26",
+      "2023-07-27",
+      "2023-07-28",
+      "2023-07-29",
+      "2023-08-11",
+      "2023-08-30",
+      "2023-08-31",
+      "2023-09-01",
+      "2023-09-02",
+      "2023-09-06",
+      "2023-09-07",
+      "2023-09-08",
+      "2023-09-09",
+      "2023-09-10",
+      "2023-09-11",
+      "2023-09-12",
+      "2023-09-13",
+      "2023-09-14",
+      "2023-09-15",
+      "2023-09-16",
+      "2023-09-17",
+      "2023-09-18",
+      "2023-09-19",
+      "2023-09-20",
+      "2023-09-21",
+      "2023-09-22",
+      "2023-09-23",
+      "2023-09-24",
+      "2023-09-25",
+      "2023-09-26",
+      "2023-09-27",
+      "2023-09-28",
+      "2023-09-29",
+      "2023-09-30",
+      "2023-10-01",
+      "2023-10-02",
+      "2023-10-06",
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-09",
+      "2023-10-10",
+      "2023-10-11",
+      "2023-10-12",
+      "2023-10-13",
+      "2023-10-14",
+      "2023-10-15",
+      "2023-10-16",
+      "2023-10-17",
+      "2023-10-18",
+      "2023-10-19",
+      "2023-10-20",
+      "2023-10-21",
+      "2023-10-22",
+      "2023-10-23",
+      "2023-10-24",
+      "2023-10-25",
+      "2023-10-26",
+      "2023-10-27",
+      "2023-10-28",
+      "2023-10-29",
+      "2023-10-30",
+      "2023-10-31",
+      "2023-11-01",
+      "2023-11-02",
+      "2023-11-03",
+      "2023-11-18",
+      "2023-11-19",
+      "2023-11-20",
+      "2023-11-21",
+      "2023-11-22",
+      "2023-11-23",
+      "2023-11-24",
+      "2023-11-25",
+      "2023-11-26",
+      "2023-11-27",
+      "2023-11-28",
+      "2023-11-29",
+      "2023-11-30",
+      "2023-12-01",
+      "2023-12-02",
+      "2023-12-05",
+      "2023-12-06",
+      "2023-12-25",
+      "2023-12-26",
+      "2023-12-27",
+      "2023-12-28",
+      "2023-12-29",
+      "2023-12-30",
+      "2023-12-31",
+      "2024-01-01",
+      "2024-01-02",
+      "2024-01-03",
+      "2024-01-04",
+      "2024-01-05",
+      "2024-01-06",
+      "2024-01-07",
+      "2024-01-08",
+      "2024-01-09",
+      "2024-01-10",
+      "2024-01-11",
+      "2024-01-12",
+      "2024-01-13",
+      "2024-01-14",
+      "2024-01-15",
+      "2024-01-16",
+      "2024-01-17",
+      "2024-01-18",
+      "2024-01-19",
+      "2024-01-20",
+      "2024-01-21",
+      "2024-01-22",
+      "2024-01-23",
+      "2024-01-24",
+      "2024-01-25",
+      "2024-01-26",
+      "2024-01-27",
+      "2024-01-28",
+      "2024-01-29",
+      "2024-01-30",
+      "2024-01-31",
+      "2024-02-01",
+      "2024-02-02",
+      "2024-02-03",
+      "2024-02-04",
+      "2024-02-05",
+      "2024-02-06",
+      "2024-02-07",
+      "2024-02-08",
+      "2024-02-09",
+      "2024-02-10",
+      "2024-02-14",
+      "2024-02-15",
+      "2024-02-16",
+      "2024-02-18",
+      "2024-02-19",
+      "2024-02-21",
+      "2024-02-24",
+      "2024-02-25",
+      "2024-02-26",
+      "2024-02-27",
+      "2024-02-28",
+      "2024-02-29",
+      "2024-03-01",
+      "2024-03-02",
+      "2024-03-03",
+      "2024-03-04",
+      "2024-03-05",
+      "2024-03-06",
+      "2024-03-07",
+      "2024-03-08",
+      "2024-03-09",
+      "2024-03-10",
+      "2024-03-11",
+      "2024-03-12",
+      "2024-03-13",
+      "2024-03-14",
+      "2024-03-15",
+      "2024-03-16",
+      "2024-03-17",
+      "2024-03-18",
+      "2024-03-19",
+      "2024-03-20",
+      "2024-03-23",
+      "2024-03-24",
+      "2024-03-25",
+      "2024-03-26",
+      "2024-03-27",
+      "2024-03-28",
+      "2024-03-29",
+      "2024-04-10",
+      "2024-04-11",
+      "2024-04-12",
+      "2024-04-13",
+      "2024-04-14",
+      "2024-04-24",
+      "2024-04-25",
+      "2024-04-26",
+      "2024-04-27",
+      "2024-04-28",
+      "2024-04-29",
+      "2024-05-05",
+      "2024-05-06",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-23",
+      "2024-05-24",
+      "2024-05-28",
+      "2024-06-15",
+      "2024-06-16",
+      "2024-06-17",
+      "2024-07-28",
+      "2024-08-04",
+      "2024-08-06",
+      "2024-08-09",
+      "2024-08-10",
+      "2024-08-11",
+      "2024-08-12",
+      "2024-08-13",
+      "2024-08-14",
+      "2024-08-15",
+      "2024-08-16",
+      "2024-08-17",
+      "2024-08-18",
+      "2024-08-19",
+      "2024-08-20",
+      "2024-08-21",
+      "2024-08-22",
+      "2024-08-23",
+      "2024-08-24",
+      "2024-08-26"
+    ],
+    "missing_intervals": [
+      {
+        "start": "2022-01-01",
+        "end": "2022-01-01",
+        "days": 1
+      },
+      {
+        "start": "2022-01-16",
+        "end": "2022-01-16",
+        "days": 1
+      },
+      {
+        "start": "2022-02-16",
+        "end": "2022-03-04",
+        "days": 17
+      },
+      {
+        "start": "2022-03-17",
+        "end": "2022-03-18",
+        "days": 2
+      },
+      {
+        "start": "2022-04-01",
+        "end": "2022-04-05",
+        "days": 5
+      },
+      {
+        "start": "2022-04-29",
+        "end": "2022-05-05",
+        "days": 7
+      },
+      {
+        "start": "2022-05-09",
+        "end": "2022-05-10",
+        "days": 2
+      },
+      {
+        "start": "2022-09-14",
+        "end": "2022-09-14",
+        "days": 1
+      },
+      {
+        "start": "2022-09-18",
+        "end": "2022-09-18",
+        "days": 1
+      },
+      {
+        "start": "2022-10-09",
+        "end": "2022-10-09",
+        "days": 1
+      },
+      {
+        "start": "2022-10-16",
+        "end": "2022-10-16",
+        "days": 1
+      },
+      {
+        "start": "2022-10-19",
+        "end": "2022-10-20",
+        "days": 2
+      },
+      {
+        "start": "2022-11-09",
+        "end": "2022-11-09",
+        "days": 1
+      },
+      {
+        "start": "2022-11-20",
+        "end": "2022-11-20",
+        "days": 1
+      },
+      {
+        "start": "2022-11-29",
+        "end": "2022-11-29",
+        "days": 1
+      },
+      {
+        "start": "2022-12-02",
+        "end": "2022-12-04",
+        "days": 3
+      },
+      {
+        "start": "2022-12-24",
+        "end": "2022-12-29",
+        "days": 6
+      },
+      {
+        "start": "2023-01-12",
+        "end": "2023-01-17",
+        "days": 6
+      },
+      {
+        "start": "2023-02-19",
+        "end": "2023-02-19",
+        "days": 1
+      },
+      {
+        "start": "2023-03-03",
+        "end": "2023-03-07",
+        "days": 5
+      },
+      {
+        "start": "2023-03-23",
+        "end": "2023-03-30",
+        "days": 8
+      },
+      {
+        "start": "2023-04-27",
+        "end": "2023-05-04",
+        "days": 8
+      },
+      {
+        "start": "2023-05-27",
+        "end": "2023-05-29",
+        "days": 3
+      },
+      {
+        "start": "2023-06-09",
+        "end": "2023-07-09",
+        "days": 31
+      },
+      {
+        "start": "2023-07-16",
+        "end": "2023-07-16",
+        "days": 1
+      },
+      {
+        "start": "2023-07-20",
+        "end": "2023-07-20",
+        "days": 1
+      },
+      {
+        "start": "2023-07-26",
+        "end": "2023-07-29",
+        "days": 4
+      },
+      {
+        "start": "2023-08-11",
+        "end": "2023-08-11",
+        "days": 1
+      },
+      {
+        "start": "2023-08-30",
+        "end": "2023-09-02",
+        "days": 4
+      },
+      {
+        "start": "2023-09-06",
+        "end": "2023-10-02",
+        "days": 27
+      },
+      {
+        "start": "2023-10-06",
+        "end": "2023-11-03",
+        "days": 29
+      },
+      {
+        "start": "2023-11-18",
+        "end": "2023-12-02",
+        "days": 15
+      },
+      {
+        "start": "2023-12-05",
+        "end": "2023-12-06",
+        "days": 2
+      },
+      {
+        "start": "2023-12-25",
+        "end": "2024-02-10",
+        "days": 48
+      },
+      {
+        "start": "2024-02-14",
+        "end": "2024-02-16",
+        "days": 3
+      },
+      {
+        "start": "2024-02-18",
+        "end": "2024-02-19",
+        "days": 2
+      },
+      {
+        "start": "2024-02-21",
+        "end": "2024-02-21",
+        "days": 1
+      },
+      {
+        "start": "2024-02-24",
+        "end": "2024-03-20",
+        "days": 26
+      },
+      {
+        "start": "2024-03-23",
+        "end": "2024-03-29",
+        "days": 7
+      },
+      {
+        "start": "2024-04-10",
+        "end": "2024-04-14",
+        "days": 5
+      },
+      {
+        "start": "2024-04-24",
+        "end": "2024-04-29",
+        "days": 6
+      },
+      {
+        "start": "2024-05-05",
+        "end": "2024-05-06",
+        "days": 2
+      },
+      {
+        "start": "2024-05-10",
+        "end": "2024-05-13",
+        "days": 4
+      },
+      {
+        "start": "2024-05-23",
+        "end": "2024-05-24",
+        "days": 2
+      },
+      {
+        "start": "2024-05-28",
+        "end": "2024-05-28",
+        "days": 1
+      },
+      {
+        "start": "2024-06-15",
+        "end": "2024-06-17",
+        "days": 3
+      },
+      {
+        "start": "2024-07-28",
+        "end": "2024-07-28",
+        "days": 1
+      },
+      {
+        "start": "2024-08-04",
+        "end": "2024-08-04",
+        "days": 1
+      },
+      {
+        "start": "2024-08-06",
+        "end": "2024-08-06",
+        "days": 1
+      },
+      {
+        "start": "2024-08-09",
+        "end": "2024-08-24",
+        "days": 16
+      },
+      {
+        "start": "2024-08-26",
+        "end": "2024-08-26",
+        "days": 1
+      }
+    ],
+    "timestamp_uncertainty": {
+      "missing_collection_timestamps": 4630,
+      "missing_collection_percent": 21.092433146553688,
+      "uncertain_rows_with_observed_edit": 0,
+      "publication_only_alignment_rows": 4630,
+      "days_with_uncertain_collection_records": 100,
+      "days_relying_entirely_on_uncertain_collection": 98
+    }
+  },
+  "tweet_validation": {
+    "nonempty_dataset": true,
+    "unique_tweet_ids": true,
+    "unique_normalized_text": true,
+    "nonempty_text": true,
+    "availability_not_before_creation": true,
+    "availability_not_before_collection": true,
+    "availability_not_before_edit": true,
+    "creation_within_period": true,
+    "availability_within_period": true,
+    "date_matches_availability": true,
+    "bitcoin_match": true,
+    "no_source_sentiment_or_engagement": true,
+    "utc_timestamps": true,
+    "collection_timestamps_satisfy_policy": true,
+    "availability_equals_latest_applicable_timestamp": true,
+    "collection_not_before_creation": true,
+    "edit_not_before_creation": true,
+    "timestamp_provenance_columns_present": true,
+    "timestamp_policy_label_correct": true,
+    "collection_uncertainty_flags_correct": true,
+    "alignment_timestamp_matches_policy": true,
+    "alignment_basis_correct": true,
+    "uncertain_collection_records_are_originals": true,
+    "passed": true
+  },
+  "market_validation": {
+    "rows": 1096,
+    "expected_days": 1096,
+    "duplicate_dates": 0,
+    "missing_dates": [],
+    "unexpected_dates": [],
+    "missing_values": {
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "non_numeric_values": {
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "nonfinite_rows": 0,
+    "nonpositive_price_rows": 0,
+    "negative_or_missing_volume_rows": 0,
+    "inconsistent_ohlc_rows": 0,
+    "invalid_rows": 0,
+    "invalid_dates": [],
+    "non_midnight_utc_rows": 0,
+    "utc_timezone": "UTC",
+    "sorted_dates": true,
+    "passed": true
+  },
+  "assumptions_and_limitations": [
+    "Strict remains the primary dataset. Publication-only alignment is a separate retrospective sensitivity assumption, not verified collection availability.",
+    "The exact source revision, records, cleaning, language and deduplication rules are unchanged; only the missing-collection exclusion policy differs.",
+    "Known later collection and edit timestamps are always respected, even for otherwise publication-aligned records. Missing collection timestamps remain null.",
+    "An absent collection or edit observation cannot establish historical accessibility or rule out unobserved edits. Retrospective results cannot support a point-in-time or live-trading claim.",
+    "Added earlier uncertain originals can displace later strict duplicate-text records under the existing global earliest-alignment rule; compare both source rows and text keys.",
+    "First-loss gap attribution depends on filter order and the date basis. Pre-collection-filter alignment counts are hypothetical when collection time is unknown.",
+    "Coverage recovery does not establish language accuracy, sample representativeness, sentiment quality or predictive utility. No sentiment, labels, models or backtests are produced."
+  ],
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "datasets": "3.6.0",
+      "huggingface-hub": "0.33.4",
+      "pandas": "2.2.3",
+      "numpy": "2.0.2",
+      "pyarrow": "20.0.0",
+      "yfinance": "0.2.65",
+      "matplotlib": "3.9.4",
+      "seaborn": "0.13.2",
+      "langdetect": "1.0.9",
+      "PyYAML": "6.0.2"
+    }
+  },
+  "finished_at_utc": "2026-12-30T08:39:55.420304+00:00",
+  "artifacts": [
+    {
+      "path": "data/processed/phase1_1/bitcoin_tweets_retrospective.parquet",
+      "sha256": "652fb8c6f6f4fdf8384052adf6b23ab298419a5d0d83935bde29d8d786a3e9c4",
+      "bytes": 6970882
+    },
+    {
+      "path": "data/processed/phase1_1/daily_coverage_retrospective.csv",
+      "sha256": "df80e694d25f8c04063c8d4f95fc642d885436aab74252cba7bc457b421745a6",
+      "bytes": 122324
+    },
+    {
+      "path": "data/processed/phase1_1/daily_coverage_strict.csv",
+      "sha256": "1a1eed22a393b822c8313e791842b4735ae12976555a0c9db8c7253d3e7c5a32",
+      "bytes": 122137
+    },
+    {
+      "path": "data/processed/phase1_1/market_calendar_with_text_coverage_retrospective.csv",
+      "sha256": "a4898d1fc60f766bf15074ba6c7cc9209226e9b53742f425fee097e23c86b8bb",
+      "bytes": 214185
+    },
+    {
+      "path": "data/processed/phase1_1/market_calendar_with_text_coverage_strict.csv",
+      "sha256": "8c12c836456abe978c34f5c43e270f0f44c41ca167d0d3c37cc8078a8535aa6a",
+      "bytes": 213998
+    },
+    {
+      "path": "data/processed/phase1_1/monthly_coverage_retrospective.csv",
+      "sha256": "65d8e567d557255feb05a6f08103213415f0fc2533260999d13928e346e91899",
+      "bytes": 1855
+    },
+    {
+      "path": "data/processed/phase1_1/monthly_coverage_strict.csv",
+      "sha256": "75f5fdd0899d524105c1f84130d8c3a43958354d784e1faa4ab5981501cd394a",
+      "bytes": 1810
+    },
+    {
+      "path": "data/processed/phase1_1/tweet_exclusion_ledger_retrospective.parquet",
+      "sha256": "b2b30cfc6901465618fcb756eced170044846a36ce8966273e4a4a5f928e5f44",
+      "bytes": 4159896
+    },
+    {
+      "path": "data/processed/phase1_1/yearly_coverage_retrospective.csv",
+      "sha256": "143db400f285ad11dd6de600cc490f31366075a9db31dbdb8c9210113235e117",
+      "bytes": 254
+    },
+    {
+      "path": "data/processed/phase1_1/yearly_coverage_strict.csv",
+      "sha256": "592a052e4333754918df3ed672106ebd8704ef851b66c9004c963e63d4ae0aad",
+      "bytes": 253
+    }
+  ]
+}

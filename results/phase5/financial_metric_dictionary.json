@@ -1,0 +1,57 @@
+{
+  "formulas": {
+    "market_exposure": "Share of all holding intervals whose position after scheduled execution is long. Initial and terminal trades have no separate day.",
+    "cumulative_gross_return": "Product of (1 + gross daily return) minus 1. Gross daily return equals mark/execution price minus 1 while long or zero in cash.",
+    "cumulative_net_return": "Ending equity / initial equity - 1. Equivalent to compounding all net daily returns, including fees.",
+    "annualized_geometric_return": "(Ending equity / initial equity)^(365/N) - 1, with N the number of calendar holding intervals.",
+    "annualized_volatility": "Sample standard deviation (ddof=1) of all N net interval returns times sqrt(365). Undefined for fewer than two intervals.",
+    "annualized_sharpe": "Arithmetic mean net daily return / sample standard deviation times sqrt(365). Zero risk-free rate. Undefined when volatility is zero or unavailable.",
+    "annualized_sortino": "Mean net daily return / sqrt(mean(min(return, 0)^2)) times sqrt(365). Downside second moment uses all intervals, including cash days and nonnegative excess returns. Zero target. Undefined with no negative returns.",
+    "max_drawdown": "Most negative value of net equity/running maximum equity - 1, including initial capital at the first execution timestamp. End-of-interval marks only.",
+    "drawdown_peak_date": "Latest observed peak before or at the first worst trough. UTC timestamp. Null when no drawdown occurs.",
+    "drawdown_trough_date": "UTC end-of-interval timestamp of the first worst drawdown. Null when no drawdown occurs.",
+    "drawdown_recovery_date": "First subsequent UTC mark with equity at least the peak equity, or null if unrecovered or no drawdown.",
+    "calmar": "Annualized geometric net return / absolute maximum drawdown. Undefined when drawdown is zero.",
+    "completed_trade_win_rate": "Number of closed entry/exit pairs with positive net USD P&L divided by all completed trades, including terminal exits and breakeven trades. Undefined with no completed trades.",
+    "profitable_invested_day_rate": "Share of long holding intervals with positive net portfolio return. Includes net entry or last liquidation fee when charged on an invested interval. A signal-driven exit to cash is a cash interval. Undefined with no long intervals.",
+    "entries": "Number of transitions from cash to BTC, including the starting entry when applicable.",
+    "exits": "Number of transitions from BTC to cash, including forced terminal liquidation when applicable.",
+    "completed_trades": "Number of matched BTC entry and exit pairs.",
+    "average_holding_days": "Mean UTC calendar day duration from entry to exit across completed trades. Undefined with no completed trades.",
+    "profit_factor": "Sum of positive completed-trade net USD P&L divided by absolute sum of negative trade P&L. Undefined with no losing trades.",
+    "cumulative_turnover": "Sum over all trades of fee-exclusive USD notional / marked portfolio equity immediately before that execution. Includes entry and terminal liquidation. Unit: multiples of pre-trade equity.",
+    "total_traded_notional_usd": "Sum of fee-exclusive USD purchase and sale notionals, including terminal liquidation.",
+    "total_transaction_costs_usd": "Sum of one-way proportional fees on all position changes and the terminal liquidation.",
+    "ending_portfolio_value_usd": "Net end-of-interval equity after final liquidation. Initial capital is 10,000 USD.",
+    "net_minus_buy_and_hold_pp": "100 \u00d7 (strategy net cumulative return - matched-horizon buy-and-hold net cumulative return). Percentage points, without risk adjustment.",
+    "net_minus_cash_pp": "100 \u00d7 (strategy net cumulative return - matched-horizon cash net cumulative return). Percentage points, without risk adjustment."
+  },
+  "daily": {
+    "execution_clock": "Open at UTC bar date midnight. Close of a bar is labeled with the following UTC midnight.",
+    "buy": "Spend previous cash V. Buy notional V/(1+c), pay c times notional, receive notional / execution price BTC.",
+    "sell": "Sell BTC quantity times execution price, receive gross proceeds times (1-c), hold zero BTC.",
+    "terminal": "At last mark, sell any remaining BTC and charge the same one-way fee. Include terminal fee in the final interval return.",
+    "gross": "Counterfactual no-fee return of the same held position. Gross equity compounds these returns independently.",
+    "net": "End marked equity divided by prior equity minus 1. Equity is cash plus BTC quantity times mark after applicable fees.",
+    "units": "Return, risk, exposure, win rates and drawdown use decimal fractions unless a field ends in _pp. Money and notionals are USD. Holding duration uses calendar days.",
+    "benchmark": "Both benchmarks start with the same capital and on the same prices and dates as the modeled strategies for each scenario.",
+    "zero_or_undefined": "Undefined ratios and unavailable dates are blank in CSV. An actual zero return or fee is represented as 0."
+  },
+  "annualization_and_cost_assumptions": {
+    "initial_equity_usd": 10000,
+    "annualization_days": 365,
+    "risk_free_rate": 0,
+    "cash_yield": 0,
+    "costs_bps": [
+      0,
+      5,
+      10,
+      25,
+      50
+    ],
+    "primary_cost_bps": 10,
+    "primary_scenario": "delayed_open",
+    "primary_experiment": "independent/logistic/market_plus_finbert",
+    "signal_rule": "frozen_binary_long_cash"
+  }
+}

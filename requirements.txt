@@ -1,0 +1,12 @@
+# Tested with Python 3.9.6; direct dependencies pinned. See requirements-lock.txt.
+datasets==3.6.0
+huggingface-hub==0.33.4
+pandas==2.2.3
+numpy==2.0.2
+pyarrow==20.0.0
+yfinance==0.2.65
+matplotlib==3.9.4
+seaborn==0.13.2
+langdetect==1.0.9
+PyYAML==6.0.2
+pytest==8.4.1

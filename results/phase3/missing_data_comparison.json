@@ -1,0 +1,915 @@
+{
+  "settings": {
+    "strategies": [
+      "zero",
+      "limited_ffill",
+      "expanding_mean",
+      "native"
+    ],
+    "forward_fill_days": 3,
+    "fallback_value": 0.0
+  },
+  "count_scope": "All calendar rows including warm-up and final unlabeled day. Predictor missingness only.",
+  "variants": {
+    "strict/vader": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 669,
+      "days_with_observed_zero_mean": 2,
+      "days_with_observed_mean_but_missing_dispersion": 5,
+      "missing_by_predictor": {
+        "mean_sentiment": 427,
+        "std_sentiment": 432,
+        "positive_proportion": 427,
+        "negative_proportion": 427,
+        "neutral_proportion": 427,
+        "sentiment_change_1d": 473,
+        "sentiment_mean_3d": 354,
+        "sentiment_mean_7d": 282
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 96,
+            "std_sentiment": 97,
+            "positive_proportion": 96,
+            "negative_proportion": 96,
+            "neutral_proportion": 96,
+            "sentiment_change_1d": 110,
+            "sentiment_mean_3d": 58,
+            "sentiment_mean_7d": 29
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 331,
+            "std_sentiment": 335,
+            "positive_proportion": 331,
+            "negative_proportion": 331,
+            "neutral_proportion": 331,
+            "sentiment_change_1d": 363,
+            "sentiment_mean_3d": 296,
+            "sentiment_mean_7d": 253
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 426,
+            "std_sentiment": 431,
+            "positive_proportion": 426,
+            "negative_proportion": 426,
+            "neutral_proportion": 426,
+            "sentiment_change_1d": 471,
+            "sentiment_mean_3d": 353,
+            "sentiment_mean_7d": 281
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "observed_values_preserved": true
+        }
+      }
+    },
+    "strict/finbert": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 669,
+      "days_with_observed_zero_mean": 0,
+      "days_with_observed_mean_but_missing_dispersion": 5,
+      "missing_by_predictor": {
+        "mean_sentiment": 427,
+        "std_sentiment": 432,
+        "positive_proportion": 427,
+        "negative_proportion": 427,
+        "neutral_proportion": 427,
+        "sentiment_change_1d": 473,
+        "sentiment_mean_3d": 354,
+        "sentiment_mean_7d": 282
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 96,
+            "std_sentiment": 97,
+            "positive_proportion": 96,
+            "negative_proportion": 96,
+            "neutral_proportion": 96,
+            "sentiment_change_1d": 110,
+            "sentiment_mean_3d": 58,
+            "sentiment_mean_7d": 29
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 331,
+            "std_sentiment": 335,
+            "positive_proportion": 331,
+            "negative_proportion": 331,
+            "neutral_proportion": 331,
+            "sentiment_change_1d": 363,
+            "sentiment_mean_3d": 296,
+            "sentiment_mean_7d": 253
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 426,
+            "std_sentiment": 431,
+            "positive_proportion": 426,
+            "negative_proportion": 426,
+            "neutral_proportion": 426,
+            "sentiment_change_1d": 471,
+            "sentiment_mean_3d": 353,
+            "sentiment_mean_7d": 281
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "observed_values_preserved": true
+        }
+      }
+    },
+    "strict/cryptobert": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 669,
+      "days_with_observed_zero_mean": 0,
+      "days_with_observed_mean_but_missing_dispersion": 5,
+      "missing_by_predictor": {
+        "mean_sentiment": 427,
+        "std_sentiment": 432,
+        "positive_proportion": 427,
+        "negative_proportion": 427,
+        "neutral_proportion": 427,
+        "sentiment_change_1d": 473,
+        "sentiment_mean_3d": 354,
+        "sentiment_mean_7d": 282
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 96,
+            "std_sentiment": 97,
+            "positive_proportion": 96,
+            "negative_proportion": 96,
+            "neutral_proportion": 96,
+            "sentiment_change_1d": 110,
+            "sentiment_mean_3d": 58,
+            "sentiment_mean_7d": 29
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 331,
+            "std_sentiment": 335,
+            "positive_proportion": 331,
+            "negative_proportion": 331,
+            "neutral_proportion": 331,
+            "sentiment_change_1d": 363,
+            "sentiment_mean_3d": 296,
+            "sentiment_mean_7d": 253
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 426,
+            "std_sentiment": 431,
+            "positive_proportion": 426,
+            "negative_proportion": 426,
+            "neutral_proportion": 426,
+            "sentiment_change_1d": 471,
+            "sentiment_mean_3d": 353,
+            "sentiment_mean_7d": 281
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 427,
+            "std_sentiment": 432,
+            "positive_proportion": 427,
+            "negative_proportion": 427,
+            "neutral_proportion": 427,
+            "sentiment_change_1d": 473,
+            "sentiment_mean_3d": 354,
+            "sentiment_mean_7d": 282
+          },
+          "observed_values_preserved": true
+        }
+      }
+    },
+    "retrospective/vader": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 767,
+      "days_with_observed_zero_mean": 2,
+      "days_with_observed_mean_but_missing_dispersion": 7,
+      "missing_by_predictor": {
+        "mean_sentiment": 329,
+        "std_sentiment": 336,
+        "positive_proportion": 329,
+        "negative_proportion": 329,
+        "neutral_proportion": 329,
+        "sentiment_change_1d": 380,
+        "sentiment_mean_3d": 247,
+        "sentiment_mean_7d": 168
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 107,
+            "std_sentiment": 110,
+            "positive_proportion": 107,
+            "negative_proportion": 107,
+            "neutral_proportion": 107,
+            "sentiment_change_1d": 124,
+            "sentiment_mean_3d": 64,
+            "sentiment_mean_7d": 30
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 222,
+            "std_sentiment": 226,
+            "positive_proportion": 222,
+            "negative_proportion": 222,
+            "neutral_proportion": 222,
+            "sentiment_change_1d": 256,
+            "sentiment_mean_3d": 183,
+            "sentiment_mean_7d": 138
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 328,
+            "std_sentiment": 335,
+            "positive_proportion": 328,
+            "negative_proportion": 328,
+            "neutral_proportion": 328,
+            "sentiment_change_1d": 378,
+            "sentiment_mean_3d": 246,
+            "sentiment_mean_7d": 167
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "observed_values_preserved": true
+        }
+      }
+    },
+    "retrospective/finbert": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 767,
+      "days_with_observed_zero_mean": 0,
+      "days_with_observed_mean_but_missing_dispersion": 7,
+      "missing_by_predictor": {
+        "mean_sentiment": 329,
+        "std_sentiment": 336,
+        "positive_proportion": 329,
+        "negative_proportion": 329,
+        "neutral_proportion": 329,
+        "sentiment_change_1d": 380,
+        "sentiment_mean_3d": 247,
+        "sentiment_mean_7d": 168
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 107,
+            "std_sentiment": 110,
+            "positive_proportion": 107,
+            "negative_proportion": 107,
+            "neutral_proportion": 107,
+            "sentiment_change_1d": 124,
+            "sentiment_mean_3d": 64,
+            "sentiment_mean_7d": 30
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 222,
+            "std_sentiment": 226,
+            "positive_proportion": 222,
+            "negative_proportion": 222,
+            "neutral_proportion": 222,
+            "sentiment_change_1d": 256,
+            "sentiment_mean_3d": 183,
+            "sentiment_mean_7d": 138
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 328,
+            "std_sentiment": 335,
+            "positive_proportion": 328,
+            "negative_proportion": 328,
+            "neutral_proportion": 328,
+            "sentiment_change_1d": 378,
+            "sentiment_mean_3d": 246,
+            "sentiment_mean_7d": 167
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "observed_values_preserved": true
+        }
+      }
+    },
+    "retrospective/cryptobert": {
+      "calendar_days": 1096,
+      "days_with_observed_sentiment": 767,
+      "days_with_observed_zero_mean": 0,
+      "days_with_observed_mean_but_missing_dispersion": 7,
+      "missing_by_predictor": {
+        "mean_sentiment": 329,
+        "std_sentiment": 336,
+        "positive_proportion": 329,
+        "negative_proportion": 329,
+        "neutral_proportion": 329,
+        "sentiment_change_1d": 380,
+        "sentiment_mean_3d": 247,
+        "sentiment_mean_7d": 168
+      },
+      "strategies": {
+        "zero": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "limited_ffill": {
+          "filled_from_history": {
+            "mean_sentiment": 107,
+            "std_sentiment": 110,
+            "positive_proportion": 107,
+            "negative_proportion": 107,
+            "neutral_proportion": 107,
+            "sentiment_change_1d": 124,
+            "sentiment_mean_3d": 64,
+            "sentiment_mean_7d": 30
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 222,
+            "std_sentiment": 226,
+            "positive_proportion": 222,
+            "negative_proportion": 222,
+            "neutral_proportion": 222,
+            "sentiment_change_1d": 256,
+            "sentiment_mean_3d": 183,
+            "sentiment_mean_7d": 138
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "expanding_mean": {
+          "filled_from_history": {
+            "mean_sentiment": 328,
+            "std_sentiment": 335,
+            "positive_proportion": 328,
+            "negative_proportion": 328,
+            "neutral_proportion": 328,
+            "sentiment_change_1d": 378,
+            "sentiment_mean_3d": 246,
+            "sentiment_mean_7d": 167
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 1,
+            "std_sentiment": 1,
+            "positive_proportion": 1,
+            "negative_proportion": 1,
+            "neutral_proportion": 1,
+            "sentiment_change_1d": 2,
+            "sentiment_mean_3d": 1,
+            "sentiment_mean_7d": 1
+          },
+          "remaining_missing": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "observed_values_preserved": true
+        },
+        "native": {
+          "filled_from_history": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "filled_by_fallback": {
+            "mean_sentiment": 0,
+            "std_sentiment": 0,
+            "positive_proportion": 0,
+            "negative_proportion": 0,
+            "neutral_proportion": 0,
+            "sentiment_change_1d": 0,
+            "sentiment_mean_3d": 0,
+            "sentiment_mean_7d": 0
+          },
+          "remaining_missing": {
+            "mean_sentiment": 329,
+            "std_sentiment": 336,
+            "positive_proportion": 329,
+            "negative_proportion": 329,
+            "neutral_proportion": 329,
+            "sentiment_change_1d": 380,
+            "sentiment_mean_3d": 247,
+            "sentiment_mean_7d": 168
+          },
+          "observed_values_preserved": true
+        }
+      }
+    }
+  }
+}

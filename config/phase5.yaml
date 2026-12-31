@@ -1,0 +1,9 @@
+initial_equity_usd: 10000
+annualization_days: 365
+risk_free_rate: 0
+cash_yield: 0
+costs_bps: [0, 5, 10, 25, 50]
+primary_cost_bps: 10
+primary_scenario: delayed_open
+primary_experiment: independent/logistic/market_plus_finbert
+signal_rule: frozen_binary_long_cash

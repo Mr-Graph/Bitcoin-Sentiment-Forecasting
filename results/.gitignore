@@ -1,0 +1,12 @@
+# Local-only row-level and bulky diagnostics. Keep aggregate audits and plots reviewable.
+/phase1_1/per_stage_daily_coverage.csv
+/phase4a/validation_fold_metrics.csv
+/phase5/trade_ledger.csv
+
+# Upstream card and config copies stay local. Publish original provenance summaries.
+/phase2/provenance/*/model_card.md
+/phase2/provenance/*/classifier_config.json
+
+# Test reports can include machine names and local paths.
+pytest_results.xml
+/phase2/phase1_environment_tests.xml

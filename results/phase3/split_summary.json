@@ -1,0 +1,220 @@
+{
+  "split_years": {
+    "train": 2022,
+    "validation": 2023,
+    "test": 2024
+  },
+  "raw_labeled_counts_before_warmup": {
+    "train": 364,
+    "validation": 365,
+    "test": 366
+  },
+  "eligible_common_counts": {
+    "train": 344,
+    "validation": 365,
+    "test": 366
+  },
+  "matched_counts": {
+    "matched_strict_eligible": {
+      "train": 208,
+      "validation": 213,
+      "test": 242
+    },
+    "matched_retrospective_eligible": {
+      "train": 293,
+      "validation": 213,
+      "test": 242
+    },
+    "matched_both_eligible": {
+      "train": 208,
+      "validation": 213,
+      "test": 242
+    }
+  },
+  "eligible_decision_target_ranges": {
+    "train": {
+      "first_decision_date": "2022-01-21",
+      "last_decision_date": "2022-12-30",
+      "first_target_date": "2022-01-22",
+      "last_target_date": "2022-12-31"
+    },
+    "validation": {
+      "first_decision_date": "2022-12-31",
+      "last_decision_date": "2023-12-30",
+      "first_target_date": "2023-01-01",
+      "last_target_date": "2023-12-31"
+    },
+    "test": {
+      "first_decision_date": "2023-12-31",
+      "last_decision_date": "2024-12-30",
+      "first_target_date": "2024-01-01",
+      "last_target_date": "2024-12-31"
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "role": "train",
+      "count": 344,
+      "first_target_date": "2022-01-22",
+      "last_target_date": "2022-12-31",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 338,
+        "sequence_14d_eligible": 331,
+        "sequence_30d_eligible": 315
+      }
+    },
+    {
+      "fold": 1,
+      "role": "validation",
+      "count": 90,
+      "first_target_date": "2023-01-01",
+      "last_target_date": "2023-03-31",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 90,
+        "sequence_14d_eligible": 90,
+        "sequence_30d_eligible": 90
+      }
+    },
+    {
+      "fold": 2,
+      "role": "train",
+      "count": 434,
+      "first_target_date": "2022-01-22",
+      "last_target_date": "2023-03-31",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 428,
+        "sequence_14d_eligible": 421,
+        "sequence_30d_eligible": 405
+      }
+    },
+    {
+      "fold": 2,
+      "role": "validation",
+      "count": 91,
+      "first_target_date": "2023-04-01",
+      "last_target_date": "2023-06-30",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 91,
+        "sequence_14d_eligible": 91,
+        "sequence_30d_eligible": 91
+      }
+    },
+    {
+      "fold": 3,
+      "role": "train",
+      "count": 525,
+      "first_target_date": "2022-01-22",
+      "last_target_date": "2023-06-30",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 519,
+        "sequence_14d_eligible": 512,
+        "sequence_30d_eligible": 496
+      }
+    },
+    {
+      "fold": 3,
+      "role": "validation",
+      "count": 92,
+      "first_target_date": "2023-07-01",
+      "last_target_date": "2023-09-30",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 92,
+        "sequence_14d_eligible": 92,
+        "sequence_30d_eligible": 92
+      }
+    },
+    {
+      "fold": 4,
+      "role": "train",
+      "count": 617,
+      "first_target_date": "2022-01-22",
+      "last_target_date": "2023-09-30",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 611,
+        "sequence_14d_eligible": 604,
+        "sequence_30d_eligible": 588
+      }
+    },
+    {
+      "fold": 4,
+      "role": "validation",
+      "count": 92,
+      "first_target_date": "2023-10-01",
+      "last_target_date": "2023-12-31",
+      "sequence_eligible_counts": {
+        "sequence_7d_eligible": 92,
+        "sequence_14d_eligible": 92,
+        "sequence_30d_eligible": 92
+      }
+    }
+  ],
+  "sequences": {
+    "7": {
+      "common": {
+        "train": 338,
+        "validation": 365,
+        "test": 366
+      },
+      "matched_strict_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_retrospective_eligible": {
+        "train": 287,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_both_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      }
+    },
+    "14": {
+      "common": {
+        "train": 331,
+        "validation": 365,
+        "test": 366
+      },
+      "matched_strict_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_retrospective_eligible": {
+        "train": 280,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_both_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      }
+    },
+    "30": {
+      "common": {
+        "train": 315,
+        "validation": 365,
+        "test": 366
+      },
+      "matched_strict_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_retrospective_eligible": {
+        "train": 267,
+        "validation": 213,
+        "test": 242
+      },
+      "matched_both_eligible": {
+        "train": 208,
+        "validation": 213,
+        "test": 242
+      }
+    }
+  }
+}
